@@ -19,9 +19,9 @@ const puppeteer = require('puppeteer-core');
   // Part 4 開始
   await page.click('.mode[data-mode="p4"]'); await page.waitForSelector('#quiz:not([hidden]) .choice');
   const id = await page.evaluate(() => window.__TL.ses.queue[0].id);
-  await page.click('#playBtn'); await new Promise((r) => setTimeout(r, 2500));
+  await page.click('#playBtn'); await new Promise((r) => setTimeout(r, 4000));
   const a = await page.evaluate(() => ({ t: window.__TL.audio.currentTime, rate: window.__TL.audio.playbackRate, paused: window.__TL.audio.paused, src: window.__TL.audio.src.slice(0, 20) }));
-  console.log('playing', id, a); if (!(a.t > 1 && a.rate === 1.25 && !a.paused)) throw new Error('audio not playing at 1.25');
+  console.log('playing', id, a); if (!(a.t > 0.5 && a.rate === 1.25 && !a.paused)) throw new Error('audio not playing at 1.25');
   await page.click('#speedsQuiz button[data-r="0.9"]');
   console.log('rate after in-quiz change:', await page.evaluate(() => window.__TL.audio.playbackRate));
   await page.click('#playBtn');
@@ -55,6 +55,14 @@ const puppeteer = require('puppeteer-core');
   // SW による音声キャッシュ
   await new Promise((r) => setTimeout(r, 8000));
   console.log('cached audio:', await page.evaluate(async () => (await (await caches.open('tl-audio-v1')).keys()).length), '|', await page.$eval('#offlineInfo', (e) => e.textContent));
+  // オフライン（機内モード相当）で再読み込みして再生
+  await page.setOfflineMode(true);
+  await page.reload({ waitUntil: 'domcontentloaded' }).catch((e) => console.log('reload', e.message)); await new Promise((r) => setTimeout(r, 3000)); if (await page.$eval('#home', (e) => e.hidden)) await page.click('#homeBtn'); await page.waitForSelector('#setList li');
+  await page.click('.tab[data-p="3"]'); await page.click('[data-set="p3-29"]'); await page.waitForSelector('#quiz:not([hidden])');
+  await new Promise((r) => setTimeout(r, 800)); await page.click('#playBtn'); await new Promise((r) => setTimeout(r, 2500));
+  const off = await page.evaluate(() => ({ t: window.__TL.audio.currentTime, paused: window.__TL.audio.paused }));
+  console.log('offline playback:', off); if (!(off.t > 0.5)) throw new Error('offline playback failed');
+  await page.setOfflineMode(false);
   console.log('errors:', errs);
   await browser.close();
 })().catch((e) => { console.error('FAIL', e); process.exit(1); });

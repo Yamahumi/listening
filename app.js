@@ -79,11 +79,10 @@
     const url = './audio/' + set.id + '.mp3';
     if (blobFor === set.id && blobUrl) { if (audio.src !== blobUrl) audio.src = blobUrl; return; }
     if (blobUrl) URL.revokeObjectURL(blobUrl); blobUrl = null; blobFor = set.id;
-    audio.src = url; applyRate();
+    audio._req = false; audio.src = url; applyRate();
     fetch(url).then((r) => (r.ok ? r.blob() : Promise.reject())).then((b) => {
       if (blobFor !== set.id) return;
-      const wasPlaying = !audio.paused && audio.currentTime > 0;
-      if (wasPlaying) return; // 再生中は差し替えない
+      if (!audio.paused || audio.currentTime > 0 || audio._req) return; // 再生を始めた後は差し替えない
       blobUrl = URL.createObjectURL(b); audio.src = blobUrl; applyRate();
     }).catch(() => {});
   }
@@ -181,9 +180,9 @@
     if (!$('seek')._drag) $('seek').value = d ? Math.round((audio.currentTime / d) * 1000) : 0;
   }
   $('playBtn').addEventListener('click', () => {
-    if (audio.paused) { applyRate(); const p = audio.play(); if (p && p.catch) p.catch(() => toast('再生できませんでした。もう一度タップしてください')); } else audio.pause();
+    if (audio.paused) { audio._req = true; applyRate(); const p = audio.play(); if (p && p.catch) p.catch(() => toast('再生できませんでした。もう一度タップしてください')); } else audio.pause();
   });
-  $('restartBtn').addEventListener('click', () => { audio.currentTime = 0; applyRate(); audio.play().catch(() => {}); });
+  $('restartBtn').addEventListener('click', () => { audio._req = true; audio.currentTime = 0; applyRate(); audio.play().catch(() => {}); });
   $('backBtn').addEventListener('click', () => { audio.currentTime = Math.max(0, audio.currentTime - 5); });
   $('seek').addEventListener('input', (e) => { $('seek')._drag = true; const d = audio.duration; if (d) $('tCur').textContent = fmt((e.target.value / 1000) * d); });
   $('seek').addEventListener('change', (e) => { const d = audio.duration; if (d) audio.currentTime = (e.target.value / 1000) * d; $('seek')._drag = false; });

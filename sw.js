@@ -1,5 +1,5 @@
 /* オフライン用サービスワーカー。アプリのファイルを更新したら VERSION を、音声を作り直したら AUDIO を上げる */
-const VERSION = 'tl-v1';
+const VERSION = 'tl-v2';
 const AUDIO = 'tl-audio-v1';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './core.js', './sets.json', './manifest.json',
