@@ -1,86 +1,33 @@
 /* オフライン用サービスワーカー。アプリのファイルを更新したら VERSION を、音声を作り直したら AUDIO を上げる */
-const VERSION = 'tl-v2';
-const AUDIO = 'tl-audio-v1';
+const VERSION = 'tl-v3';
+const AUDIO = 'tl-audio-v2';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './core.js', './sets.json', './manifest.json',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
-const AUDIO_FILES = [
-  './audio/p3-01.mp3',
-  './audio/p3-02.mp3',
-  './audio/p3-03.mp3',
-  './audio/p3-04.mp3',
-  './audio/p3-05.mp3',
-  './audio/p3-06.mp3',
-  './audio/p3-07.mp3',
-  './audio/p3-08.mp3',
-  './audio/p3-09.mp3',
-  './audio/p3-10.mp3',
-  './audio/p3-11.mp3',
-  './audio/p3-12.mp3',
-  './audio/p3-13.mp3',
-  './audio/p3-14.mp3',
-  './audio/p3-15.mp3',
-  './audio/p3-16.mp3',
-  './audio/p3-17.mp3',
-  './audio/p3-18.mp3',
-  './audio/p3-19.mp3',
-  './audio/p3-20.mp3',
-  './audio/p3-21.mp3',
-  './audio/p3-22.mp3',
-  './audio/p3-23.mp3',
-  './audio/p3-24.mp3',
-  './audio/p3-25.mp3',
-  './audio/p3-26.mp3',
-  './audio/p3-27.mp3',
-  './audio/p3-28.mp3',
-  './audio/p3-29.mp3',
-  './audio/p3-30.mp3',
-  './audio/p4-01.mp3',
-  './audio/p4-02.mp3',
-  './audio/p4-03.mp3',
-  './audio/p4-04.mp3',
-  './audio/p4-05.mp3',
-  './audio/p4-06.mp3',
-  './audio/p4-07.mp3',
-  './audio/p4-08.mp3',
-  './audio/p4-09.mp3',
-  './audio/p4-10.mp3',
-  './audio/p4-11.mp3',
-  './audio/p4-12.mp3',
-  './audio/p4-13.mp3',
-  './audio/p4-14.mp3',
-  './audio/p4-15.mp3',
-  './audio/p4-16.mp3',
-  './audio/p4-17.mp3',
-  './audio/p4-18.mp3',
-  './audio/p4-19.mp3',
-  './audio/p4-20.mp3',
-  './audio/p4-21.mp3',
-  './audio/p4-22.mp3',
-  './audio/p4-23.mp3',
-  './audio/p4-24.mp3',
-  './audio/p4-25.mp3',
-  './audio/p4-26.mp3',
-  './audio/p4-27.mp3',
-  './audio/p4-28.mp3',
-  './audio/p4-29.mp3',
-  './audio/p4-30.mp3',
-];
+// 音声（約200本）はページ側が少しずつ保存する（app.js の syncAudio）。ここではアプリ本体だけを先に保存
+// Part 4 の 01〜30 は旧キャッシュから中身が変わっていないので引き継ぐ（Part 3 は話者間の間を詰めて作り直した）
+const OLD_AUDIO = ['tl-audio-v1'];
+const KEEP = /\/audio\/p4-(0[1-9]|[12][0-9]|30)\.mp3$/;
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
-  // 音声は1本ずつ保存（失敗しても次回の再生時に保存される）
-  caches.open(AUDIO).then(async (c) => {
-    for (const u of AUDIO_FILES) { try { if (!(await c.match(u))) await c.add(u); } catch (err) { /* 次回 */ } }
-  });
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
+async function migrate() {
+  const to = await caches.open(AUDIO);
+  for (const name of OLD_AUDIO) {
+    if (!(await caches.has(name))) continue;
+    const from = await caches.open(name);
+    for (const req of await from.keys()) {
+      try { if (KEEP.test(new URL(req.url).pathname) && !(await to.match(req))) { const r = await from.match(req); if (r) await to.put(req, r); } } catch (err) { /* skip */ }
+    }
+  }
+}
 self.addEventListener('activate', (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k !== AUDIO).map((k) => caches.delete(k))))
+  e.waitUntil(migrate().catch(() => {})
+    .then(() => caches.keys()).then((ks) => Promise.all(ks.filter((k) => k !== VERSION && k !== AUDIO).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
-  caches.open(AUDIO).then(async (c) => {
-    for (const u of AUDIO_FILES) { try { if (!(await c.match(u))) await c.add(u); } catch (err) { /* 次回 */ } }
-  });
 });
+self.addEventListener('message', (e) => { if (e.data === 'version' && e.ports[0]) e.ports[0].postMessage(VERSION); });
 // Safari の <audio> は Range 付きで要求するため、キャッシュから 206 を返す
 async function rangeResponse(req, res) {
   const range = req.headers.get('range');
@@ -96,7 +43,7 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.endsWith('.mp3')) {
     e.respondWith(caches.open(AUDIO).then(async (c) => {
       let hit = await c.match(url.pathname.replace(/^.*\/audio\//, './audio/')) || await c.match(req.url, { ignoreSearch: true });
-      if (!hit) { const net = await fetch(req.url); if (net.ok) { await c.put(req.url, net.clone()); hit = net; } else return net; }
+      if (!hit) { const net = await fetch(req.url, { cache: 'no-cache' }); if (net.ok) { await c.put(req.url, net.clone()); hit = net; } else return net; }
       return rangeResponse(req, hit.clone());
     }).catch(() => fetch(req)));
     return;

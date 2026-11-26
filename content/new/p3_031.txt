@@ -1,0 +1,327 @@
+=== p3-31 | Copier Service Contract | コピー機の保守契約 | M:M:男性, W:F:女性
+M: Hi, Laura. The copier on our floor jammed again this morning. That's the third time this week.
+> ローラ、今朝またうちの階のコピー機が詰まったよ。今週3回目だ。
+W: I know. I called the repair company, but our service contract expired last month, so they want to charge us ninety dollars per visit.
+> 知ってる。修理会社に電話したんだけど、保守契約が先月切れたから、1回の訪問につき90ドルかかるって言われたの。
+M: Ninety dollars? That adds up quickly. Can we just renew the contract?
+> 90ドル？すぐにかさむね。契約を更新すればいいんじゃない？
+W: It costs about the same as buying a new machine over two years. Honestly, I think it's time to replace it.
+> 2年分で新しい機械を買うのとほぼ同じ金額なの。正直、もう買い替える時期だと思う。
+M: You may be right. I'll need approval from the finance director, though. Could you send me a few price quotes?
+> そうかもしれないね。ただ、財務部長の承認が必要だ。見積もりをいくつか送ってくれる？
+W: Sure. I'll get three quotes by Thursday so you can take them to the budget meeting on Friday.
+> いいわよ。金曜日の予算会議に持っていけるよう、木曜日までに見積もりを3つ取るわ。
+Q: What problem are the speakers discussing? | 話し手たちはどんな問題について話していますか。
+- A copier keeps breaking down. *
+- A printer is out of ink.
+- A repair person is late.
+- A delivery was damaged.
+E: The copier... jammed again this morning. That's the third time this week とあるので、コピー機が何度も故障するという(A)が正解。
+Q: Why does the woman want to replace the machine? | 女性はなぜ機械を買い替えたいのですか。
+- It is too slow.
+- It cannot print in color.
+- A contract would cost almost as much as a new one. *
+- The manufacturer no longer makes parts.
+E: 契約更新は「2年分で新しい機械を買うのとほぼ同じ金額」だと言っているので(C)が正解。
+Q: What will the woman do by Thursday? | 女性は木曜日までに何をしますか。
+- Attend a budget meeting
+- Call the repair company
+- Speak with the finance director
+- Collect price estimates *
+E: I'll get three quotes by Thursday と言っているので、見積もりを集める(D)が正解。予算会議は金曜日で、出席するのは男性です。
+
+=== p3-32 | Client Dinner Reservation | 接待ディナーの予約 | W:F:女性（客）, M:M:男性（店員）
+W: Hello, I'd like to book a table for this Friday at seven. There will be six of us. It's a dinner with some important clients.
+> もしもし、今週金曜日の7時に席を予約したいのですが。6名です。大切な顧客との夕食会なんです。
+M: Let me check. I'm sorry, but our main dining room is fully booked at seven. We do have a table at eight thirty.
+> 確認いたします。申し訳ございませんが、7時はメインダイニングが満席です。8時半でしたらお席がございます。
+W: That's a bit late. Our clients have an early flight on Saturday.
+> それは少し遅いですね。顧客が土曜日の朝早い便に乗るんです。
+M: In that case, our private room upstairs is available at seven. It has a minimum charge of five hundred dollars, but it's much quieter, which is good for business conversations.
+> それでしたら、2階の個室が7時に空いております。最低料金が500ドルかかりますが、ずっと静かなので、商談には向いております。
+W: That sounds ideal. Please reserve it under the name Hayes. And one of our guests doesn't eat meat.
+> それは理想的ですね。ヘイズの名前で予約してください。それと、お客様のうち1名は肉を召し上がりません。
+M: No problem. I'll let our chef know, and he'll prepare a special vegetarian course.
+> かしこまりました。シェフに伝えて、特別なベジタリアンのコースをご用意いたします。
+Q: Why does the woman say, "Our clients have an early flight on Saturday"? | 女性はなぜ「顧客が土曜日の朝早い便に乗る」と言っていますか。
+- To explain why a later time is not suitable *
+- To ask for a table near the window
+- To request a discount
+- To change the date of the dinner
+E: 8時半を提案された直後の発言で、遅い時間は都合が悪いという理由を伝えています。(A)が正解。
+Q: What does the man say about the private room? | 男性は個室について何と言っていますか。
+- It seats up to twenty people.
+- It is quieter than the main dining room. *
+- It has a view of the river.
+- It is available only on weekends.
+E: it's much quieter, which is good for business conversations とあるので(B)が正解。
+Q: What will the man tell the chef? | 男性はシェフに何を伝えますか。
+- The number of guests
+- The time of arrival
+- A guest's dietary needs *
+- A change in the menu prices
+E: 女性が「1名は肉を食べない」と伝え、男性は I'll let our chef know と答えています。食事の制限を伝えるので(C)が正解。
+
+=== p3-33 | Lost Luggage | 空港で荷物が出てこない | M:M:男性（乗客）, W:F:女性（係員）
+M: Excuse me. I just arrived on the flight from Chicago, but my suitcase didn't come out on the baggage belt.
+> すみません。シカゴからの便で着いたばかりなのですが、スーツケースがターンテーブルに出てきませんでした。
+W: I'm sorry about that. May I see your baggage claim tag?
+> 申し訳ございません。手荷物引換証を拝見できますか。
+M: Here it is. It's a large blue suitcase with a red strap around it.
+> これです。赤いベルトを巻いた大きな青いスーツケースです。
+W: Thank you. According to our system, your bag was put on a later flight by mistake. It should arrive here at around six this evening.
+> ありがとうございます。システムによりますと、お荷物は手違いで後の便に積まれたようです。今晩6時ごろこちらに到着する予定です。
+M: I'm staying at the Grand Plaza Hotel downtown, and I have a business meeting first thing tomorrow. All my presentation materials are in that bag.
+> 中心街のグランド・プラザ・ホテルに泊まっていて、明日の朝一番に商談があるんです。プレゼン資料が全部そのかばんに入っているんです。
+W: Don't worry. We'll deliver it directly to your hotel tonight, free of charge. Just fill out this form with your contact details.
+> ご安心ください。今夜、無料でホテルまで直接お届けします。こちらの用紙に連絡先をご記入ください。
+Q: Where most likely are the speakers? | 話し手たちはどこにいると考えられますか。
+- At a hotel lobby
+- At a train station
+- At an airport *
+- At a travel agency
+E: flight、baggage belt、baggage claim tag などから空港の手荷物受取所とわかるので(C)が正解。
+Q: According to the woman, what happened to the bag? | 女性によると、かばんはどうなりましたか。
+- It was damaged.
+- It was sent on another flight. *
+- It was taken by another passenger.
+- It was left in Chicago.
+E: your bag was put on a later flight by mistake とあるので(B)が正解。
+Q: What does the woman offer to do? | 女性は何をすると申し出ていますか。
+- Give the man a refund
+- Book a hotel room
+- Lend the man some materials
+- Send the bag to a hotel *
+E: We'll deliver it directly to your hotel tonight, free of charge と申し出ているので(D)が正解。
+
+=== p3-34 | Picking Up a Prescription | 薬局での薬の受け取り | W:F:女性（客）, M:M:男性（薬剤師）
+W: Hi. I'm here to pick up a prescription for Megan Lowe. My doctor said she'd send it over this morning.
+> こんにちは。メーガン・ロウの処方薬を受け取りに来ました。今朝、医師が送ってくれると言っていたのですが。
+M: Let me check. Yes, we received it, but we only have half of the tablets in stock right now. Our next delivery comes tomorrow afternoon.
+> 確認します。はい、受け取っていますが、現在は錠剤が半分しか在庫がありません。次の入荷は明日の午後です。
+W: Oh. I'm leaving for a two-week business trip tomorrow morning.
+> まあ。明日の朝から2週間の出張に出るんです。
+M: I see. Our branch on Fifth Avenue might have the full amount. I can call them and have it ready for you there within an hour.
+> なるほど。5番街の支店なら全量そろっているかもしれません。電話して、1時間以内にそちらで受け取れるよう準備してもらいます。
+W: That would be great. Fifth Avenue is on my way home.
+> それは助かります。5番街は帰り道にあります。
+M: All right. While I call them, please check that your insurance information on this screen is correct.
+> わかりました。電話をかける間に、この画面の保険情報が正しいか確認してください。
+Q: What problem does the man mention? | 男性はどんな問題を述べていますか。
+- A prescription has not arrived.
+- There is not enough medicine in stock. *
+- The pharmacy is about to close.
+- The woman's insurance has expired.
+E: we only have half of the tablets in stock right now とあり、在庫が足りないので(B)が正解。処方箋自体は届いています。
+Q: Why does the woman mention a business trip? | 女性はなぜ出張について述べていますか。
+- To ask for travel advice
+- To explain that she cannot wait until tomorrow *
+- To request a larger supply
+- To change her address
+E: 次の入荷は「明日の午後」と聞いて、明日の朝に出発すると答えています。明日まで待てないことを伝える(B)が正解。
+Q: What does the man ask the woman to do? | 男性は女性に何をするよう頼んでいますか。
+- Call another branch
+- Come back tomorrow
+- Confirm some information *
+- Sign a form
+E: please check that your insurance information on this screen is correct と頼んでいるので(C)が正解。支店に電話するのは男性です。
+
+=== p3-35 | Apartment with a Pet | ペット可の物件探し | M:M:男性（不動産業者）, W:F:女性（客）
+M: So, what do you think of the apartment? It's close to the subway, and the kitchen was remodeled last year.
+> それで、この部屋はいかがですか。地下鉄に近いですし、台所は昨年改装されました。
+W: I really like it. The living room gets a lot of sunlight. But I have a small dog. Are pets allowed?
+> とても気に入りました。リビングの日当たりがいいですね。でも小型犬を飼っているんです。ペットは大丈夫ですか。
+M: Small dogs are fine, but there's an additional monthly fee of thirty dollars, and you'd have to pay a pet deposit when you move in.
+> 小型犬なら大丈夫ですが、毎月30ドルの追加料金がかかり、入居時にペット用の保証金が必要です。
+W: That's reasonable. Is there a park nearby where I can walk him?
+> 妥当ですね。散歩させられる公園は近くにありますか。
+M: Riverside Park is just two blocks away. It even has a fenced area where dogs can run freely.
+> リバーサイド公園がわずか2ブロック先にあります。犬が自由に走れる柵で囲まれた場所もありますよ。
+W: Perfect. I'd like to apply. What do you need from me?
+> 完璧です。申し込みたいです。何が必要ですか。
+M: Just a copy of a recent pay slip and a reference from your current landlord.
+> 最近の給与明細のコピーと、現在の大家さんからの推薦状だけです。
+Q: What does the woman like about the apartment? | 女性はこの部屋の何を気に入っていますか。
+- The new kitchen
+- The bright living room *
+- The low rent
+- The large balcony
+E: The living room gets a lot of sunlight と言っているので、明るいリビングの(B)が正解。台所は男性が述べた特徴です。
+Q: What does the man say about pets? | 男性はペットについて何と言っていますか。
+- They are not allowed.
+- Only cats are allowed.
+- An extra fee is required. *
+- They must stay indoors.
+E: there's an additional monthly fee of thirty dollars とあるので(C)が正解。
+Q: What does the man ask the woman to provide? | 男性は女性に何を提出するよう求めていますか。
+- A photo of her dog
+- A copy of her passport
+- A month's rent in cash
+- A letter from her landlord *
+E: a reference from your current landlord（現在の大家からの推薦状）とあるので(D)が正解。給与明細も必要ですが、選択肢にはありません。
+
+=== p3-36 | Office Move Schedule | オフィス移転の段取り（3人） | W:F:女性（マネージャー）, M1:M:男性1（アーロン）, M2:M:男性2（ジョージ）
+W: Aaron, George, the movers are coming next Saturday to take everything to our new office. Is everyone ready?
+> アーロン、ジョージ、来週土曜日に引っ越し業者が来て、全部新しいオフィスに運ぶわ。皆の準備はできている？
+M1: Most of the team has packed their files. But we're still waiting for the boxes for the computer equipment.
+> チームのほとんどは書類の箱詰めを終えました。ただ、コンピューター機器用の箱がまだ届いていないんです。
+M2: I ordered them on Monday. The supplier said they'd arrive by Wednesday.
+> 月曜日に注文しました。業者は水曜日までに届くと言っていました。
+W: Good. Please make sure every box is labeled with the employee's name and new desk number.
+> よかった。すべての箱に社員の名前と新しい席番号のラベルを貼るようにしてね。
+M1: What about the Internet at the new office? We can't start work on Monday without it.
+> 新しいオフィスのインターネットはどうなっていますか？それがないと月曜日に仕事を始められません。
+W: The technician is setting it up on Friday afternoon. George, could you meet him there and check that it's working?
+> 技術者が金曜日の午後に設定します。ジョージ、現地で立ち会って、ちゃんと動くか確認してくれる？
+M2: Sure. I'll leave here at noon on Friday.
+> わかりました。金曜日の正午にここを出ます。
+Q: What are the speakers preparing for? | 話し手たちは何の準備をしていますか。
+- An office relocation *
+- A computer upgrade
+- A product delivery
+- A staff training session
+E: the movers are coming next Saturday to take everything to our new office とあるので、オフィス移転の(A)が正解。
+Q: What are the speakers waiting for? | 話し手たちは何を待っていますか。
+- Name labels
+- New desks
+- Packing boxes *
+- A moving truck
+E: we're still waiting for the boxes for the computer equipment とあるので、梱包用の箱の(C)が正解。
+Q: What does the woman ask George to do on Friday? | 女性はジョージに金曜日に何をするよう頼んでいますか。
+- Pack his files
+- Order more supplies
+- Call the moving company
+- Check an Internet connection *
+E: George, could you meet him there and check that it's working? とあり、インターネットが使えるか確認するよう頼んでいるので(D)が正解。
+
+=== p3-37 | Community Park Cleanup | 公園清掃ボランティア | W:F:女性, M:M:男性
+W: Hi, Tom. Our company is organizing a volunteer day at Maple Park on the twentieth. We're going to pick up litter and plant flowers. Would you like to join?
+> トム、うちの会社で20日にメープル公園でボランティアの日を企画しているの。ごみを拾って花を植えるのよ。参加しない？
+M: I'd love to. What time does it start?
+> ぜひ。何時に始まるの？
+W: We'll meet at the park entrance at nine. It should be finished by one, and the company will provide lunch afterward.
+> 9時に公園の入口に集合よ。1時までには終わる予定で、その後会社が昼食を用意してくれるの。
+M: Sounds great. Should I bring gloves or tools?
+> いいね。手袋や道具は持っていった方がいい？
+W: No, the city's parks department is lending us everything. Just wear comfortable clothes and shoes that can get dirty.
+> いいえ、市の公園課が全部貸してくれるの。動きやすい服と汚れてもいい靴で来てくれればいいわ。
+M: Okay. Actually, my sister loves gardening. Could she come too?
+> わかった。実は姉が園芸好きなんだ。彼女も来ていい？
+W: Of course. Family members are welcome. Just add her name to the sign-up sheet on the bulletin board by Friday.
+> もちろん。家族も歓迎よ。金曜日までに掲示板の申込用紙に彼女の名前を書いてね。
+Q: What is the woman inviting the man to do? | 女性は男性に何をしようと誘っていますか。
+- Attend a gardening class
+- Join a community service event *
+- Go to a company picnic
+- Visit a flower show
+E: a volunteer day at Maple Park... pick up litter and plant flowers とあり、地域奉仕活動に誘っているので(B)が正解。
+Q: According to the woman, who will provide tools? | 女性によると、誰が道具を用意しますか。
+- The participants
+- A local business
+- A city department *
+- A gardening club
+E: the city's parks department is lending us everything とあるので(C)が正解。
+Q: What does the woman tell the man to do by Friday? | 女性は男性に金曜日までに何をするよう言っていますか。
+- Write a name on a list *
+- Buy some gloves
+- Call the parks department
+- Reserve a lunch
+E: add her name to the sign-up sheet on the bulletin board by Friday とあるので(A)が正解。
+
+=== p3-38 | Early Registration Discount | 学会の早期登録 | M:M:男性, W:F:女性
+M: Jessica, have you registered for the medical technology conference in Toronto yet?
+> ジェシカ、トロントの医療技術学会にもう登録した？
+W: Not yet. I was planning to do it next week.
+> まだよ。来週するつもりだったの。
+M: You might want to do it today. The early registration discount ends at midnight. After that, the fee goes up by about one hundred and fifty dollars.
+> 今日した方がいいかもしれないよ。早期登録割引は今夜0時で終わるんだ。その後は料金が150ドルくらい上がる。
+W: Really? Thanks for telling me. Do you know if the company pays for the registration?
+> 本当？教えてくれてありがとう。登録料は会社が払ってくれるのかしら？
+M: It does, but you have to get your manager's approval first. I sent my request to Mr. Gupta this morning, and he approved it in about an hour.
+> 払ってくれるけど、まず上司の承認が必要だよ。僕は今朝グプタさんに申請を送ったら、1時間くらいで承認してくれた。
+W: Great. I'll send him a request right now. Are you planning to give a presentation there?
+> よかった。今すぐ申請を送るわ。あなたは向こうで発表する予定なの？
+M: Yes, I'm presenting our new heart monitor on the second day.
+> うん、2日目に僕たちの新しい心拍モニターを発表するんだ。
+Q: Why does the man suggest registering today? | 男性はなぜ今日登録するよう勧めていますか。
+- The conference is almost full.
+- A discount will end soon. *
+- The manager will be away next week.
+- Hotel rooms are limited.
+E: The early registration discount ends at midnight とあるので(B)が正解。
+Q: What must the woman do before registering? | 女性は登録の前に何をしなければなりませんか。
+- Book a flight
+- Pay a deposit
+- Obtain approval from a manager *
+- Submit a presentation
+E: you have to get your manager's approval first とあるので(C)が正解。
+Q: What will the man do at the conference? | 男性は学会で何をしますか。
+- Meet a new client
+- Lead a workshop
+- Organize a dinner
+- Introduce a product *
+E: I'm presenting our new heart monitor とあり、新製品を発表するので(D)が正解。
+
+=== p3-39 | Opening a Business Account | 法人口座の開設 | W:F:女性（客）, M:M:男性（銀行員）
+W: Good morning. I recently started a small design business, and I'd like to open a business bank account.
+> おはようございます。最近小さなデザイン事務所を始めたので、法人用の銀行口座を開きたいのですが。
+M: Congratulations. We have two options. The basic account has no monthly fee, but you're limited to twenty transactions a month. The premium account costs fifteen dollars a month but has no limit.
+> おめでとうございます。2種類ございます。ベーシック口座は月額料金がかかりませんが、取引は月20回までです。プレミアム口座は月15ドルですが、回数制限はありません。
+W: I'll only have a few clients at first, so the basic one should be enough for now.
+> 最初は顧客が数人だけなので、当面はベーシックで十分だと思います。
+M: Good choice. You can always upgrade later. Did you bring your business registration certificate?
+> 良いご選択です。後からいつでも変更できます。事業登録証明書はお持ちですか。
+W: Oh, no. I didn't know I needed it. I only brought my ID.
+> あら、いいえ。必要だと知りませんでした。身分証明書しか持ってきていません。
+M: That's all right. I can start the application now, and you can upload the certificate through our Web site later today. Your account will be active once we receive it.
+> 大丈夫です。今申し込みを始めておきますので、今日中に当行のウェブサイトから証明書をアップロードしてください。受け取り次第、口座が使えるようになります。
+Q: Who most likely is the woman? | 女性は誰だと考えられますか。
+- A bank employee
+- A new business owner *
+- A graphic design student
+- An accountant
+E: I recently started a small design business と言っているので、事業を始めたばかりの(B)が正解。
+Q: Why does the woman choose the basic account? | 女性はなぜベーシック口座を選んでいますか。
+- She does not expect many transactions. *
+- She wants to earn more interest.
+- It includes a credit card.
+- It was recommended by a friend.
+E: I'll only have a few clients at first, so the basic one should be enough と言っています。取引が少ない見込みなので(A)が正解。
+Q: What does the man say the woman can do later today? | 男性は女性が今日中に何をできると言っていますか。
+- Change her account type
+- Visit another branch
+- Submit a document online *
+- Pick up a bank card
+E: you can upload the certificate through our Web site later today とあり、書類をオンラインで提出するので(C)が正解。
+
+=== p3-40 | Booking a Haircut | 美容院の予約 | M:M:男性（客）, W:F:女性（受付）
+M: Hi, I'd like to make an appointment for a haircut with Daniela this Saturday, if possible.
+> こんにちは。できれば今週土曜日にダニエラさんにカットの予約をしたいのですが。
+W: Let me look. I'm afraid Daniela is fully booked on Saturday. She has an opening on Friday at five thirty, though.
+> 確認します。申し訳ありませんが、ダニエラは土曜日は予約がいっぱいです。ただ、金曜日の5時半なら空いています。
+M: Friday at five thirty. I usually finish work at five, and the salon is only ten minutes from my office.
+> 金曜日の5時半ですか。いつも5時に仕事が終わって、店は会社から10分しかかからないんです。
+W: Great, so that works. Shall I book it for you?
+> よかった、では大丈夫ですね。お取りしましょうか。
+M: Yes, please. Oh, and do you still have the discount for first-time customers? A friend told me about it.
+> はい、お願いします。あ、それと初めての客向けの割引はまだありますか。友人から聞いたんです。
+W: We do. You'll get twenty percent off. I'll send you a text message the day before to remind you of your appointment.
+> ございます。20％引きになります。前日に予約確認のショートメッセージをお送りしますね。
+Q: Why can't the man see Daniela on Saturday? | 男性はなぜ土曜日にダニエラに担当してもらえないのですか。
+- She is on vacation.
+- The salon is closed.
+- Her schedule is full. *
+- She only works mornings.
+E: Daniela is fully booked on Saturday とあるので(C)が正解。
+Q: What does the man imply when he says, "the salon is only ten minutes from my office"? | 男性が「店は会社から10分しかかからない」と言うとき、何を示唆していますか。
+- He can arrive on time for the appointment. *
+- He would prefer a later time.
+- He often visits the salon.
+- He wants to walk to the salon.
+E: 5時に仕事が終わり、店まで10分なので、5時半の予約に間に合うという意味です。女性が so that works と応じていることからも(A)が正解。
+Q: How did the man learn about the discount? | 男性はどのようにして割引のことを知りましたか。
+- From an advertisement
+- From a text message
+- From the salon's Web site
+- From a friend *
+E: A friend told me about it と言っているので(D)が正解。ショートメッセージは予約の確認用です。

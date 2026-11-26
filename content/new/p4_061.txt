@@ -1,0 +1,259 @@
+=== p4-61 | Radio | Tech Review Segment | 新型スマホのレビュー（ラジオ） | M:CA
+N: Welcome back to Tech Weekly. This week I've been testing the new Nova X smartphone, which goes on sale on Friday. Let's start with the good news. The camera is excellent, especially in low light. Night photos look clear and natural.
+> 『テック・ウィークリー』へおかえりなさい。今週は金曜日に発売される新型スマートフォン「ノヴァX」を試しています。まず良い点から。カメラは素晴らしく、特に暗い場所で優秀です。夜の写真が鮮明で自然に写ります。
+N: The battery is less impressive. With heavy use, I had to charge it before the end of the day. And at nine hundred and ninety-nine dollars, it's one of the most expensive phones on the market.
+> バッテリーはそれほどでもありません。たくさん使うと、1日が終わる前に充電しなければなりませんでした。それに999ドルと、市場で最も高価な携帯電話の1つです。
+N: So, is it worth it? If photography is important to you, I'd say yes. Otherwise, you might want to wait for the price to come down. After the break, we'll be answering your questions about home Wi-Fi.
+> では、その価値はあるのか？写真が重要な方にはイエスです。そうでなければ、値下がりを待った方がいいかもしれません。休憩の後は、家庭用Wi-Fiについての皆さんの質問にお答えします。
+Q: What does the speaker praise about the phone? | 話し手は電話のどこを褒めていますか。
+- Its battery
+- Its price
+- Its camera *
+- Its size
+E: The camera is excellent, especially in low light とあるので(C)が正解。
+Q: Why does the speaker say, "I had to charge it before the end of the day"? | 話し手はなぜ「1日が終わる前に充電しなければならなかった」と言っていますか。
+- To show the battery is a weakness *
+- To recommend a charger
+- To explain how he tested the camera
+- To complain about his schedule
+E: The battery is less impressive に続く発言で、バッテリーが弱点であることを具体的に示しています。(A)が正解。
+Q: What will the speaker discuss after the break? | 話し手は休憩の後に何について話しますか。
+- A new laptop
+- Phone prices
+- Photography tips
+- Internet connections at home *
+E: we'll be answering your questions about home Wi-Fi とあるので(D)が正解。
+
+=== p4-62 | Speech | Factory Opening Ceremony | 新工場の開所式 | F
+N: Good morning, and thank you all for joining us for the opening of our new manufacturing plant here in Greenville. This facility represents an investment of one hundred and fifty million dollars and will employ six hundred local workers.
+> おはようございます。ここグリーンビルの新しい製造工場の開所式にお集まりいただきありがとうございます。この施設は1億5千万ドルの投資であり、地元の600人を雇用します。
+N: The plant will produce solar panels, and it's powered entirely by renewable energy. I'd especially like to thank Mayor Collins and the Greenville city council, whose support made this project possible.
+> 工場ではソーラーパネルを生産し、電力はすべて再生可能エネルギーでまかなわれます。特に、支援によってこの計画を実現可能にしてくださったコリンズ市長とグリーンビル市議会に感謝申し上げます。
+N: In a moment, the mayor and I will cut the ribbon. After that, please join us for a tour of the production floor. Safety glasses are available at the entrance and must be worn at all times inside.
+> まもなく市長と私がテープカットを行います。その後、生産フロアの見学にご参加ください。安全眼鏡は入口にあり、館内では常に着用しなければなりません。
+Q: What will the new plant produce? | 新工場では何を生産しますか。
+- Electric cars
+- Solar panels *
+- Batteries
+- Glass products
+E: The plant will produce solar panels とあるので(B)が正解。
+Q: Who does the speaker thank? | 話し手は誰に感謝していますか。
+- Local government officials *
+- The factory workers
+- Investors from overseas
+- A construction company
+E: Mayor Collins and the Greenville city council に感謝しているので、地方自治体の関係者の(A)が正解。
+Q: What must visitors do inside the plant? | 見学者は工場内で何をしなければなりませんか。
+- Stay with a guide
+- Turn off their phones
+- Wear protective glasses *
+- Sign a form
+E: Safety glasses... must be worn at all times inside とあるので(C)が正解。
+
+=== p4-63 | Tour | Newspaper Printing Plant | 新聞印刷工場の見学 | M:AU
+N: Hi, everyone. Welcome to the printing plant of the Daily Herald. I'm Jack, and I've worked here for twenty years. Every night, we print more than three hundred thousand copies of the newspaper.
+> 皆さん、こんにちは。デイリー・ヘラルドの印刷工場へようこそ。ジャックです。ここで20年働いています。毎晩30万部以上の新聞を印刷しています。
+N: The presses in front of you can print up to seventy thousand copies an hour. They're very loud when they're running, so we'll give you ear protection before we turn them on.
+> 目の前の輪転機は1時間に最大7万部を印刷できます。稼働中はとても大きな音がするので、動かす前に耳栓をお配りします。
+N: At the end of the tour, you'll each receive a special copy of today's front page with your name printed in the headline. It makes a great souvenir. Now, let's walk over to the paper storage area.
+> ツアーの最後には、見出しに皆さんのお名前が印刷された今日の1面の特別版をお一人ずつ差し上げます。素敵な記念品になりますよ。では、用紙の保管エリアへ歩いていきましょう。
+Q: Who most likely is the speaker? | 話し手は誰だと考えられますか。
+- A journalist
+- A plant employee *
+- A newspaper editor
+- A tourist
+E: I've worked here for twenty years と言い、印刷工場を案内しているので工場の従業員の(B)が正解。
+Q: Why will listeners receive ear protection? | 聞き手はなぜ耳栓を受け取るのですか。
+- The machines are noisy. *
+- They will be near an airport.
+- It is a company rule for visitors.
+- There is construction nearby.
+E: They're very loud when they're running とあるので(A)が正解。
+Q: What will listeners receive at the end of the tour? | 聞き手はツアーの最後に何を受け取りますか。
+- A free subscription
+- A photo of the presses
+- A tour certificate
+- A personalized newspaper page *
+E: a special copy of today's front page with your name printed in the headline とあるので(D)が正解。
+
+=== p4-64 | Announcement | Stadium Entry Rules | スタジアムの入場案内 | M
+N: Welcome to Liberty Stadium for tonight's championship game. Gates are now open. To help everyone get to their seats quickly, please have your tickets ready on your phone before you reach the entrance.
+> 今夜の決勝戦のリバティー・スタジアムへようこそ。ゲートが開きました。皆様が速やかに席に着けるよう、入口に着く前にスマートフォンでチケットを表示しておいてください。
+N: Please remember that only small, clear plastic bags are allowed inside the stadium. If you've brought a larger bag, you can store it at the bag check located outside Gate C for five dollars.
+> スタジアム内に持ち込めるのは小さな透明のビニールバッグのみですので、ご注意ください。大きなかばんをお持ちの方は、Cゲートの外にある手荷物預かり所に5ドルで預けられます。
+N: Tonight's game begins at seven thirty, and there will be a fireworks show after the game. Public transportation will run until midnight, with extra trains leaving from Stadium Station.
+> 今夜の試合は7時半開始で、試合後には花火大会があります。公共交通機関は深夜0時まで運行し、スタジアム駅から臨時列車が出ます。
+Q: What are listeners asked to do before reaching the entrance? | 聞き手は入口に着く前に何をするよう求められていますか。
+- Buy their tickets
+- Prepare their tickets *
+- Check their bags
+- Find their seat numbers
+E: please have your tickets ready on your phone before you reach the entrance とあるので(B)が正解。
+Q: What can listeners do outside Gate C? | 聞き手はCゲートの外で何ができますか。
+- Buy food
+- Get a clear bag
+- Leave a large bag *
+- Meet the players
+E: you can store it at the bag check located outside Gate C とあり、大きなかばんを預けられるので(C)が正解。
+Q: What will happen after the game? | 試合の後に何がありますか。
+- A fireworks show *
+- A concert
+- An award ceremony
+- A player autograph session
+E: there will be a fireworks show after the game とあるので(A)が正解。
+
+=== p4-65 | Voicemail | Client Reschedules a Meeting | 顧客からの会議変更（留守電） | F:AU
+N: Hi, Thomas. It's Emma Clarke from Westfield Partners. I'm calling about our meeting on Thursday to review the new office designs.
+> トーマス、ウェストフィールド・パートナーズのエマ・クラークです。新しいオフィスのデザインを確認する木曜日の打ち合わせの件で電話しました。
+N: I'm sorry, but our CEO has asked me to attend a meeting with investors in Melbourne that day, so I won't be in the office. Would it be possible to move our meeting to Friday morning instead? I'm free any time before noon.
+> すみませんが、社長からその日メルボルンでの投資家との会議に出るよう頼まれたので、会社にいません。代わりに金曜日の午前に変更できますか。正午前ならいつでも空いています。
+N: Also, our finance director would like to join us, so could you bring printed copies of the cost estimates? She prefers reading on paper. Thanks, and let me know what works for you.
+> それと、当社の財務部長も参加したいそうなので、費用の見積もりを印刷して持ってきていただけますか。彼女は紙で読む方が好きなんです。よろしくお願いします。都合を教えてください。
+Q: Why is the speaker calling? | 話し手はなぜ電話をしていますか。
+- To cancel a contract
+- To change a meeting time *
+- To approve a design
+- To invite the listener to Melbourne
+E: Would it be possible to move our meeting to Friday morning instead? とあるので(B)が正解。
+Q: Why will the speaker be unavailable on Thursday? | 話し手はなぜ木曜日に都合がつかないのですか。
+- She will be on vacation.
+- She has a medical appointment.
+- She is moving offices.
+- She must attend another meeting. *
+E: our CEO has asked me to attend a meeting with investors in Melbourne that day とあるので(D)が正解。
+Q: What does the speaker ask the listener to bring? | 話し手は聞き手に何を持ってくるよう頼んでいますか。
+- Paper copies of some estimates *
+- Design samples
+- A laptop
+- A signed contract
+E: could you bring printed copies of the cost estimates? とあるので(A)が正解。
+
+=== p4-66 | Talk | City Council Meeting | 市議会での駐車料金の説明 | F
+N: Good evening. At tonight's city council meeting, the main topic is the proposal to change parking fees in the downtown area. Currently, street parking costs one dollar an hour. Under the new plan, it would increase to two dollars during busy hours.
+> こんばんは。今夜の市議会の主な議題は、中心街の駐車料金を変更する提案です。現在、路上駐車は1時間1ドルです。新しい計画では、混雑する時間帯は2ドルに上がります。
+N: The council believes this will encourage more people to use public transportation and make it easier to find parking spaces. All extra money collected will be used to improve sidewalks and bicycle lanes.
+> 議会は、これにより公共交通機関を使う人が増え、駐車場所を見つけやすくなると考えています。増えた収入はすべて歩道と自転車レーンの改良に使われます。
+N: Before the council votes next month, we want to hear from residents. Anyone who would like to comment can speak for up to three minutes. Please write your name on the sign-up sheet by the door.
+> 来月の議会の採決の前に、住民の皆さんのご意見を伺いたいと思います。意見を述べたい方は誰でも最大3分間発言できます。扉のそばの申込用紙にお名前をお書きください。
+Q: What is the main topic of the meeting? | 会議の主な議題は何ですか。
+- A new bus route
+- A plan to raise parking fees *
+- The construction of a parking garage
+- A downtown festival
+E: the proposal to change parking fees... it would increase to two dollars とあるので(B)が正解。
+Q: How will the extra money be used? | 増えた収入はどのように使われますか。
+- To hire more police officers
+- To lower bus fares
+- To improve sidewalks and bike lanes *
+- To build a new city hall
+E: will be used to improve sidewalks and bicycle lanes とあるので(C)が正解。
+Q: What should listeners do if they want to speak? | 発言したい聞き手はどうすべきですか。
+- Send an e-mail
+- Call the city office
+- Wait until next month
+- Sign their names on a list *
+E: Please write your name on the sign-up sheet by the door とあるので(D)が正解。
+
+=== p4-67 | Advertisement | Children's Summer Camp | 子ども向けサマーキャンプ（広告） | F:CA
+N: Looking for a fun and safe place for your kids this summer? Pine Lake Camp offers one-week programs for children aged eight to thirteen, from July first to August twentieth.
+> この夏、お子さんのための楽しく安全な場所をお探しですか？パインレイク・キャンプでは、7月1日から8月20日まで、8歳から13歳のお子さんを対象とした1週間のプログラムを提供しています。
+N: Campers can try canoeing, rock climbing, and nature photography, all with experienced and certified instructors. Healthy meals are prepared fresh every day by our own cooks.
+> キャンプ参加者は、経験豊富な有資格の指導員のもとで、カヌー、ロッククライミング、自然写真に挑戦できます。健康的な食事は当キャンプの調理スタッフが毎日新鮮に作ります。
+N: Families who register two or more children receive a fifteen percent discount. Spaces fill up fast every year, so visit our Web site to reserve your spot today.
+> お子さんを2人以上登録されるご家族は15％割引になります。毎年すぐに定員が埋まりますので、今すぐウェブサイトで予約してください。
+Q: Who is the camp for? | このキャンプは誰を対象としていますか。
+- University students
+- Young children and preteens *
+- Adults
+- Teachers
+E: for children aged eight to thirteen とあるので(B)が正解。
+Q: What is mentioned about the instructors? | 指導員について何が述べられていますか。
+- They are university students.
+- They are qualified. *
+- They live at the camp all year.
+- They speak several languages.
+E: experienced and certified instructors とあり、資格を持っているので(B)が正解。
+Q: How can families get a discount? | 家族はどうすれば割引を受けられますか。
+- By registering early
+- By staying two weeks
+- By signing up more than one child *
+- By paying in cash
+E: Families who register two or more children receive a fifteen percent discount とあるので(C)が正解。
+
+=== p4-68 | News | Eco-Packaging Award | 環境配慮包装の受賞（ニュース） | M:GB
+N: A Leeds-based company has won a national award for its environmentally friendly packaging. GreenWrap, which was founded just four years ago, makes food containers from seaweed that break down naturally within six weeks.
+> リーズに拠点を置く企業が、環境に配慮した包装で全国的な賞を受賞しました。わずか4年前に創業したグリーンラップは、6週間以内に自然分解する海藻製の食品容器を作っています。
+N: The company's containers are already used by more than two hundred cafés and restaurants across the north of England. Founder Sarah Mills said that the award would help the company attract new investors.
+> 同社の容器はすでにイングランド北部の200以上のカフェやレストランで使われています。創業者のサラ・ミルズさんは、この受賞が新たな投資家を引きつける助けになるだろうと述べました。
+N: GreenWrap plans to open a second factory next year and double its workforce. The company will be hosting a job fair at its Leeds headquarters on the fifteenth of next month.
+> グリーンラップは来年第2工場を開き、従業員を倍増させる計画です。同社は来月15日にリーズ本社で就職説明会を開催します。
+Q: What does GreenWrap make? | グリーンラップは何を作っていますか。
+- Seaweed snacks
+- Eco-friendly containers *
+- Recycling machines
+- Restaurant furniture
+E: makes food containers from seaweed that break down naturally とあるので(B)が正解。
+Q: According to the founder, how will the award help the company? | 創業者によると、受賞は会社にどう役立ちますか。
+- It will attract investors. *
+- It will lower costs.
+- It will help it enter foreign markets.
+- It will increase sales in cafés.
+E: the award would help the company attract new investors とあるので(A)が正解。
+Q: What will happen next month? | 来月何が起こりますか。
+- A new factory will open.
+- An award ceremony will be held.
+- A new product will be released.
+- A recruitment event will take place. *
+E: hosting a job fair at its Leeds headquarters on the fifteenth of next month とあるので(D)が正解。工場の開設は来年です。
+
+=== p4-69 | Workshop | Photography for Beginners | 初心者向け写真講座 | F
+N: Welcome to Photography for Beginners. Over the next three hours, you'll learn how to take better photos using just your smartphone. You don't need an expensive camera to get great results.
+> 『初心者のための写真講座』へようこそ。これから3時間で、スマートフォンだけでもっと良い写真を撮る方法を学びます。素晴らしい写真を撮るのに高価なカメラは必要ありません。
+N: First, we'll talk about lighting, which is the most important part of any photo. Then we'll go outside to the park next door and practice taking pictures of people and buildings.
+> まず、どんな写真にとっても最も重要な光について話します。それから隣の公園に出て、人や建物の写真を撮る練習をします。
+N: Before we go out, please make sure your phone is fully charged. There are charging cables on the table at the back of the room if you need one. And at the end of the workshop, we'll choose the best photo, and the winner will receive a free pass to our advanced class.
+> 外に出る前に、スマートフォンが満充電になっているか確認してください。必要なら部屋の後ろのテーブルに充電ケーブルがあります。最後に一番良い写真を選び、優勝者には上級クラスの無料受講券を差し上げます。
+Q: What does the speaker say about expensive cameras? | 話し手は高価なカメラについて何と言っていますか。
+- They are provided in the workshop.
+- They are not necessary. *
+- They are on sale.
+- They are difficult to use.
+E: You don't need an expensive camera to get great results とあるので(B)が正解。
+Q: Where will listeners practice taking photos? | 聞き手はどこで写真を撮る練習をしますか。
+- In a studio
+- At a museum
+- In a nearby park *
+- On a rooftop
+E: we'll go outside to the park next door and practice taking pictures とあるので(C)が正解。
+Q: What will the winner receive? | 優勝者は何を受け取りますか。
+- A new smartphone
+- A printed photo
+- A camera lens
+- A free advanced class *
+E: the winner will receive a free pass to our advanced class とあるので(D)が正解。
+
+=== p4-70 | Announcement | Onboard Train Announcement | 車内放送 | M:AU
+N: Good afternoon, passengers. Welcome aboard the Coastal Express to Brisbane. Our next stop will be Gold Coast, in approximately twenty minutes. We expect to arrive in Brisbane on time at five fifteen.
+> ご乗車の皆様、こんにちは。ブリスベン行き「コースタル・エクスプレス」にご乗車ありがとうございます。次の停車駅はゴールドコーストで、約20分後に到着します。ブリスベンには定刻の5時15分に到着する見込みです。
+N: The café car, located in carriage four, will be closing in fifteen minutes for cleaning. If you'd like to buy food or drinks, please do so now. The café will reopen after Gold Coast.
+> 4号車のカフェ車両は清掃のため15分後に閉店します。食べ物や飲み物をお求めの方は今のうちにどうぞ。カフェはゴールドコースト駅の後に再開します。
+N: Also, a passenger has found a black umbrella in carriage two. If it's yours, please speak to a member of staff. Thank you for travelling with us.
+> また、2号車で黒い傘の落とし物がありました。お心当たりの方は係員にお申し出ください。ご乗車ありがとうございます。
+Q: Where is the announcement being made? | この放送はどこで行われていますか。
+- On a plane
+- On a bus
+- On a ship
+- On a train *
+E: Welcome aboard the Coastal Express... café car... carriage four とあり、列車内なので(D)が正解。
+Q: Why will the café car close? | カフェ車両はなぜ閉まるのですか。
+- It has run out of food.
+- It will be cleaned. *
+- The train is arriving at the last stop.
+- A staff member is on a break.
+E: will be closing in fifteen minutes for cleaning とあるので(B)が正解。
+Q: What has been found? | 何が見つかりましたか。
+- An umbrella *
+- A wallet
+- A phone
+- A ticket
+E: a passenger has found a black umbrella とあるので(A)が正解。

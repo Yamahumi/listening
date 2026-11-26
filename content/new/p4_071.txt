@@ -1,0 +1,260 @@
+=== p4-71 | Meeting | Software Rollout Schedule | 新システム導入の日程（図表問題） | F:GB
+G: New E-mail System Rollout | Department;Date | Human Resources;May 6 | Finance;May 13 | Customer Service;May 20 | Production;May 27
+N: Thanks, everyone. As you know, we're switching the whole company to a new e-mail system next month. The schedule on your handout shows when each department will move over.
+> 皆さん、ありがとう。ご存じのとおり、来月会社全体を新しいメールシステムに切り替えます。配布資料の日程表に、各部署が移行する日が載っています。
+N: I've just had a request from customer service. They have a big product launch that week, so they've asked to switch at the end of the month instead. They'll now go on the same day as production.
+> 先ほどカスタマーサービスから要望がありました。その週は大きな製品発売があるので、代わりに月末に切り替えたいとのことです。彼らは製造部と同じ日に移行することになります。
+N: On the day your department switches, please don't send any e-mails between twelve and two while the data is being transferred. A short training video will be sent to everyone next week.
+> 自部署が切り替わる日は、データ移行中の12時から2時の間はメールを送らないでください。来週、短い研修動画を全員に送ります。
+Q: What is the speaker mainly discussing? | 話し手は主に何について話していますか。
+- A product launch
+- A new e-mail system *
+- A department reorganization
+- A training program
+E: we're switching the whole company to a new e-mail system next month とあるので(B)が正解。
+Q!: Look at the graphic. When will the customer service department switch? | 図を見てください。カスタマーサービス部はいつ切り替えますか。
+- May 6
+- May 13
+- May 20
+- May 27 *
+E: カスタマーサービスは月末に変更し、製造部と同じ日に移行します。表で Production は5月27日なので(D)が正解。
+Q: What are listeners asked not to do? | 聞き手は何をしないよう求められていますか。
+- Send e-mails during a certain time *
+- Watch videos at work
+- Delete old messages
+- Use their phones in meetings
+E: please don't send any e-mails between twelve and two とあるので(A)が正解。
+
+=== p4-72 | Voicemail | Item Left at a Hotel | ホテルの忘れ物（留守電） | M
+N: Good morning. This message is for Ms. Laura Chen. This is Peter from the front desk at the Riverside Hotel. Our housekeeping staff found a laptop computer in your room after you checked out yesterday.
+> おはようございます。ローラ・チェン様へのメッセージです。リバーサイド・ホテルのフロントのピーターです。昨日チェックアウトされた後、客室係がお部屋でノートパソコンを見つけました。
+N: We're keeping it safe in our office. If you're still in the area, you're welcome to pick it up at the front desk any time. Please bring a photo ID.
+> 事務所で大切に保管しております。まだお近くにいらっしゃる場合は、いつでもフロントで受け取れます。写真付きの身分証明書をお持ちください。
+N: If you've already returned home, we can send it to you by courier. There's a shipping fee, which we can charge to the credit card you used for your stay. Please call us back and let us know which you'd prefer.
+> すでにご帰宅されている場合は、宅配便でお送りできます。送料がかかり、ご滞在時にお使いのクレジットカードに請求できます。折り返しお電話で、どちらがよろしいかお知らせください。
+Q: Why is the speaker calling? | 話し手はなぜ電話をしていますか。
+- To confirm a reservation
+- To report a found item *
+- To ask about a bill
+- To offer a room upgrade
+E: Our housekeeping staff found a laptop computer in your room とあり、忘れ物を知らせているので(B)が正解。
+Q: What should the listener bring to pick up the item? | 品物を受け取るには何を持っていくべきですか。
+- A room key
+- A receipt
+- Identification with a photo *
+- A credit card
+E: Please bring a photo ID とあるので(C)が正解。
+Q: How would the shipping fee be paid? | 送料はどのように支払われますか。
+- In cash at the hotel
+- By the hotel
+- By the courier company
+- With the listener's credit card *
+E: we can charge to the credit card you used for your stay とあるので(D)が正解。
+
+=== p4-73 | Advertisement | Auto Repair Shop | 自動車修理店（広告） | M:CA
+N: Is your car making strange noises? Bring it to Mason's Auto Repair, where our certified mechanics have been keeping cars on the road for over twenty-five years.
+> 車から変な音がしますか？マソン自動車修理店へお持ちください。当店の有資格整備士が25年以上にわたって車の安全な走行を支えてきました。
+N: We offer free inspections, and we'll always explain the cost before we start any work, so there are no surprises. Most repairs are finished the same day, and you can wait in our comfortable lounge with free Wi-Fi.
+> 無料点検を行っており、作業を始める前に必ず費用をご説明しますので、驚くようなことはありません。ほとんどの修理は当日中に完了し、無料Wi-Fi付きの快適なラウンジでお待ちいただけます。
+N: This month, students and seniors get fifteen percent off all repairs. Just show your ID when you drop off your car. Mason's Auto Repair, on Queen Street, across from the city library.
+> 今月は、学生と高齢者の方はすべての修理が15％割引。車をお預けになる際に身分証をご提示ください。マソン自動車修理店はクイーン通り、市立図書館の向かいです。
+Q: What does the business promise to do? | この店は何をすると約束していますか。
+- Explain costs before starting work *
+- Provide a free rental car
+- Pick up cars from customers' homes
+- Finish all repairs within an hour
+E: we'll always explain the cost before we start any work とあるので(A)が正解。
+Q: Who can receive a discount this month? | 今月は誰が割引を受けられますか。
+- First-time customers
+- Students and older people *
+- Library members
+- Customers who pay in cash
+E: students and seniors get fifteen percent off とあるので(B)が正解。
+Q: Where is the business located? | 店はどこにありますか。
+- Next to a school
+- Near a highway
+- Across from a library *
+- Inside a shopping mall
+E: on Queen Street, across from the city library とあるので(C)が正解。
+
+=== p4-74 | Talk | Introducing a Guest Lecturer | 大学での講演者紹介 | F
+N: Good afternoon, everyone, and welcome to this semester's final lecture in our business leadership series. I'm very pleased to introduce today's speaker, Dr. Marcus Webb.
+> 皆さん、こんにちは。ビジネス・リーダーシップ講座シリーズの今学期最後の講義へようこそ。本日の講演者マーカス・ウェッブ博士をご紹介できることを大変うれしく思います。
+N: Dr. Webb spent fifteen years as a manager at a major technology company before starting his own consulting firm. His latest book, The Quiet Leader, argues that the best managers are often those who listen more than they speak.
+> ウェッブ博士は大手テクノロジー企業で15年間マネージャーを務めた後、自身のコンサルティング会社を設立しました。最新作『静かなリーダー』では、最も優れた管理職とは話すよりも多く耳を傾ける人であることが多いと論じています。
+N: Dr. Webb will speak for about forty minutes, and then there'll be time for questions. Copies of his book are available in the lobby, and he's kindly agreed to sign them after the lecture.
+> ウェッブ博士には40分ほどお話しいただき、その後質問の時間を設けます。ご著書はロビーで販売しており、講義の後にサインしてくださることになっています。
+Q: Where most likely is the talk taking place? | この話はどこで行われていると考えられますか。
+- At a university *
+- At a bookstore
+- At a technology company
+- At a radio station
+E: this semester's final lecture in our business leadership series とあり、学期の講義なので大学の(A)が正解。
+Q: According to the speaker, what is Dr. Webb's book about? | 話し手によると、ウェッブ博士の本は何についてですか。
+- Starting a business
+- New technology
+- Good management *
+- Public speaking
+E: the best managers are often those who listen more than they speak と論じており、良い管理職のあり方についての本なので(C)が正解。
+Q: What will Dr. Webb do after the lecture? | ウェッブ博士は講義の後に何をしますか。
+- Attend a dinner
+- Sign books *
+- Meet students individually
+- Give an interview
+E: he's kindly agreed to sign them after the lecture とあるので(B)が正解。
+
+=== p4-75 | Radio | Concert Ticket Giveaway | コンサートチケットのプレゼント（ラジオ） | F:AU
+N: You're listening to Hits FM, and it's time for our weekly giveaway. This week we have two pairs of tickets to see the band Silver Coast at the Harbour Arena next Saturday.
+> お聴きの局はヒッツFM、毎週恒例のプレゼントの時間です。今週は来週土曜日にハーバー・アリーナで行われるバンド、シルバー・コーストのチケットをペアで2組ご用意しています。
+N: The concert sold out in less than an hour, so this is your last chance to see them. To enter, just call the studio when you hear their new single, which we'll play sometime in the next thirty minutes.
+> コンサートは1時間足らずで売り切れたので、これが彼らを見る最後のチャンスです。応募するには、これから30分以内のどこかで流す新曲が聞こえたら、スタジオにお電話ください。
+N: The tenth caller will win the tickets, plus a chance to meet the band backstage. Good luck, and stay tuned.
+> 10番目にお電話くださった方がチケットを獲得し、さらに楽屋でバンドに会えるチャンスもあります。幸運を祈ります。チャンネルはそのままで。
+Q: What is the speaker giving away? | 話し手は何をプレゼントしますか。
+- Concert tickets *
+- Music albums
+- Arena memberships
+- Band T-shirts
+E: two pairs of tickets to see the band Silver Coast とあるので(A)が正解。
+Q: Why does the speaker say, "this is your last chance to see them"? | 話し手はなぜ「これが彼らを見る最後のチャンスだ」と言っていますか。
+- The band is breaking up.
+- The tickets can no longer be bought. *
+- The band is moving overseas.
+- The arena is closing.
+E: 直前に The concert sold out in less than an hour とあり、もうチケットを買えないという意味なので(B)が正解。
+Q: How can listeners win? | 聞き手はどうすれば当選しますか。
+- By sending a text message
+- By answering a question
+- By being a specific caller *
+- By visiting the Web site
+E: The tenth caller will win the tickets とあるので(C)が正解。
+
+=== p4-76 | Tour | Winery Tour | ワイナリー見学 | M
+N: Welcome to Golden Hills Winery. My name is Luca, and my grandfather started this vineyard over sixty years ago. Today, we produce about two hundred thousand bottles a year.
+> ゴールデン・ヒルズ・ワイナリーへようこそ。ルカと申します。私の祖父が60年以上前にこのブドウ園を始めました。現在は年間約20万本を生産しています。
+N: We'll begin outside in the vineyard, where you'll learn how we grow our grapes without chemicals. Then we'll go down to the cellar, where the wine is stored in oak barrels. It's cool down there, so you may want a jacket.
+> まず外のブドウ畑から始め、化学薬品を使わずにブドウを育てる方法を学んでいただきます。それから地下のワイン貯蔵室へ下ります。ワインはオークの樽に貯蔵されています。下は涼しいので、上着があるといいでしょう。
+N: The tour finishes with a tasting of four of our wines, along with cheese from a local farm. For those who are driving, we also offer grape juice made from the same grapes.
+> ツアーの最後は、地元の農場のチーズとともに当園のワイン4種類の試飲です。運転される方には、同じブドウから作ったブドウジュースもご用意しています。
+Q: Who started the vineyard? | 誰がブドウ園を始めましたか。
+- The speaker's father
+- A local farmer
+- The speaker's grandfather *
+- A wine company
+E: my grandfather started this vineyard とあるので(C)が正解。
+Q: What does the speaker suggest about the cellar? | 話し手は貯蔵室について何を示唆していますか。
+- It is closed today.
+- It is cold. *
+- It is very small.
+- Photos are not allowed.
+E: It's cool down there, so you may want a jacket とあり、涼しい（寒い）場所なので(B)が正解。
+Q: What is offered to people who are driving? | 運転する人には何が提供されますか。
+- A free bottle of wine
+- A discount
+- A ride home
+- A non-alcoholic drink *
+E: we also offer grape juice made from the same grapes とあり、アルコールを含まない飲み物なので(D)が正解。
+
+=== p4-77 | Announcement | Hospital Visitor Information | 病院の面会案内 | F:CA
+N: Attention, visitors to Mercy General Hospital. Visiting hours on the patient floors are from ten a.m. to eight p.m. To protect our patients, we ask that no more than two visitors be in a patient's room at one time.
+> マーシー総合病院にご来院の皆様にお知らせします。病棟の面会時間は午前10時から午後8時までです。患者様を守るため、一度に病室に入れる面会者は2名までとさせていただきます。
+N: Please note that the main parking garage is currently being expanded, and only half of the spaces are available. Additional parking is available at the lot on Oak Street, with a free shuttle every fifteen minutes.
+> なお、メイン駐車場は現在拡張工事中で、半分の区画しか利用できません。オーク通りの駐車場もご利用いただけ、15分ごとに無料シャトルが運行しています。
+N: Our cafeteria on the first floor is open to visitors from seven a.m. to seven p.m. Thank you for helping us provide the best care for our patients.
+> 1階のカフェテリアは午前7時から午後7時まで面会者もご利用いただけます。最良の医療を提供するためのご協力に感謝いたします。
+Q: What rule does the speaker mention? | 話し手はどんな規則について述べていますか。
+- Visitors must wear masks.
+- Children are not allowed.
+- Only two visitors may be in a room. *
+- Visitors must sign in.
+E: no more than two visitors be in a patient's room at one time とあるので(C)が正解。
+Q: Why is parking limited? | なぜ駐車場が限られているのですか。
+- A garage is being expanded. *
+- A special event is taking place.
+- Spaces are reserved for staff.
+- Some spaces are being painted.
+E: the main parking garage is currently being expanded, and only half of the spaces are available とあるので(A)が正解。
+Q: What is available at the Oak Street lot? | オーク通りの駐車場では何が利用できますか。
+- Free parking all day
+- A cafeteria
+- Electric car chargers
+- A shuttle service *
+E: with a free shuttle every fifteen minutes とあるので(D)が正解。
+
+=== p4-78 | Voicemail | Kitchen Renovation Delay | 台所改装の遅れ（留守電） | M:GB
+N: Hello, Mrs. Hughes. It's Simon from Oakline Builders. I'm calling with an update on your kitchen renovation.
+> ヒューズ様、オークライン建設のサイモンです。台所の改装工事の最新状況をお知らせするためにお電話しました。
+N: Unfortunately, the supplier has told us that the marble countertop you chose won't arrive until the end of next week. That means we'll need to push back the completion date by about five days. I'm very sorry for the delay.
+> あいにく、お選びいただいた大理石の調理台は来週末まで届かないと業者から連絡がありました。そのため、完成日を5日ほど延ばす必要があります。遅れて大変申し訳ございません。
+N: In the meantime, my team can go ahead and install the lighting and paint the walls, so we won't lose any time on those. If you'd like to see some other countertops that are available right away, I can bring samples on Monday. Just give me a ring.
+> その間に、私のチームで照明の設置と壁の塗装を先に進められますので、それらの作業で時間を無駄にすることはありません。すぐに手に入る別の調理台をご覧になりたい場合は、月曜日に見本をお持ちします。お電話ください。
+Q: What is causing the delay? | 遅れの原因は何ですか。
+- Bad weather
+- A shortage of workers
+- A late delivery of material *
+- A design change
+E: the marble countertop you chose won't arrive until the end of next week とあり、資材の到着が遅れるので(C)が正解。
+Q: What will the speaker's team do in the meantime? | その間、話し手のチームは何をしますか。
+- Remove old cabinets
+- Work on other tasks *
+- Order a different countertop
+- Take a break
+E: my team can go ahead and install the lighting and paint the walls とあり、他の作業を進めるので(B)が正解。
+Q: What does the speaker offer to do? | 話し手は何をすると申し出ていますか。
+- Reduce the price
+- Finish the job early
+- Visit on the weekend
+- Show some alternatives *
+E: If you'd like to see some other countertops... I can bring samples とあり、代わりの品を見せると申し出ているので(D)が正解。
+
+=== p4-79 | News | Housing Market Report | 住宅市場の報告（ニュース） | F
+N: And now a look at the local housing market. According to a report released today by the Regional Realtors Association, home prices in the area rose by six percent over the past year.
+> 続いて地元の住宅市場です。地域不動産協会が本日発表した報告によると、この地域の住宅価格は過去1年間で6％上昇しました。
+N: The biggest increases were in neighborhoods close to the new subway line, where prices went up by as much as twelve percent. Experts say many young families are moving there because of the shorter commute to downtown.
+> 最も上昇したのは新しい地下鉄路線に近い地域で、価格は最大12％上がりました。専門家によると、中心街への通勤時間が短くなるため、多くの若い家族がそこに移り住んでいるとのことです。
+N: However, the report also found that the number of homes for sale fell by ten percent, making it harder for buyers to find a home. The association expects prices to continue rising next year, but at a slower rate.
+> しかし報告では、売りに出ている住宅の数が10％減り、買い手が家を見つけにくくなっていることもわかりました。協会は来年も価格が上昇を続けるものの、そのペースは緩やかになると予想しています。
+Q: Where were the biggest price increases? | 最も価格が上昇したのはどこですか。
+- Near a new subway line *
+- In the city center
+- Near the coast
+- In rural areas
+E: The biggest increases were in neighborhoods close to the new subway line とあるので(A)が正解。
+Q: Why are young families moving to those neighborhoods? | なぜ若い家族がそれらの地域に引っ越しているのですか。
+- The schools are better.
+- The homes are larger.
+- The commute is shorter. *
+- Prices are lower.
+E: because of the shorter commute to downtown とあるので(C)が正解。
+Q: What does the association expect next year? | 協会は来年どうなると予想していますか。
+- Prices will fall.
+- More homes will be built.
+- Interest rates will rise.
+- Prices will rise more slowly. *
+E: expects prices to continue rising next year, but at a slower rate とあるので(D)が正解。
+
+=== p4-80 | Talk | Town Hall on Flexible Work | 柔軟な働き方に関する全社集会 | M
+N: Good morning, everyone, and thanks for joining this town hall meeting. I'd like to announce a change that many of you have asked for. Starting in September, employees will be able to work from home up to two days a week.
+> 皆さん、おはようございます。全社集会にご参加いただきありがとうございます。多くの皆さんから要望のあった変更を発表します。9月から、社員は週2日まで在宅勤務ができるようになります。
+N: We tested this program with the marketing team for six months, and their productivity actually increased. Team members also reported feeling less stressed, since they spent less time commuting.
+> マーケティングチームでこの制度を6か月間試したところ、生産性はむしろ向上しました。通勤時間が減ったことで、ストレスが減ったとチームのメンバーも報告しています。
+N: Each team will decide which days its members work from home, so please discuss this with your manager. To support the change, the company will provide each of you with a laptop and a second monitor for your home office.
+> どの曜日に在宅勤務をするかは各チームで決めますので、上司と相談してください。この変更を支援するため、会社は皆さん一人ひとりに在宅用のノートパソコンと2台目のモニターを支給します。
+Q: What change is the speaker announcing? | 話し手はどんな変更を発表していますか。
+- A new office location
+- A change in vacation policy
+- The option to work remotely *
+- A shorter workweek
+E: employees will be able to work from home up to two days a week とあるので(C)が正解。
+Q: What happened during the test program? | 試験期間中に何がありましたか。
+- Productivity improved. *
+- Some employees quit.
+- Costs increased.
+- Communication problems occurred.
+E: their productivity actually increased とあるので(A)が正解。
+Q: What will the company provide? | 会社は何を支給しますか。
+- A transportation allowance
+- Office furniture
+- Internet service
+- Computer equipment *
+E: provide each of you with a laptop and a second monitor とあるので、コンピューター機器の(D)が正解。

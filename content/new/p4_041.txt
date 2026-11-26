@@ -1,0 +1,260 @@
+=== p4-41 | Speech | Founder's Farewell | 創業者の送別スピーチ | F
+N: Thank you all for being here tonight to celebrate Richard Moore, who founded this company thirty years ago in a small rented office with just three employees.
+> 30年前、わずか3人の社員と小さな賃貸事務所でこの会社を創業したリチャード・ムーアさんをお祝いするため、今夜お集まりいただきありがとうございます。
+N: Today, Moore Engineering has offices in six countries and more than two thousand employees. Richard always said that our success came from listening carefully to our clients, and that's a lesson all of us will continue to follow.
+> 現在、ムーア・エンジニアリングは6か国に事務所を持ち、2,000人以上の社員がいます。リチャードさんはいつも、私たちの成功は顧客の話を注意深く聞くことから生まれたと言っていました。それは私たち全員がこれからも守っていく教えです。
+N: Although Richard is stepping down as chairman, he's agreed to stay on as an advisor to the board. Now, before we have dinner, we've prepared a short video with messages from employees around the world.
+> リチャードさんは会長を退任されますが、取締役会の顧問として残ることを引き受けてくださいました。では夕食の前に、世界中の社員からのメッセージを集めた短い動画をご用意しましたのでご覧ください。
+Q: What is the purpose of the event? | このイベントの目的は何ですか。
+- To welcome a new chairman
+- To honor a company founder *
+- To open a new office
+- To celebrate an anniversary of a client
+E: to celebrate Richard Moore, who founded this company とあり、退任する創業者をたたえる会なので(B)が正解。
+Q: According to the speaker, what did Richard Moore believe? | 話し手によると、リチャード・ムーアは何を信じていましたか。
+- Listening to clients leads to success. *
+- Companies should grow slowly.
+- Employees should work overseas.
+- Small offices are more productive.
+E: our success came from listening carefully to our clients とあるので(A)が正解。
+Q: What will listeners do next? | 聞き手は次に何をしますか。
+- Eat dinner
+- Hear a speech from Richard
+- Vote for a new chairman
+- Watch a video *
+E: before we have dinner, we've prepared a short video... とあり、夕食の前に動画を見るので(D)が正解。
+
+=== p4-42 | News | New Bridge Opens | 新しい橋の開通（ニュース） | M:AU
+N: Good evening. After three years of construction, the new Riverside Bridge will open to traffic tomorrow morning at six. The bridge connects the city center with the growing suburb of Eastwood.
+> こんばんは。3年間の工事を経て、新しいリバーサイド橋が明日の朝6時に開通します。この橋は市の中心部と発展中の郊外イーストウッドを結びます。
+N: City officials say the bridge will cut travel time between the two areas from forty minutes to about fifteen. It also has a separate lane for bicycles and a wide walkway for pedestrians.
+> 市の担当者によると、この橋によって両地域間の移動時間が40分から約15分に短縮されます。また自転車専用レーンと歩行者用の広い歩道もあります。
+N: To celebrate the opening, the bridge will be closed to cars this Sunday so that residents can walk across it. There will be food stalls and live music on both sides of the river from ten a.m.
+> 開通を記念して、今週日曜日は住民が歩いて渡れるよう橋は車両通行止めになります。午前10時から川の両岸で屋台や生演奏が楽しめます。
+Q: What will happen tomorrow morning? | 明日の朝何が起こりますか。
+- A bridge will open to traffic. *
+- Construction will begin.
+- A road will close.
+- A new bus route will start.
+E: the new Riverside Bridge will open to traffic tomorrow morning at six とあるので(A)が正解。
+Q: According to city officials, what is a benefit of the bridge? | 市の担当者によると、橋の利点は何ですか。
+- It will lower taxes.
+- It will create jobs.
+- It will shorten travel time. *
+- It will reduce pollution.
+E: cut travel time between the two areas from forty minutes to about fifteen とあるので(C)が正解。
+Q: What can residents do on Sunday? | 住民は日曜日に何ができますか。
+- Drive across the bridge for free
+- Take a boat tour
+- Join a bicycle race
+- Walk across the bridge *
+E: the bridge will be closed to cars this Sunday so that residents can walk across it とあるので(D)が正解。
+
+=== p4-43 | Recorded message | Cinema Information Line | 映画館の自動音声案内 | F:CA
+N: Thank you for calling Starlight Cinemas. This week we're showing six films, including the new animated movie Ocean Friends, which is perfect for the whole family.
+> スターライト・シネマズにお電話いただきありがとうございます。今週は、家族みんなで楽しめる新作アニメ映画『オーシャン・フレンズ』を含む6作品を上映しています。
+N: For showtimes and ticket prices, press one. For information about our membership program, press two. Members get one free ticket for every five tickets they buy.
+> 上映時間と料金については1を、会員プログラムについては2を押してください。会員はチケットを5枚購入するごとに1枚無料になります。
+N: Please note that our theater on Grand Avenue is closed this week for seat replacement. All shows have been moved to our Maple Street location. Tickets can be purchased online or at the box office.
+> なお、グランド通りの劇場は座席交換のため今週休館しております。すべての上映はメープル通りの劇場に移っています。チケットはオンラインまたは窓口でお買い求めいただけます。
+Q: What does the speaker say about Ocean Friends? | 話し手は『オーシャン・フレンズ』について何と言っていますか。
+- It is suitable for families. *
+- It is sold out.
+- It is the last week of showing.
+- It won an award.
+E: perfect for the whole family とあるので(A)が正解。
+Q: What benefit do members receive? | 会員はどんな特典を受けられますか。
+- Free popcorn
+- Reserved seats
+- A free ticket after five purchases *
+- Early access to new films
+E: Members get one free ticket for every five tickets they buy とあるので(C)が正解。
+Q: Why is one theater closed? | なぜ1つの劇場が休館しているのですか。
+- It is moving to Maple Street.
+- It is being cleaned.
+- There is a staff shortage.
+- Its seats are being replaced. *
+E: closed this week for seat replacement とあるので(D)が正解。
+
+=== p4-44 | Workshop | Public Speaking Workshop | 人前で話す技術のワークショップ | M
+N: Hello, everyone, and welcome to today's public speaking workshop. I know many of you feel nervous when you speak in front of a group. That's completely normal. In fact, surveys show it's one of the most common fears people have.
+> 皆さん、こんにちは。本日の人前で話す技術のワークショップへようこそ。集団の前で話すと緊張する方が多いことは知っています。それはまったく普通のことです。実際、調査によると最もよくある不安の1つだそうです。
+N: Today we'll practice three techniques: controlling your breathing, using pauses effectively, and making eye contact with your audience.
+> 今日は3つのテクニックを練習します。呼吸を整えること、間を効果的に使うこと、そして聴衆と目を合わせることです。
+N: At the end of the session, each of you will give a two-minute talk to a small group. I'll record the talks on video so you can watch yourselves later. Don't worry, the recordings won't be shared with anyone else.
+> 最後に、一人ひとりが少人数のグループに向けて2分間のスピーチをします。後でご自身で見られるよう、スピーチは動画に録画します。ご心配なく、録画は他の誰にも共有されません。
+Q: What does the speaker say about feeling nervous? | 話し手は緊張することについて何と言っていますか。
+- It can be cured quickly.
+- It is very common. *
+- It affects only beginners.
+- It improves performance.
+E: That's completely normal... one of the most common fears とあるので(B)が正解。
+Q: What will listeners do at the end of the session? | 聞き手はセッションの最後に何をしますか。
+- Complete a survey
+- Watch a professional speaker
+- Give a short presentation *
+- Write a speech
+E: each of you will give a two-minute talk to a small group とあるので(C)が正解。
+Q: Why does the speaker say, "the recordings won't be shared with anyone else"? | 話し手はなぜ「録画は他の誰にも共有されない」と言っていますか。
+- To reassure the listeners *
+- To explain a company rule
+- To ask for permission
+- To apologize for a problem
+E: 直前に Don't worry と言っており、録画されることへの不安を和らげる意図なので(A)が正解。
+
+=== p4-45 | Voicemail | Job Offer Call | 採用のお知らせ（留守電） | F:GB
+N: Hello, Mr. Daniel Kim. This is Fiona Wells from the human resources department at Brookfield Publishing. I'm delighted to tell you that we'd like to offer you the position of senior editor.
+> ダニエル・キム様、ブルックフィールド出版人事部のフィオナ・ウェルズです。シニア編集者のポジションをオファーさせていただきたく、うれしいお知らせをいたします。
+N: The team was very impressed with your writing samples and your experience with children's books. I'll be sending the formal offer letter by e-mail this afternoon, including details about salary and benefits.
+> チームは文章のサンプルと児童書のご経験に大変感銘を受けました。給与や福利厚生の詳細を含む正式な内定通知書を、今日の午後メールでお送りします。
+N: We'd like you to start on the first of next month, if possible. Please look over the letter and let me know your decision by Friday. If you have any questions, feel free to call me back on oh two oh, seven nine four six, three one five two.
+> できれば来月1日から勤務を開始していただきたいと考えています。通知書をご確認のうえ、金曜日までにご決断をお知らせください。ご質問があれば、020 7946 3152まで気軽にお電話ください。
+Q: Why is the speaker calling? | 話し手はなぜ電話をしていますか。
+- To schedule an interview
+- To offer a job *
+- To request writing samples
+- To announce a new book
+E: we'd like to offer you the position of senior editor とあるので(B)が正解。
+Q: What impressed the team? | 何がチームに感銘を与えましたか。
+- The listener's education
+- The listener's language skills
+- The listener's management experience
+- The listener's experience with children's books *
+E: your writing samples and your experience with children's books とあるので(D)が正解。
+Q: What is the listener asked to do by Friday? | 聞き手は金曜日までに何をするよう求められていますか。
+- Sign a contract
+- Respond to an offer *
+- Visit the office
+- Send a reference
+E: let me know your decision by Friday とあり、オファーに返答するので(B)が正解。
+
+=== p4-46 | Announcement | Conference Shuttle Buses | 会議のシャトルバス案内（図表問題） | M
+G: Shuttle Bus Schedule | Route;Destination;Departs every | Red;Hotels downtown;15 minutes | Blue;Airport;30 minutes | Green;Train station;20 minutes | Yellow;Convention Center parking;10 minutes
+N: Good evening, and thank you for attending the first day of the International Food Industry Expo. Before you leave, I'd like to explain how to get back to your hotels.
+> こんばんは。国際食品産業博覧会の初日にご参加いただきありがとうございます。お帰りの前に、ホテルへの戻り方をご説明します。
+N: Free shuttle buses depart from the main entrance. Please check the schedule in your program. Most of you are staying at the hotels downtown, so you'll want to take that route. However, because of road construction on Fifth Street, tonight that route's buses will leave from the side entrance instead.
+> 無料シャトルバスは正面入口から出発します。プログラムの時刻表をご確認ください。皆さんのほとんどは中心街のホテルにお泊まりですので、その路線をご利用ください。ただし、5番街の道路工事のため、今夜はその路線のバスは代わりに通用口から出発します。
+N: Also, tomorrow's keynote speech will start thirty minutes earlier than planned, at eight thirty. We hope to see you there.
+> また、明日の基調講演は予定より30分早く、8時半に始まります。ぜひご参加ください。
+Q: Where is the announcement being made? | この放送はどこで行われていますか。
+- At an airport
+- At a hotel
+- At a trade exhibition *
+- At a train station
+E: the first day of the International Food Industry Expo とあり、博覧会の会場なので(C)が正解。
+Q: Look at the graphic. Which route will leave from a different location tonight? | 図を見てください。今夜はどの路線が別の場所から出発しますか。
+- Red *
+- Blue
+- Green
+- Yellow
+E: 中心街のホテル行きの路線が今夜は通用口から出発すると言っています。表で Hotels downtown 行きは Red なので(A)が正解。
+Q: What change is mentioned about tomorrow? | 明日についてどんな変更が述べられていますか。
+- A speaker has been replaced.
+- The expo will close early.
+- Shuttle buses will be free.
+- A speech will begin earlier. *
+E: tomorrow's keynote speech will start thirty minutes earlier than planned とあるので(D)が正解。
+
+=== p4-47 | Advertisement | Hotel Weekend Package | ホテルの週末プラン（広告） | F
+N: Looking for a relaxing weekend getaway? The Seabreeze Resort is just two hours from the city, right on the beautiful Pacific coast.
+> くつろげる週末旅行をお探しですか？シーブリーズ・リゾートは都心からわずか2時間、美しい太平洋岸に面しています。
+N: Our Weekend Escape package includes two nights in an ocean-view room, breakfast each morning, and a sixty-minute massage at our award-winning spa. Children under twelve stay and eat for free.
+> 週末エスケープ・プランには、オーシャンビューのお部屋での2泊、毎朝の朝食、受賞歴のあるスパでの60分マッサージが含まれます。12歳未満のお子様は宿泊と食事が無料です。
+N: Book before the end of April and receive a free upgrade to a suite, subject to availability. Visit seabreezeresort dot com or call our reservations team today.
+> 4月末までにご予約いただくと、空室状況に応じてスイートへの無料アップグレードを受けられます。seabreezeresort.com をご覧いただくか、今すぐ予約係にお電話ください。
+Q: What is included in the package? | プランには何が含まれていますか。
+- Dinner every night
+- A spa treatment *
+- Airport transportation
+- A boat tour
+E: a sixty-minute massage at our award-winning spa とあるので(B)が正解。朝食は含まれますが夕食は含まれません。
+Q: What is mentioned about children? | 子どもについて何が述べられていますか。
+- They can join a kids' club.
+- They must be over twelve.
+- Young children stay free. *
+- They get a free gift.
+E: Children under twelve stay and eat for free とあるので(C)が正解。
+Q: How can listeners get an upgrade? | 聞き手はどうすればアップグレードを受けられますか。
+- By booking before a certain date *
+- By staying three nights
+- By joining a membership
+- By booking online only
+E: Book before the end of April and receive a free upgrade とあるので(A)が正解。
+
+=== p4-48 | Talk | Product Launch: Wireless Earbuds | 新製品発表（ワイヤレスイヤホン） | M:CA
+N: Thank you for coming to the launch of the Echo Two, our newest wireless earbuds. Customers told us that the battery on the original Echo didn't last long enough, so we listened.
+> 最新のワイヤレスイヤホン「エコー2」の発表会にお越しいただきありがとうございます。初代エコーのバッテリーが長持ちしないというお客様の声を受け、改善しました。
+N: The Echo Two plays music for up to twelve hours on a single charge, twice as long as the original. It's also water-resistant, so you can wear it while exercising or even in the rain.
+> エコー2は1回の充電で最大12時間音楽を再生でき、初代の2倍です。また防水仕様なので、運動中や雨の中でも着用できます。
+N: The Echo Two will be available in stores and online starting next Monday. And everyone here today will receive a voucher for twenty-five percent off. You'll find it in the gift bag on your seat.
+> エコー2は来週月曜日から店頭とオンラインで発売されます。本日お越しの皆様には25％割引券を差し上げます。お席のギフトバッグに入っています。
+Q: What problem did customers have with the original product? | 初代の製品について顧客はどんな問題を抱えていましたか。
+- It was too expensive.
+- It was uncomfortable.
+- Its battery life was short. *
+- Its sound quality was poor.
+E: the battery on the original Echo didn't last long enough とあるので(C)が正解。
+Q: What feature of the new product is mentioned? | 新製品のどんな特徴が述べられていますか。
+- It is resistant to water. *
+- It is available in many colors.
+- It is lighter than other models.
+- It comes with a free case.
+E: It's also water-resistant とあるので(A)が正解。
+Q: What will listeners find on their seats? | 聞き手は席の上に何を見つけますか。
+- A product sample
+- A user manual
+- A survey form
+- A discount voucher *
+E: everyone here today will receive a voucher for twenty-five percent off. You'll find it in the gift bag on your seat とあるので(D)が正解。
+
+=== p4-49 | Radio | Youth Soccer League Registration | 少年サッカーリーグの登録案内（ラジオ） | F:AU
+N: This is Sports Talk on Radio Bayside. Parents, registration for the spring youth soccer league is now open for children aged six to fourteen. Games will be played on Saturday mornings at Bayside Park starting in March.
+> ラジオ・ベイサイドの『スポーツ・トーク』です。保護者の皆さん、6歳から14歳のお子さんを対象に、春の少年サッカーリーグの登録受付が始まりました。試合は3月から毎週土曜日の午前にベイサイド公園で行われます。
+N: The registration fee is forty dollars, which includes a team uniform and a ball. The league is also looking for volunteer coaches. No experience is necessary, as all coaches will receive free training.
+> 登録料は40ドルで、チームのユニフォームとボールが含まれます。リーグではボランティアのコーチも募集しています。コーチは全員無料で研修を受けられるので、経験は不要です。
+N: Registration closes on February twentieth, and spaces are limited, so sign up soon on the league's Web site.
+> 登録の締め切りは2月20日で、定員がありますので、リーグのウェブサイトでお早めにお申し込みください。
+Q: Who is the announcement mainly for? | このお知らせは主に誰に向けたものですか。
+- Professional players
+- Parents of young children *
+- Soccer fans
+- Park staff
+E: Parents, registration for the spring youth soccer league is now open... とあるので(B)が正解。
+Q: What is included in the registration fee? | 登録料には何が含まれていますか。
+- A uniform and a ball *
+- Transportation to games
+- Snacks
+- A season ticket
+E: which includes a team uniform and a ball とあるので(A)が正解。
+Q: What does the speaker say about volunteer coaches? | 話し手はボランティアのコーチについて何と言っていますか。
+- They must have experience.
+- They are paid a small fee.
+- They will be trained for free. *
+- They must register by March.
+E: all coaches will receive free training とあるので(C)が正解。
+
+=== p4-50 | Tour | Botanical Garden Tour | 植物園の見学ツアー | F
+N: Welcome to the Glenwood Botanical Garden. I'm Patricia, and I'll be your guide this afternoon. Our garden has more than four thousand types of plants from around the world.
+> グレンウッド植物園へようこそ。パトリシアです。今日の午後のガイドを務めます。当園には世界中から集めた4,000種類以上の植物があります。
+N: We'll start in the tropical greenhouse, where it's quite warm and humid, so you may want to leave your jackets in the lockers by the entrance. After that, we'll visit the Japanese garden, which was designed by a famous landscape architect from Kyoto.
+> まず熱帯温室から始めますが、そこはかなり暑く湿度が高いので、上着は入口のロッカーに預けた方がいいでしょう。その後、京都の有名な造園家が設計した日本庭園を訪れます。
+N: Please don't touch any of the plants, as some of them can cause skin irritation. The tour will end at our café, where you can try tea made from herbs grown right here in the garden.
+> 肌がかぶれる植物もありますので、植物には触らないでください。ツアーはカフェで終わり、園内で育てたハーブを使ったお茶を味わえます。
+Q: Why does the speaker suggest leaving jackets in lockers? | 話し手はなぜ上着をロッカーに預けるよう勧めていますか。
+- The greenhouse will be warm. *
+- Jackets might get dirty.
+- There is not much space.
+- Jackets are not allowed.
+E: it's quite warm and humid, so you may want to leave your jackets とあるので(A)が正解。
+Q: What does the speaker say about the Japanese garden? | 話し手は日本庭園について何と言っていますか。
+- It is closed for repairs.
+- It was designed by a well-known expert. *
+- It is the oldest part of the garden.
+- It has a tea house.
+E: designed by a famous landscape architect from Kyoto とあるので(B)が正解。
+Q: Why are listeners asked not to touch the plants? | 聞き手はなぜ植物に触らないよう求められていますか。
+- The plants are very rare.
+- The plants are for sale.
+- Some plants may harm their skin. *
+- Some plants were just planted.
+E: some of them can cause skin irritation とあるので(C)が正解。

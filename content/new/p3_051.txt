@@ -1,0 +1,324 @@
+=== p3-51 | Translating User Manuals | 取扱説明書の翻訳見積もり | W:F:女性, M:M:男性（翻訳会社）
+W: Hello, this is Rebecca Stone from Apex Kitchenware. We're starting to sell our products in Brazil and Mexico, so we need our user manuals translated into Portuguese and Spanish.
+> もしもし、エイペックス調理器具のレベッカ・ストーンです。ブラジルとメキシコで製品の販売を始めるので、取扱説明書をポルトガル語とスペイン語に翻訳してほしいんです。
+M: We'd be glad to help. How many pages are the manuals?
+> 喜んでお手伝いします。説明書は何ページありますか。
+W: There are six manuals, about twenty pages each. We'd need them by the end of next month.
+> 6冊で、それぞれ約20ページです。来月末までに必要です。
+M: That's no problem. Our translators specialize in technical documents, and each translation is checked by a second translator before delivery.
+> 問題ありません。当社の翻訳者は技術文書を専門としていて、各翻訳は納品前に別の翻訳者が確認します。
+W: That's good to know. Accuracy is important, especially for the safety instructions.
+> それは安心です。特に安全上の注意については正確さが大切ですから。
+M: Absolutely. If you e-mail me the files, I'll send you a detailed price quote by tomorrow morning.
+> もちろんです。ファイルをメールでお送りいただければ、明日の朝までに詳しい見積もりをお送りします。
+Q: Why does the woman need translations? | 女性はなぜ翻訳を必要としていますか。
+- Her company is entering new markets. *
+- Her company is hiring foreign staff.
+- She is planning a business trip.
+- A client has complained about a manual.
+E: We're starting to sell our products in Brazil and Mexico とあり、新しい市場に進出するので(A)が正解。
+Q: What does the man say about his company's translations? | 男性は自社の翻訳について何と言っていますか。
+- They are the cheapest available.
+- They can be completed in one week.
+- They are reviewed by another translator. *
+- They include design services.
+E: each translation is checked by a second translator before delivery とあるので(C)が正解。
+Q: What does the man ask the woman to do? | 男性は女性に何をするよう頼んでいますか。
+- Visit his office
+- Sign a contract
+- Pay a deposit
+- Send some documents *
+E: If you e-mail me the files... と、ファイルを送るよう頼んでいるので(D)が正解。
+
+=== p3-52 | Landscaping the Office Entrance | 社屋入口の植栽工事 | M:M:男性, W:F:女性（造園業者）
+M: Thanks for coming out, Ms. Baker. As you can see, the area in front of our building looks a bit empty. We'd like to make it more welcoming for visitors.
+> ベイカーさん、お越しいただきありがとうございます。ご覧のとおり、建物の前が少し殺風景なんです。来客にとってもっと感じのいい場所にしたいと思っています。
+W: I see. I'd suggest some low bushes along the walkway and a few flower beds near the entrance. We could also add a couple of benches.
+> なるほど。歩道沿いに低い植え込みを、入口近くにいくつか花壇を作るのがいいと思います。ベンチを2つほど置くこともできます。
+M: Benches would be nice. Employees could eat lunch outside when the weather's good. But we don't have staff to water plants every day.
+> ベンチはいいですね。天気がいいときは社員が外で昼食をとれます。ただ、毎日植物に水をやる人手がないんです。
+W: That's not a problem. I'd recommend plants that don't need much water, and we can install an automatic watering system.
+> 問題ありません。あまり水を必要としない植物をお勧めしますし、自動散水装置も設置できます。
+M: Perfect. How soon could you start?
+> 完璧です。いつごろ始められますか。
+W: We're booked for the next two weeks, but we could begin on the fifteenth. I'll put together a design and an estimate and e-mail them to you on Monday.
+> 今後2週間は予定が埋まっていますが、15日から始められます。設計図と見積もりを作成して、月曜日にメールでお送りします。
+Q: What does the man want to do? | 男性は何をしたいと思っていますか。
+- Expand a parking lot
+- Improve the area outside a building *
+- Open an outdoor café
+- Repair a walkway
+E: 建物の前を来客にとって感じよくしたいと言っているので、建物の外の場所を良くする(B)が正解。
+Q: What concern does the man mention? | 男性はどんな懸念を述べていますか。
+- The cost of the project
+- The size of the area
+- Daily maintenance of plants *
+- The noise from construction
+E: we don't have staff to water plants every day と言っているので(C)が正解。
+Q: What will the woman do on Monday? | 女性は月曜日に何をしますか。
+- Send a plan and a price estimate *
+- Start planting flowers
+- Install a watering system
+- Visit the site again
+E: I'll put together a design and an estimate and e-mail them to you on Monday とあるので(A)が正解。作業開始は15日です。
+
+=== p3-53 | Bicycle Repair | 自転車の修理 | W:F:女性（客）, M:M:男性（店員）:AU
+W: Hi. The brakes on my bike have been making a strange noise, and they don't seem to work as well as they used to.
+> こんにちは。自転車のブレーキが変な音を立てていて、以前ほど効かない気がするんです。
+M: Let me have a look. Hmm, the brake pads are almost completely worn out. I'd recommend replacing them today. It's not safe to ride like this.
+> 見てみましょう。うーん、ブレーキパッドがほとんどすり減っていますね。今日交換することをお勧めします。このまま乗るのは危険です。
+W: How long will that take? I ride to work every day.
+> どのくらいかかりますか。毎日自転車で通勤しているんです。
+M: About thirty minutes. I can also give the whole bike a tune-up while I'm at it. The chain could use some oil, too.
+> 30分ほどです。ついでに自転車全体の点検整備もできますよ。チェーンにも油を差した方がよさそうです。
+W: Sure, go ahead. Is there a café around here where I can wait?
+> ええ、お願いします。近くに待てるカフェはありますか。
+M: There's one right next door. They make great coffee. I'll text you when the bike's ready.
+> すぐ隣にあります。コーヒーがおいしいですよ。自転車ができたらメッセージを送ります。
+Q: Why did the woman bring her bicycle to the shop? | 女性はなぜ自転車を店に持ってきたのですか。
+- A tire is flat.
+- The brakes are not working well. *
+- The chain is broken.
+- She wants to sell it.
+E: The brakes on my bike have been making a strange noise, and they don't seem to work as well とあるので(B)が正解。
+Q: Why does the woman say, "I ride to work every day"? | 女性はなぜ「毎日自転車で通勤している」と言っていますか。
+- To explain why she needs the bike back soon *
+- To ask for a stronger bike
+- To complain about traffic
+- To request a discount
+E: 修理時間を尋ねた直後の発言で、すぐに自転車が必要だという事情を伝えています。(A)が正解。
+Q: What will the man do when the bike is ready? | 自転車ができたら男性は何をしますか。
+- Deliver it to her office
+- Call the café
+- Send her a message *
+- Clean the bike
+E: I'll text you when the bike's ready とあるので(C)が正解。
+
+=== p3-54 | Choosing a Party Venue | 忘年会の会場選び（図表問題） | M:M:男性, W:F:女性
+G: Venue Options | Venue;Capacity;Parking | Hillside Hall;60;Yes | Rosewood Inn;90;No | Lakeview Club;120;Yes | Grand Pavilion;200;Yes
+M: Olivia, I've narrowed down the venues for our year-end party. Here's the list.
+> オリビア、年末パーティーの会場候補を絞り込んだよ。これがリストだ。
+W: Thanks. How many people do you expect?
+> ありがとう。何人来ると思う？
+M: Around eighty employees, plus some guests, so maybe a hundred in total.
+> 社員が80人ほどに来客が少し、合計で100人くらいかな。
+W: Then the first two places are too small. The Grand Pavilion is beautiful, but it would feel empty with only a hundred people.
+> それなら最初の2つは狭すぎるわね。グランド・パビリオンは素敵だけど、100人だけだとがらんとしちゃう。
+M: I agree. And we definitely need parking, since many people will drive from the suburbs.
+> 同感だ。それに郊外から車で来る人が多いから、駐車場は絶対に必要だね。
+W: Then that settles it. Could you call them today to check if December eighteenth is available?
+> じゃあ決まりね。今日電話して、12月18日が空いているか確認してくれる？
+M: Sure. I'll also ask about their catering menu.
+> いいよ。ケータリングのメニューについても聞いておく。
+Q: What event are the speakers planning? | 話し手たちは何のイベントを計画していますか。
+- A product launch
+- A company party *
+- A client meeting
+- A wedding
+E: our year-end party（年末パーティー）とあり、社員が参加するので(B)が正解。
+Q: Look at the graphic. Which venue will the speakers most likely choose? | 図を見てください。話し手たちはどの会場を選ぶと考えられますか。
+- Hillside Hall
+- Rosewood Inn
+- Lakeview Club *
+- Grand Pavilion
+E: 約100人なので最初の2つは狭すぎ、グランド・パビリオンは広すぎます。残るのは収容120人で駐車場ありの Lakeview Club なので(C)が正解。
+Q: What will the man ask about? | 男性は何について尋ねますか。
+- Parking fees
+- Decorations
+- Music options
+- Food service *
+E: I'll also ask about their catering menu とあり、料理の提供について聞くので(D)が正解。
+
+=== p3-55 | Presentation Rehearsal | プレゼンのリハーサル | W:F:女性, M:M:男性
+W: Thanks for listening to my rehearsal, Mark. What did you think? I'm presenting this to the board of directors on Thursday.
+> マーク、リハーサルを聞いてくれてありがとう。どうだった？木曜日に取締役会で発表するの。
+M: The content was excellent. Your data on customer growth was very convincing. But it ran about fifteen minutes over the time limit.
+> 内容は素晴らしかったよ。顧客増加のデータはとても説得力があった。でも制限時間を15分ほど超えていたね。
+W: Oh, really? I didn't realize it was that long.
+> えっ、本当？そんなに長いとは気づかなかった。
+M: You could shorten the section about our history. Most of the board members already know it well.
+> 会社の歴史の部分を短くできると思う。取締役のほとんどはもうよく知っているから。
+W: That's true. I'll cut that part down to one slide. Anything else?
+> そうね。その部分はスライド1枚に減らすわ。他には？
+M: Just one thing. Some of the charts were hard to read from the back of the room. You might want to make the text larger.
+> あと1つだけ。部屋の後ろからだと読みにくいグラフがいくつかあった。文字を大きくした方がいいかもしれない。
+Q: Who will the woman give her presentation to? | 女性は誰にプレゼンをしますか。
+- New employees
+- Potential customers
+- Company directors *
+- Investors from overseas
+E: I'm presenting this to the board of directors とあるので(C)が正解。
+Q: What problem does the man mention? | 男性はどんな問題を述べていますか。
+- The presentation was too long. *
+- Some data was incorrect.
+- The room was too small.
+- The speaker talked too quickly.
+E: it ran about fifteen minutes over the time limit とあるので(A)が正解。データはむしろ説得力があったと褒めています。
+Q: What does the man suggest about the charts? | 男性はグラフについて何を提案していますか。
+- Adding more colors
+- Removing some of them
+- Printing them as handouts
+- Making the text bigger *
+E: You might want to make the text larger とあるので(D)が正解。
+
+=== p3-56 | Finding the Loading Dock | 搬入口がわからない配達員 | M:M:男性（配達員）, W:F:女性（受付）
+M: Hi, I have a delivery of twelve boxes of printer paper for Corbin Associates. Where should I bring them?
+> こんにちは、コービン・アソシエイツ宛てにプリンター用紙12箱のお届けです。どこに持っていけばいいですか。
+W: Oh, large deliveries have to go through the loading dock. You can't bring them through the main lobby.
+> あら、大きな配達物は搬入口を通さないといけないんです。正面ロビーからは入れられません。
+M: I see. I couldn't find it. I've been driving around the building for ten minutes.
+> そうですか。見つからなかったんです。建物の周りを10分も回っていました。
+W: A lot of drivers have that problem. It's behind the building, but you have to enter from Lincoln Street, not Main Street.
+> 多くの運転手さんがそう言います。建物の裏にあるのですが、メイン通りではなくリンカーン通りから入らないといけないんです。
+M: Lincoln Street. Got it. Will someone be there to sign for the boxes?
+> リンカーン通りですね。わかりました。誰か受け取りのサインをしてくれる人はいますか。
+W: I'll call our facilities manager now and ask him to meet you there.
+> 今から施設管理者に電話して、そちらで待っていてもらうよう頼みます。
+Q: What is the man delivering? | 男性は何を配達していますか。
+- Office furniture
+- Paper supplies *
+- Computer equipment
+- Food for a party
+E: twelve boxes of printer paper とあるので、紙類の(B)が正解。
+Q: What does the woman imply when she says, "A lot of drivers have that problem"? | 女性が「多くの運転手さんがそう言います」と言うとき、何を示唆していますか。
+- The loading dock is hard to find. *
+- Parking is not allowed nearby.
+- Deliveries are often late.
+- Traffic is heavy on Main Street.
+E: 男性が搬入口を見つけられなかったと言ったことへの返答です。続けて場所を説明しているので、搬入口がわかりにくいという意味の(A)が正解。
+Q: What will the woman do next? | 女性は次に何をしますか。
+- Sign for the delivery
+- Draw a map
+- Move the man's truck
+- Contact a coworker *
+E: I'll call our facilities manager now とあるので、同僚に連絡する(D)が正解。
+
+=== p3-57 | Signing Up for a Pottery Class | 陶芸教室の申し込み | W:F:女性（客）, M:M:男性（受付）:CA
+W: Hi. I saw a poster about the beginners' pottery class here at the community center. Is there still space?
+> こんにちは。このコミュニティセンターの初心者向け陶芸教室のポスターを見ました。まだ空きはありますか。
+M: Let me see. The Tuesday evening class is full, but there are three spots left in the Saturday morning class.
+> 確認します。火曜夜のクラスは満員ですが、土曜午前のクラスなら3枠残っています。
+W: Saturday morning works for me. How much does it cost?
+> 土曜午前で大丈夫です。おいくらですか。
+M: It's one hundred and twenty dollars for eight weeks. That includes all the clay and the use of our kilns. If you're a member of the community center, you get twenty percent off.
+> 8週間で120ドルです。粘土代と窯の使用料がすべて含まれています。コミュニティセンターの会員なら20％引きになります。
+W: I'm not a member. How do I join?
+> 会員ではありません。どうすれば入会できますか。
+M: Membership is thirty dollars a year, and you'd save more than that on this class alone. I can sign you up right now if you have a photo ID.
+> 年会費は30ドルで、このクラスだけでもそれ以上お得になります。写真付きの身分証があれば今すぐ入会手続きができますよ。
+Q: Where does the conversation take place? | 会話はどこで行われていますか。
+- At an art museum
+- At a community center *
+- At a craft store
+- At a school
+E: the beginners' pottery class here at the community center とあるので(B)が正解。
+Q: What is included in the price of the class? | 教室の料金には何が含まれていますか。
+- A membership fee
+- A set of tools to take home
+- Materials and equipment use *
+- A final exhibition
+E: That includes all the clay and the use of our kilns とあり、材料と設備の使用料が含まれるので(C)が正解。
+Q: Why does the man recommend becoming a member? | 男性はなぜ会員になることを勧めていますか。
+- The woman would save money. *
+- Members get priority booking.
+- Classes are only open to members.
+- Members receive a newsletter.
+E: you'd save more than that on this class alone（このクラスだけで年会費以上お得）と言っているので(A)が正解。
+
+=== p3-58 | Test-Driving a Car | 試乗 | M:M:男性（販売員）, W:F:女性（客）
+M: So, how did you like the test drive?
+> それで、試乗はいかがでしたか。
+W: It was very smooth, and it's much quieter than my current car. I'm a little worried about the size, though. I have to park on a narrow street in front of my house.
+> とても滑らかで、今の車よりずっと静かでした。ただ、大きさが少し心配です。家の前の狭い道に駐車しないといけないので。
+M: That's a common concern. This model comes with a rear camera and parking sensors, which make it much easier to park in tight spaces.
+> よくあるご心配です。このモデルにはバックカメラと駐車センサーが付いているので、狭い場所でもずっと駐車しやすくなります。
+W: That would help. What kind of fuel efficiency does it get?
+> それは助かります。燃費はどのくらいですか。
+M: It's a hybrid, so it uses about forty percent less fuel than a standard model of the same size.
+> ハイブリッド車なので、同じ大きさの通常モデルより燃料が約40％少なくて済みます。
+W: Impressive. Could you give me a price quote, including the trade-in value of my current car?
+> すごいですね。今の車の下取り価格も含めた見積もりをいただけますか。
+M: Of course. Let me take a look at your car and then we'll sit down and go over the numbers.
+> もちろんです。お車を拝見してから、座って金額をご説明しますね。
+Q: What concern does the woman mention? | 女性はどんな懸念を述べていますか。
+- The car is too expensive.
+- The car might be hard to park. *
+- The car is too noisy.
+- The car has too few seats.
+E: 大きさが心配で「家の前の狭い道に駐車しないといけない」と言っているので(B)が正解。静かさはむしろ褒めています。
+Q: What does the man say about the model? | 男性はそのモデルについて何と言っていますか。
+- It is the newest model.
+- It is available in many colors.
+- It uses less fuel than similar cars. *
+- It has a long warranty.
+E: it uses about forty percent less fuel than a standard model of the same size とあるので(C)が正解。
+Q: What will the man most likely do next? | 男性は次に何をすると考えられますか。
+- Schedule another test drive
+- Show the woman a different model
+- Call a bank
+- Inspect the woman's car *
+E: Let me take a look at your car と言っているので、女性の車を見る(D)が正解。
+
+=== p3-59 | Cracked Phone Screen | スマホ画面の修理 | W:F:女性（客）, M:M:男性（店員）
+W: Hi. I dropped my phone this morning, and the screen cracked. Can you fix it?
+> こんにちは。今朝スマートフォンを落として画面が割れてしまいました。直してもらえますか。
+M: Let me take a look. Yes, we can replace the screen. It'll cost ninety-five dollars, and it takes about two hours.
+> 拝見します。はい、画面を交換できます。95ドルで、2時間ほどかかります。
+W: Two hours is fine. Will I lose any of my photos or contacts?
+> 2時間なら大丈夫です。写真や連絡先は消えてしまいますか。
+M: No, your data won't be affected. But I'd recommend backing everything up anyway, just in case.
+> いいえ、データには影響ありません。ただ、念のためすべてバックアップを取っておくことをお勧めします。
+W: Okay. Do you also sell protective cases? I don't want this to happen again.
+> わかりました。保護ケースも売っていますか。二度とこんなことにならないようにしたいので。
+M: We do. They're on the wall over there. If you buy one with the repair, you'll get ten dollars off.
+> はい。あちらの壁にございます。修理と一緒にお買い上げいただくと10ドル引きになります。
+Q: Why is the woman visiting the store? | 女性はなぜ店を訪れていますか。
+- To buy a new phone
+- To get a phone repaired *
+- To change her phone plan
+- To return a case
+E: the screen cracked. Can you fix it? と言っているので(B)が正解。
+Q: What does the man recommend? | 男性は何を勧めていますか。
+- Making a copy of her data *
+- Buying a new phone
+- Coming back tomorrow
+- Turning off the phone
+E: I'd recommend backing everything up anyway とあり、データの複製を取るよう勧めているので(A)が正解。
+Q: How can the woman get a discount? | 女性はどうすれば割引を受けられますか。
+- By paying in cash
+- By joining a membership program
+- By buying a case with the repair *
+- By completing a survey
+E: If you buy one with the repair, you'll get ten dollars off とあるので(C)が正解。
+
+=== p3-60 | Planning a Team Retreat | チーム合宿の計画（3人） | W:F:女性（エレン）, M:M:男性, W2:F:女性2（ゾーイ）
+M: Ellen, Zoe, the director approved our budget for a team retreat next month. Any ideas on where we should go?
+> エレン、ゾーイ、部長が来月のチーム合宿の予算を承認してくれたよ。どこに行くか案はある？
+W: What about the Pine Lodge in the mountains? It's only a two-hour drive, and they have meeting rooms as well as hiking trails.
+> 山のパイン・ロッジはどう？車で2時間だけだし、会議室もハイキングコースもあるわ。
+W2: I've heard good things about it, but some of our team members don't drive. We'd need to arrange transportation.
+> 評判はいいけど、チームには車を運転しない人もいるわ。交通手段を手配しないと。
+M: We could rent a minibus. That would actually be cheaper than paying for everyone's gas.
+> マイクロバスを借りればいい。そのほうが全員のガソリン代を払うより安いくらいだ。
+W: Good idea. I'll contact the lodge to see if they have rooms for fifteen people on the twelfth and thirteenth.
+> いい考えね。12日と13日に15人分の部屋があるか、ロッジに問い合わせてみるわ。
+W2: And I'll create a survey to ask everyone what activities they'd like to do.
+> それなら私は、みんながどんな活動をしたいかアンケートを作るわ。
+Q: What did the director approve? | 部長は何を承認しましたか。
+- A new hire
+- Funding for a trip *
+- A vacation request
+- A change in office hours
+E: the director approved our budget for a team retreat とあり、合宿のための資金なので(B)が正解。
+Q: What concern does Zoe mention? | ゾーイはどんな懸念を述べていますか。
+- The lodge is too expensive.
+- The trip is too long.
+- Some people cannot drive there. *
+- The weather may be bad.
+E: some of our team members don't drive. We'd need to arrange transportation と言っているので(C)が正解。
+Q: What will Zoe do? | ゾーイは何をしますか。
+- Rent a minibus
+- Call the lodge
+- Book meeting rooms
+- Create a questionnaire *
+E: I'll create a survey to ask everyone... とあるので(D)が正解。ロッジに連絡するのはエレンです。

@@ -1,0 +1,319 @@
+=== p3-71 | Missing Dairy Shipment | 乳製品の入荷漏れ | M:M:男性（店長）, W:F:女性（店員）
+W: Mr. Ross, the dairy delivery came this morning, but there's no milk in it. Only yogurt and cheese.
+> ロスさん、今朝乳製品の配送が来たのですが、牛乳が入っていません。ヨーグルトとチーズだけです。
+M: No milk? That's our best-selling item. The shelves will be empty by noon.
+> 牛乳がない？一番の売れ筋なのに。昼までに棚が空になってしまう。
+W: I called the supplier. They said there was a problem with one of their trucks, and they can't deliver the milk until tomorrow morning.
+> 仕入れ先に電話しました。トラックの1台に問題があって、牛乳は明日の朝まで届けられないそうです。
+M: That's not good enough. Can you call Green Valley Farms? They've helped us before in situations like this.
+> それでは困る。グリーン・バレー・ファームに電話してくれる？以前にもこういうときに助けてもらったことがあるんだ。
+W: Sure. If they can deliver today, how much should I order?
+> はい。今日届けてもらえる場合、どのくらい注文すればいいですか。
+M: Enough for one day. About two hundred bottles. And please put up a sign apologizing to customers in the meantime.
+> 1日分で十分だ。200本くらい。それと、その間はお客様へのお詫びの掲示を出しておいてくれ。
+Q: What problem does the woman report? | 女性はどんな問題を報告していますか。
+- A delivery did not include an item. *
+- Some products were expired.
+- A refrigerator is broken.
+- A truck blocked the entrance.
+E: the dairy delivery came this morning, but there's no milk in it とあり、配送に品物が含まれていなかったので(A)が正解。
+Q: Why does the man mention Green Valley Farms? | 男性はなぜグリーン・バレー・ファームに触れていますか。
+- It sells cheaper milk.
+- It might provide help quickly. *
+- It is the store's main supplier.
+- It recently opened nearby.
+E: They've helped us before in situations like this とあり、急ぎで助けてくれる可能性があるので(B)が正解。
+Q: What does the man ask the woman to do in the meantime? | 男性は女性にその間何をするよう頼んでいますか。
+- Lower some prices
+- Clean the shelves
+- Post a notice for customers *
+- Call the original supplier again
+E: please put up a sign apologizing to customers in the meantime とあるので(C)が正解。
+
+=== p3-72 | Audio Problems in an Online Meeting | オンライン会議の音声トラブル | W:F:女性, M:M:男性
+W: Hi, Dennis. Can you hear me? You were cutting out during the meeting just now. We missed most of your sales update.
+> デニス、聞こえる？さっきの会議中、あなたの音声が途切れていたの。売上報告のほとんどが聞き取れなかったわ。
+M: Oh no. I'm working from a café today, and the Wi-Fi here isn't very reliable.
+> しまった。今日はカフェで仕事をしていて、ここのWi-Fiがあまり安定していないんだ。
+W: That explains it. The director wants to hear your update before the end of the day, though.
+> それでなのね。でも部長は今日中にあなたの報告を聞きたがっているわ。
+M: I'll be back home in about an hour. My connection there is much better.
+> 1時間ほどで家に戻るよ。家の回線の方がずっといいんだ。
+W: How about recording a short video of your update when you get home? I can share it with everyone.
+> 家に着いたら、報告を短い動画に録画してみたら？私が皆に共有できるわ。
+M: Good idea. I'll also send my slides to you so people can look at the numbers.
+> いい考えだね。数字を見てもらえるよう、スライドも君に送るよ。
+Q: What problem does the woman mention? | 女性はどんな問題を述べていますか。
+- The man missed a meeting.
+- The man's audio was unclear. *
+- A presentation file was missing.
+- The meeting started late.
+E: You were cutting out during the meeting（音声が途切れていた）とあるので(B)が正解。
+Q: Why does the man say, "I'll be back home in about an hour"? | 男性はなぜ「1時間ほどで家に戻る」と言っていますか。
+- To explain he can give the update later *
+- To ask for the day off
+- To cancel a meeting
+- To complain about the café
+E: 家の回線の方がよいと続けており、帰宅後なら報告できることを示しています。(A)が正解。
+Q: What does the woman suggest? | 女性は何を提案していますか。
+- Moving to a different café
+- Calling the director
+- Rescheduling the meeting
+- Recording a video *
+E: How about recording a short video of your update...? と提案しているので(D)が正解。
+
+=== p3-73 | Elevator Out of Service | エレベーター停止中の家具搬入 | M:M:男性（配送員）, W:F:女性（客）
+M: Good morning, Ms. Price. We're here to deliver your new sofa and bookshelf. But the building manager told us the elevator is out of service today.
+> おはようございます、プライスさん。新しいソファと本棚をお届けに来ました。ですが、建物の管理人から今日はエレベーターが使えないと言われまして。
+W: Oh no, I forgot about that. They're doing maintenance on it. I'm on the sixth floor.
+> あら、忘れていました。点検中なんです。私は6階なんです。
+M: The bookshelf is fine. We can carry it up the stairs. But the sofa is too heavy and wide for the stairwell.
+> 本棚は大丈夫です。階段で運べます。でもソファは重すぎて、階段には幅が広すぎます。
+W: I see. When is the elevator supposed to be working again?
+> そうですか。エレベーターはいつまた動く予定ですか。
+M: The manager said tomorrow morning. We could come back with the sofa tomorrow afternoon at no extra charge.
+> 管理人は明日の朝だと言っていました。追加料金なしで、明日の午後にソファを持って伺えます。
+W: That works. I'll be home all day tomorrow.
+> それで大丈夫です。明日は一日中家にいます。
+Q: What is the problem? | 問題は何ですか。
+- An item was damaged.
+- The wrong address was given.
+- An elevator cannot be used. *
+- A delivery truck broke down.
+E: the elevator is out of service today とあるので(C)が正解。
+Q: What will the men deliver today? | 配送員たちは今日何を届けますか。
+- A bookshelf *
+- A sofa
+- A table
+- A bed
+E: The bookshelf is fine. We can carry it up the stairs とあり、今日は本棚を運ぶので(A)が正解。ソファは明日です。
+Q: What does the man offer? | 男性は何を申し出ていますか。
+- A discount
+- A smaller sofa
+- An extra worker
+- A free second delivery *
+E: We could come back with the sofa tomorrow afternoon at no extra charge と、追加料金なしの再配達を申し出ているので(D)が正解。
+
+=== p3-74 | Nominating a Colleague | 同僚を表彰に推薦 | W:F:女性, M:M:男性
+W: Jim, have you seen the e-mail about the company's Excellence Awards? Nominations close on Friday.
+> ジム、会社のエクセレンス賞についてのメールを見た？推薦は金曜日に締め切りよ。
+M: I did. I'm thinking of nominating Ayumi from the IT team. She worked weekends for a month to move our customer data to the new system.
+> 見たよ。ITチームのアユミを推薦しようと思っているんだ。顧客データを新しいシステムに移すために、1か月間週末も働いてくれたんだ。
+W: That's a great choice. Thanks to her, we didn't lose a single customer record.
+> 素晴らしい人選ね。彼女のおかげで、顧客記録が1件も失われなかったもの。
+M: Exactly. The nomination form asks for comments from at least two coworkers. Would you be willing to write one?
+> そうなんだ。推薦用紙には少なくとも2人の同僚のコメントが必要なんだ。書いてもらえる？
+W: Of course. When do you need it?
+> もちろん。いつまでに必要？
+M: By Thursday, if possible. That gives me time to put everything together before the deadline.
+> できれば木曜日までに。そうすれば締め切り前にすべてまとめる時間ができる。
+Q: What are the speakers discussing? | 話し手たちは何について話していますか。
+- A job opening
+- An award nomination *
+- A new computer system
+- A customer complaint
+E: the company's Excellence Awards の推薦について話しているので(B)が正解。
+Q: What did Ayumi do? | アユミは何をしましたか。
+- She trained new employees.
+- She won a contract.
+- She transferred data to a new system. *
+- She organized a company event.
+E: She worked weekends for a month to move our customer data to the new system とあるので(C)が正解。
+Q: What does the man ask the woman to do? | 男性は女性に何をするよう頼んでいますか。
+- Write a comment *
+- Contact Ayumi
+- Submit a form
+- Attend a ceremony
+E: The nomination form asks for comments from at least two coworkers. Would you be willing to write one? とあるので(A)が正解。
+
+=== p3-75 | Wholesale Bread for a Hotel | ホテル向けパンの卸 | M:M:男性（ホテル）, W:F:女性（パン店）:GB
+M: Hi, this is Philip Dunn, the food and beverage manager at the Kensington Hotel. We're looking for a new bakery to supply bread for our breakfast buffet.
+> もしもし、ケンジントン・ホテルの料飲部長、フィリップ・ダンです。朝食ビュッフェのパンを納めてくれる新しいパン屋を探しているんです。
+W: We'd love to work with you. What kind of quantities are you thinking of?
+> ぜひご一緒させてください。どのくらいの量をお考えですか。
+M: About three hundred rolls and fifty loaves a day. The most important thing for us is that the bread arrives fresh by six a.m.
+> 1日にロールパン約300個と食パン50斤です。一番重要なのは、朝6時までに焼きたてが届くことです。
+W: That's no problem. Our bakers start at two in the morning, and we already deliver to several cafés in your area.
+> 問題ありません。当店のパン職人は午前2時から作業を始めますし、そちらの地域のカフェ数軒にすでに配達しています。
+M: Excellent. Could we try a sample delivery before signing a contract?
+> 素晴らしい。契約の前に試しに配達してもらえますか。
+W: Of course. I can send a selection tomorrow morning, free of charge. Your chef can taste them and let us know what he thinks.
+> もちろんです。明日の朝、無料でいくつか見繕ってお届けします。シェフに味見していただいて、ご感想をお聞かせください。
+Q: Who most likely is the woman? | 女性は誰だと考えられますか。
+- A hotel chef
+- A bakery representative *
+- A café owner
+- A delivery driver
+E: ホテルからパンの供給について相談され、自店のパン職人や配達について説明しているので、パン店の担当者の(B)が正解。
+Q: What is most important to the man? | 男性にとって最も重要なことは何ですか。
+- A low price
+- Organic ingredients
+- A wide variety of products
+- Early morning delivery *
+E: The most important thing for us is that the bread arrives fresh by six a.m. とあるので(D)が正解。
+Q: What will the woman do tomorrow? | 女性は明日何をしますか。
+- Visit the hotel
+- Sign a contract
+- Send free samples *
+- Meet the chef
+E: I can send a selection tomorrow morning, free of charge とあるので(C)が正解。
+
+=== p3-76 | Inviting a Keynote Speaker | 基調講演者の依頼 | W:F:女性（主催者）, M:M:男性（講演者）
+W: Dr. Allen, this is Kim Sato from the Northern Retail Association. We'd like to invite you to give the keynote speech at our annual conference in September.
+> アレン博士、北部小売業協会のキム・サトウです。9月の年次会議で基調講演をお願いしたくお電話しました。
+M: Thank you for thinking of me. What topic did you have in mind?
+> 声をかけてくださってありがとうございます。どんなテーマをお考えですか。
+W: We read your recent book on how online shopping is changing customer behavior. Our members would love to hear about that.
+> オンラインショッピングが消費者行動をどう変えているかについての最近のご著書を拝読しました。会員たちはぜひその話を聞きたいと思っています。
+M: I'd be happy to. What dates are we talking about?
+> 喜んで。日程はいつですか。
+W: The conference is September twelfth to fourteenth, and the keynote would be on the morning of the twelfth. We'd cover your travel and hotel, of course.
+> 会議は9月12日から14日で、基調講演は12日の午前です。もちろん交通費とホテル代はこちらで負担します。
+M: Let me check my calendar. I may be in Singapore that week. I'll e-mail you by tomorrow to confirm.
+> 予定を確認させてください。その週はシンガポールにいるかもしれません。明日までにメールで確認のご連絡をします。
+Q: Why is the woman calling? | 女性はなぜ電話をしていますか。
+- To invite a speaker to an event *
+- To order some books
+- To book a hotel room
+- To schedule an interview
+E: We'd like to invite you to give the keynote speech と言っているので(A)が正解。
+Q: What did the man recently do? | 男性は最近何をしましたか。
+- He moved to Singapore.
+- He opened a store.
+- He published a book. *
+- He joined an association.
+E: We read your recent book... とあり、最近本を出版したことがわかるので(C)が正解。
+Q: What will the man do by tomorrow? | 男性は明日までに何をしますか。
+- Book a flight
+- Send a speech outline
+- Call the association
+- Confirm his availability *
+E: I'll e-mail you by tomorrow to confirm と、都合を確認して連絡すると言っているので(D)が正解。
+
+=== p3-77 | Website Redesign Feedback | ウェブサイト刷新への意見（3人） | M:M:男性（デザイン会社）, W:F:女性（ハンナ）, W2:F:女性2（ルーシー）
+M: Thanks for meeting with us, Hannah and Lucy. What did you think of the first design for your new Web site?
+> ハンナさん、ルーシーさん、お時間をいただきありがとうございます。新しいウェブサイトの最初のデザインはいかがでしたか。
+W: Overall, we really like it. The colors match our brand, and the home page looks much cleaner than our current one.
+> 全体的にとても気に入っています。色が当社のブランドに合っていますし、トップページが今のものよりずっとすっきりしています。
+W2: One concern, though. More than half of our customers visit the site on their phones, and the product photos look too small on a mobile screen.
+> ただ、気になる点が1つ。お客様の半数以上がスマートフォンでサイトを見るのですが、モバイル画面だと商品写真が小さすぎるんです。
+M: That's a good point. We can make the images fill the full width of the screen on mobile devices.
+> ごもっともです。モバイル端末では画像が画面の幅いっぱいに表示されるようにできます。
+W: Great. And could you add a search bar at the top of every page? Customers often can't find specific items.
+> よかった。それと全ページの上部に検索バーを付けてもらえますか。お客様が特定の商品を見つけられないことが多いので。
+M: Certainly. We'll make these changes and show you a revised version next Wednesday.
+> かしこまりました。これらを修正して、来週水曜日に修正版をお見せします。
+Q: What do the women like about the design? | 女性たちはデザインのどこを気に入っていますか。
+- Its simple home page *
+- Its fast loading speed
+- Its large photos
+- Its many languages
+E: the home page looks much cleaner than our current one とあり、すっきりしたトップページを気に入っているので(A)が正解。
+Q: What concern does Lucy mention? | ルーシーはどんな懸念を述べていますか。
+- The colors are too bright.
+- The site is slow.
+- Images are too small on phones. *
+- Prices are hard to find.
+E: the product photos look too small on a mobile screen とあるので(C)が正解。
+Q: What will the man do next Wednesday? | 男性は来週水曜日に何をしますか。
+- Launch the Web site
+- Take new product photos
+- Train the women's staff
+- Present an updated design *
+E: show you a revised version next Wednesday とあるので(D)が正解。
+
+=== p3-78 | Office Recycling Program | 社内のリサイクル | W:F:女性, M:M:男性
+W: Hi, Brian. I noticed that a lot of plastic bottles are being thrown away with regular trash in the break room.
+> ブライアン、休憩室でペットボトルがたくさん普通のごみと一緒に捨てられているのに気づいたの。
+M: I've noticed that too. I think it's because the recycling bin is hidden behind the refrigerator. Most people don't even know it's there.
+> 僕も気づいていたよ。リサイクル用の箱が冷蔵庫の後ろに隠れているからだと思う。ほとんどの人はあることすら知らないんだ。
+W: That makes sense. We should move it next to the trash can and put up a sign.
+> なるほど。ごみ箱の隣に移して、表示を貼るべきね。
+M: Good idea. Also, the city now collects paper for recycling separately. We could put a paper bin near the printers.
+> いい考えだね。それに市が今は紙を分別して回収しているんだ。プリンターの近くに紙用の箱を置いてもいいね。
+W: Let's do it. I'll ask the office manager to order a few more bins.
+> そうしましょう。オフィスマネージャーに箱をいくつか追加注文してもらうよう頼むわ。
+M: And I'll write a short e-mail to everyone explaining the new system.
+> じゃあ僕は新しい仕組みを説明する短いメールを全員に書くよ。
+Q: What problem does the woman mention? | 女性はどんな問題を述べていますか。
+- The break room is dirty.
+- Bottles are not being recycled. *
+- The refrigerator is broken.
+- Trash is not collected regularly.
+E: plastic bottles are being thrown away with regular trash とあり、リサイクルされていないので(B)が正解。
+Q: According to the man, why is there a problem? | 男性によると、なぜ問題が起きているのですか。
+- A bin is difficult to see. *
+- The city changed its rules.
+- There are not enough trash cans.
+- Employees are too busy.
+E: the recycling bin is hidden behind the refrigerator とあるので(A)が正解。
+Q: What will the man do? | 男性は何をしますか。
+- Order new bins
+- Move a refrigerator
+- Make a sign
+- Send a message to staff *
+E: I'll write a short e-mail to everyone explaining the new system とあるので(D)が正解。箱の注文はオフィスマネージャーに頼みます。
+
+=== p3-79 | Renting a Piano | ピアノのレンタル | M:M:男性（客）, W:F:女性（店員）
+M: Hi. My daughter just started piano lessons, and I'm thinking of buying a piano. But I'm not sure she'll stick with it.
+> こんにちは。娘がピアノを習い始めたので、ピアノを買おうか考えているんです。でも、続くかどうかわからなくて。
+W: That's very common. Many parents choose our rental program. You can rent a piano for forty-five dollars a month.
+> よくあることです。多くの親御さんが当店のレンタルプログラムを選ばれます。月45ドルでピアノを借りられます。
+M: That sounds reasonable. What happens if she decides she wants to continue?
+> 手頃ですね。娘が続けたいと決めた場合はどうなりますか。
+W: You can buy the piano at any time, and all the rent you've paid in the first year will be taken off the price.
+> いつでもピアノを購入でき、最初の1年間にお支払いいただいたレンタル料はすべて価格から差し引かれます。
+M: That's a great deal. Is delivery included?
+> それはお得ですね。配送料は含まれていますか。
+W: Delivery is free, and we'll tune it for you once it's in your home. We could deliver as early as this Saturday.
+> 配送は無料で、ご自宅に設置した後に調律もいたします。最短で今週土曜日にお届けできます。
+Q: Why is the man unsure about buying a piano? | 男性はなぜピアノを買うことに迷っているのですか。
+- He does not have enough space.
+- His daughter may not continue lessons. *
+- Pianos are too expensive.
+- He plans to move soon.
+E: I'm not sure she'll stick with it（娘が続くかわからない）と言っているので(B)が正解。
+Q: What does the woman say about the rental program? | 女性はレンタルプログラムについて何と言っていますか。
+- It requires a two-year contract.
+- It is only for beginners.
+- Rent can be applied to a purchase. *
+- It includes free lessons.
+E: all the rent you've paid in the first year will be taken off the price とあり、レンタル料を購入代金に充てられるので(C)が正解。
+Q: What will happen after the piano is delivered? | ピアノが届いた後、何が行われますか。
+- It will be tuned. *
+- It will be insured.
+- A teacher will visit.
+- A payment will be collected.
+E: we'll tune it for you once it's in your home とあるので(A)が正解。
+
+=== p3-80 | ATM Kept the Card | ATMにカードが吸い込まれた | W:F:女性（客）, M:M:男性（銀行員）:CA
+W: Excuse me. I was using the ATM outside, and it kept my bank card. The screen just said, "Card retained."
+> すみません。外のATMを使っていたら、銀行カードが出てこなくなったんです。画面には「カードをお預かりしました」とだけ出ていました。
+M: I'm sorry about that. It sometimes happens when the card's magnetic strip is damaged. I can get it out for you, but the machine is only opened once a day, at five p.m.
+> 申し訳ございません。カードの磁気部分が傷んでいると起こることがあります。お取り出しはできますが、機械は1日1回、午後5時にしか開けないんです。
+W: Five? I need cash for a taxi to the airport in an hour.
+> 5時ですか？1時間後に空港へ行くタクシー代として現金が必要なんです。
+M: In that case, I can help you withdraw cash here at the counter. I'll just need to see your passport or driver's license.
+> それでしたら、こちらの窓口で現金を引き出すお手伝いができます。パスポートか運転免許証を拝見するだけで結構です。
+W: Here's my passport. And what about my card?
+> パスポートです。カードはどうなりますか。
+M: Since it might be damaged, I'll order you a new one. It'll be mailed to your home address within a week.
+> 傷んでいるかもしれませんので、新しいカードを発行します。1週間以内にご自宅住所に郵送されます。
+Q: What happened to the woman's card? | 女性のカードはどうなりましたか。
+- It was stolen.
+- It expired.
+- It was kept by a machine. *
+- It was left in a taxi.
+E: the ATM... kept my bank card とあるので(C)が正解。
+Q: Why does the woman say, "I need cash for a taxi to the airport in an hour"? | 女性はなぜ「1時間後に空港へ行くタクシー代として現金が必要だ」と言っていますか。
+- To ask for directions to the airport
+- To show she cannot wait until five *
+- To request a larger withdrawal
+- To complain about the bank's hours
+E: 5時まで機械が開かないと聞いた直後の発言で、それまで待てないことを伝えています。(B)が正解。
+Q: What will the man do about the card? | 男性はカードについてどうしますか。
+- Return it at five p.m.
+- Repair it at the counter
+- Cancel her account
+- Arrange for a replacement *
+E: I'll order you a new one. It'll be mailed to your home address とあるので(D)が正解。

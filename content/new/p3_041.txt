@@ -1,0 +1,330 @@
+=== p3-41 | Reserving Train Seats | 列車の座席予約 | W:F:女性（客）, M:M:男性（駅員）:GB
+W: Hi. I need two tickets on the express train to Edinburgh tomorrow morning. Are there any seats left?
+> こんにちは。明日の朝のエディンバラ行き特急の切符を2枚お願いしたいのですが、空席はありますか。
+M: Let me check. The eight o'clock train is almost full, but I can find you two seats. They wouldn't be next to each other, though.
+> 確認します。8時の列車はほぼ満席ですが、2席はご用意できます。ただ、隣同士にはなりません。
+W: Hmm, I'm traveling with my colleague, and we were hoping to go over our presentation on the way.
+> うーん、同僚と一緒に行くので、移動中にプレゼンの確認をしたいと思っていたんです。
+M: Then the nine fifteen train might be better. There are plenty of seats together, and there's a table you can work at.
+> それなら9時15分の列車の方がいいかもしれません。並びの席が十分ありますし、作業できるテーブルもあります。
+W: What time does that one arrive? Our meeting starts at two.
+> それは何時に着きますか。会議は2時に始まるんです。
+M: It gets in at twelve forty, so you'd have plenty of time. And if you buy return tickets today, you'll save fifteen percent.
+> 12時40分着なので、十分時間があります。また、今日往復切符をお買いになると15％お得です。
+Q: Why does the woman want to sit with her colleague? | 女性はなぜ同僚と並んで座りたいのですか。
+- To share a meal
+- To prepare for a presentation *
+- To discuss travel plans
+- To save money
+E: we were hoping to go over our presentation on the way と言っているので(B)が正解。
+Q: Why does the woman say, "Our meeting starts at two"? | 女性はなぜ「会議は2時に始まる」と言っていますか。
+- To ask for an earlier train
+- To explain why she is in a hurry now
+- To check whether a train will arrive in time *
+- To change the date of her trip
+E: 9時15分の列車を勧められ「何時に着くか」と尋ねた流れで、会議に間に合うかを確認する意図です。(C)が正解。
+Q: How can the woman save money? | 女性はどうすればお金を節約できますか。
+- By buying return tickets today *
+- By choosing an earlier train
+- By using a student card
+- By booking online
+E: if you buy return tickets today, you'll save fifteen percent とあるので(A)が正解。
+
+=== p3-42 | Scheduling Software Training | 顧客管理ソフトの研修日程 | M:M:男性, W:F:女性
+M: Priya, the trainer for our new customer database is coming next week. Which day would work best for your team?
+> プリヤ、新しい顧客データベースの研修講師が来週来るんだ。君のチームは何曜日が一番都合がいい？
+W: Monday and Tuesday are difficult. We're preparing the quarterly sales report, and it's due on Wednesday.
+> 月曜と火曜は難しいわ。四半期の売上報告書を準備していて、水曜日が締め切りなの。
+M: How about Thursday morning? The trainer can do a three-hour session from nine to twelve.
+> 木曜日の午前はどう？講師は9時から12時まで3時間の研修ができるそうだ。
+W: Thursday's fine, but three hours is a long time for everyone to be away from the phones. Could we split it into two shorter sessions?
+> 木曜日は大丈夫だけど、3時間も全員が電話から離れるのは長いわ。短い研修2回に分けられない？
+M: Good idea. Half the team could attend from nine to ten thirty, and the other half from ten thirty to twelve.
+> いい考えだね。チームの半分が9時から10時半、残りの半分が10時半から12時に参加すればいい。
+W: Perfect. I'll make a list of who's going to each session and send it to you this afternoon.
+> 完璧ね。どちらの回に誰が参加するかリストを作って、今日の午後に送るわ。
+Q: Why is the woman's team busy on Monday and Tuesday? | 女性のチームはなぜ月曜と火曜が忙しいのですか。
+- They are meeting clients.
+- They are moving offices.
+- They are finishing a report. *
+- They are attending a conference.
+E: We're preparing the quarterly sales report, and it's due on Wednesday とあるので(C)が正解。
+Q: What does the woman suggest? | 女性は何を提案していますか。
+- Hiring another trainer
+- Dividing a training session into two *
+- Holding the training online
+- Moving the training to next month
+E: Could we split it into two shorter sessions? と提案しているので(B)が正解。
+Q: What will the woman send this afternoon? | 女性は今日の午後に何を送りますか。
+- A sales report
+- A training manual
+- A meeting agenda
+- A list of participants *
+E: I'll make a list of who's going to each session and send it to you とあるので(D)が正解。
+
+=== p3-43 | Wrong Item Delivered | 注文と違う商品が届いた | W:F:女性（客）, M:M:男性（オペレーター）
+M: Thank you for calling Brightway Home Goods. How may I help you?
+> ブライトウェイ・ホームグッズにお電話ありがとうございます。ご用件をお伺いします。
+W: Hi. I ordered a set of white bath towels from your Web site, but the package I received contains gray ones.
+> もしもし。ウェブサイトで白いバスタオルのセットを注文したのですが、届いた荷物にはグレーのタオルが入っていました。
+M: I apologize for that. Can you give me your order number?
+> 申し訳ございません。注文番号を教えていただけますか。
+W: Sure, it's B-four-four-zero-two.
+> はい、B4402です。
+M: Thank you. I see the mistake. We'll ship the white towels to you today by express delivery. As for the gray ones, you can keep them. There's no need to send them back.
+> ありがとうございます。誤りを確認しました。本日、白いタオルを速達でお送りします。グレーのものはそのままお使いください。返送の必要はございません。
+W: Oh, that's very generous. Thank you.
+> まあ、ご親切に。ありがとうございます。
+M: You're welcome. I'll also e-mail you a coupon for ten percent off your next order.
+> どういたしまして。次回のご注文に使える10％割引クーポンもメールでお送りします。
+Q: What is the woman's problem? | 女性の問題は何ですか。
+- She received the wrong color. *
+- Her package was damaged.
+- She was charged twice.
+- Her order has not arrived.
+E: 白いタオルを注文したのにグレーのものが届いたと言っているので、違う色が届いたという(A)が正解。
+Q: What does the man say about the gray towels? | 男性はグレーのタオルについて何と言っていますか。
+- They will be picked up tomorrow.
+- They must be returned within a week.
+- The woman can keep them. *
+- They can be exchanged at a store.
+E: As for the gray ones, you can keep them とあるので(C)が正解。
+Q: What will the woman receive by e-mail? | 女性はメールで何を受け取りますか。
+- A shipping label
+- A receipt
+- A tracking number
+- A discount coupon *
+E: I'll also e-mail you a coupon for ten percent off とあるので(D)が正解。
+
+=== p3-44 | Booking a Photo Studio | 撮影スタジオの予約（図表問題） | M:M:男性, W:F:女性
+G: Lumen Studio Rental Rates | Studio;Size;Price per hour | Studio A;Small;$40 | Studio B;Medium;$65 | Studio C;Large;$90 | Studio D;Extra large;$120
+M: Hana, we need to book a studio for the photo shoot of our new furniture collection. I've got the price list from Lumen Studio here.
+> ハナ、新しい家具コレクションの撮影のためにスタジオを予約しないと。ルーメン・スタジオの料金表があるよ。
+W: Great. Since we're photographing sofas and dining tables, the small and medium studios won't have enough space.
+> いいわね。ソファやダイニングテーブルを撮影するから、小と中のスタジオでは広さが足りないわ。
+M: Right. Should we get the extra large one, just to be safe?
+> そうだね。念のため、特大のスタジオにする？
+W: I don't think that's necessary. We're only shooting one piece at a time. The large studio should be enough, and it'll keep us within budget.
+> その必要はないと思う。一度に1点ずつしか撮影しないし。大のスタジオで十分だし、予算内に収まるわ。
+M: Okay. How many hours should I book?
+> わかった。何時間予約すればいい？
+W: Let's say four. And could you ask whether they provide lighting equipment? Ours is being repaired.
+> 4時間にしましょう。それと、照明機材を貸してもらえるか聞いてくれる？うちのは修理中なの。
+Q: What will the speakers photograph? | 話し手たちは何を撮影しますか。
+- Clothing
+- Furniture *
+- Food
+- Cars
+E: the photo shoot of our new furniture collection とあり、ソファやテーブルを撮影するので(B)が正解。
+Q!: Look at the graphic. How much per hour will the speakers most likely pay? | 図を見てください。話し手たちは1時間あたりいくら支払うと考えられますか。
+- $40
+- $65
+- $90 *
+- $120
+E: 小・中は狭すぎ、特大は不要で「大のスタジオで十分」と決めています。表で Large は Studio C の$90なので(C)が正解。
+Q: What does the woman ask the man to find out? | 女性は男性に何を確認するよう頼んでいますか。
+- Whether lighting equipment is available *
+- Whether a photographer can be hired
+- Whether parking is free
+- Whether the studio is open on weekends
+E: could you ask whether they provide lighting equipment? と頼んでいるので(A)が正解。
+
+=== p3-45 | Recruiting Interns | インターン募集の準備（3人） | W:F:女性（マネージャー）, M:M:男性（ショーン）, W2:F:女性2（ニーナ）
+W: Sean, Nina, the university career fair is two weeks from now. Are we ready to recruit summer interns?
+> ショーン、ニーナ、大学の就職フェアは2週間後よ。夏のインターン募集の準備はできている？
+M: Almost. I've reserved our booth, and the posters are being printed. We'll pick them up on Monday.
+> ほぼ。ブースを予約して、ポスターは今印刷中です。月曜日に受け取ります。
+W2: But last year, a lot of students asked what kind of projects interns would work on, and we didn't have clear answers.
+> でも昨年は、インターンがどんなプロジェクトに携わるのかを多くの学生に聞かれて、はっきり答えられなかったんです。
+W: Good point. Nina, could you ask each department to describe one project an intern could help with?
+> いい指摘ね。ニーナ、インターンが手伝えるプロジェクトを各部署に1つずつ説明してもらうよう頼んでくれる？
+W2: Sure. I'll put the descriptions together in a handout.
+> はい。説明をまとめて配布資料にします。
+M: We should also bring a few current employees who started as interns. Students would probably like to hear from them directly.
+> インターンから入社した社員を何人か連れていくのもいいですね。学生は直接話を聞きたいと思いますよ。
+W: Great idea, Sean. Let's do that.
+> いい考えね、ショーン。そうしましょう。
+Q: What event are the speakers preparing for? | 話し手たちは何のイベントの準備をしていますか。
+- A product launch
+- A job fair *
+- A training workshop
+- A graduation ceremony
+E: the university career fair（大学の就職フェア）でインターンを募集する準備をしているので(B)が正解。
+Q: What problem happened last year? | 昨年どんな問題がありましたか。
+- The booth was too small.
+- The posters arrived late.
+- Few students visited the booth.
+- Some questions could not be answered well. *
+E: 学生にプロジェクトの内容を聞かれて we didn't have clear answers とあるので(D)が正解。
+Q: What does Sean suggest? | ショーンは何を提案していますか。
+- Printing more posters
+- Inviting former interns to the event *
+- Visiting each department
+- Offering higher pay
+E: bring a few current employees who started as interns と提案しています。元インターンの社員を連れていくので(B)が正解。
+
+=== p3-46 | Theater Tickets at the Hotel | ホテルで観劇チケットを手配 | M:M:男性（客）, W:F:女性（コンシェルジュ）
+M: Hi. My wife and I would like to see a musical tonight. Can you recommend one?
+> こんにちは。妻と今夜ミュージカルを観たいのですが、おすすめはありますか。
+W: Certainly. Starlight Avenue is very popular right now. It won several awards this year, and the theater is just a five-minute walk from the hotel.
+> かしこまりました。『スターライト・アベニュー』が今とても人気です。今年いくつも賞を取っていて、劇場はホテルから徒歩5分です。
+M: That sounds good. Are there still tickets available?
+> いいですね。まだチケットはありますか。
+W: Let me check online. There are a few seats left in the balcony for eighty dollars each. The main floor is sold out.
+> オンラインで確認します。2階席が1枚80ドルで数席残っています。1階席は売り切れです。
+M: The balcony is fine. Could you book two for us? You can charge them to our room.
+> 2階席で構いません。2枚予約してもらえますか。部屋付けでお願いします。
+W: Of course. The show starts at seven thirty. Would you like me to reserve a table at a restaurant nearby for dinner beforehand?
+> かしこまりました。開演は7時半です。事前の夕食に、近くのレストランの席もお取りしましょうか。
+M: Yes, that would be great. Something Italian, if possible.
+> はい、それは助かります。できればイタリア料理で。
+Q: What does the woman say about the musical? | 女性はミュージカルについて何と言っていますか。
+- It has received awards. *
+- It is ending soon.
+- It is suitable for children.
+- It is the longest-running show.
+E: It won several awards this year とあるので(A)が正解。
+Q: How will the man pay for the tickets? | 男性はどのようにチケット代を支払いますか。
+- In cash
+- At the theater
+- By adding them to his hotel bill *
+- With a gift card
+E: You can charge them to our room（部屋付けで）と言っているので、ホテルの請求に加える(C)が正解。
+Q: What does the woman offer to do? | 女性は何をすると申し出ていますか。
+- Call a taxi
+- Upgrade the seats
+- Print a map
+- Make a dinner reservation *
+E: Would you like me to reserve a table at a restaurant nearby for dinner beforehand? と申し出ているので(D)が正解。
+
+=== p3-47 | Suit Alterations | スーツの丈直し | W:F:女性（店員）, M:M:男性（客）
+M: Hi. I bought this suit here last week, but the trousers are a little too long. Could you shorten them?
+> こんにちは。先週ここでこのスーツを買ったのですが、ズボンが少し長いんです。裾を短くしてもらえますか。
+W: Of course. Alterations are free for suits purchased in our store. Let me take some measurements.
+> もちろんです。当店でお買い上げのスーツはお直しが無料です。採寸させていただきますね。
+M: Great. How long will it take? I need it for a wedding on Saturday.
+> よかった。どのくらいかかりますか。土曜日の結婚式で着るんです。
+W: Normally it takes about a week, because our tailor is very busy this month.
+> 今月は仕立て職人がとても忙しいので、通常1週間ほどかかります。
+M: Oh, the wedding is in four days.
+> ああ、結婚式は4日後なんです。
+W: I understand. For an extra fifteen dollars, we can have it ready by Friday afternoon. Would that be all right?
+> 承知しました。追加料金15ドルで、金曜日の午後までに仕上げることができます。それでよろしいですか。
+M: Yes, that's fine. I'll come and pick it up after work on Friday.
+> はい、それで結構です。金曜日の仕事帰りに取りに来ます。
+Q: What does the man want? | 男性は何を望んでいますか。
+- To return a suit
+- To have some trousers shortened *
+- To buy a new shirt
+- To order a custom suit
+E: Could you shorten them?（ズボンの裾を短くしてほしい）と言っているので(B)が正解。
+Q: Why does the man say, "the wedding is in four days"? | 男性はなぜ「結婚式は4日後だ」と言っていますか。
+- To ask for a discount
+- To invite the woman
+- To indicate that a week is too long *
+- To explain why he needs a new suit
+E: 通常1週間かかると聞いた直後の発言で、それでは間に合わないことを伝えています。女性が急ぎの対応を提案していることからも(C)が正解。
+Q: What will the man pay extra for? | 男性は何に追加料金を払いますか。
+- Faster service *
+- A higher-quality fabric
+- Delivery to his home
+- A second fitting
+E: For an extra fifteen dollars, we can have it ready by Friday afternoon とあり、仕上げを早めるための料金なので(A)が正解。
+
+=== p3-48 | A New Pastry Supplier | 新しい焼き菓子の仕入れ | W:F:女性（カフェ店主）, M:M:男性（業者）
+M: Thanks for meeting with me, Ms. Ortiz. I brought samples of our pastries. These are our best-selling almond croissants.
+> オルティスさん、お時間をいただきありがとうございます。当社の焼き菓子のサンプルをお持ちしました。こちらが一番人気のアーモンドクロワッサンです。
+W: Mmm, these are delicious. My customers have been asking for more breakfast options, so this could be perfect.
+> うーん、おいしいですね。お客様から朝食メニューを増やしてほしいと言われていたので、これはぴったりかもしれません。
+M: We deliver fresh every morning before six, so they'd be ready when you open.
+> 毎朝6時前に焼きたてをお届けしますので、開店時には準備が整っています。
+W: That's convenient. What's the minimum order?
+> それは便利ですね。最低注文数はどのくらいですか。
+M: Two dozen pastries a day. But for new customers, we offer a one-month trial with no minimum, so you can see what sells well.
+> 1日2ダースです。ただ、新規のお客様には最低注文数なしで1か月お試しいただけますので、何がよく売れるか確かめられます。
+W: That sounds reasonable. Let me talk to my business partner tonight, and I'll call you tomorrow with our decision.
+> それは妥当ですね。今夜共同経営者と話して、明日お電話で決定をお伝えします。
+Q: Who most likely is the man? | 男性は誰だと考えられますか。
+- A café customer
+- A restaurant critic
+- A bakery sales representative *
+- A delivery driver
+E: 自社の焼き菓子のサンプルを持参し、配達や最低注文数を説明しているので、パン・菓子業者の営業担当の(C)が正解。
+Q: Why is the woman interested in the product? | 女性はなぜその商品に関心を持っていますか。
+- Her customers want more breakfast items. *
+- Her current supplier closed.
+- She wants to lower her costs.
+- She is opening a second café.
+E: My customers have been asking for more breakfast options と言っているので(A)が正解。
+Q: What is offered to new customers? | 新規の顧客には何が提供されますか。
+- Free delivery
+- A recipe book
+- A discount on the first order
+- A trial period without a minimum order *
+E: we offer a one-month trial with no minimum とあるので(D)が正解。
+
+=== p3-49 | A Lost ID Badge | 社員証の紛失 | M:M:男性（社員）, W:F:女性（警備）
+M: Good morning. I seem to have lost my ID badge. I can't get through the security gate.
+> おはようございます。社員証をなくしてしまったようで、セキュリティゲートを通れないんです。
+W: No problem. I can give you a temporary pass for today. May I see a photo ID, like a driver's license?
+> 大丈夫ですよ。今日1日用の臨時通行証をお出しします。運転免許証など写真付きの身分証を見せていただけますか。
+M: Here you are. When I left yesterday, I'm pretty sure I had it. I might have dropped it in the parking garage.
+> どうぞ。昨日帰るときには確かに持っていたと思うんです。駐車場で落としたかもしれません。
+W: If someone finds it, it'll be brought here to the security desk. But if it doesn't turn up by tomorrow, you'll need to request a new one from the human resources office.
+> 誰かが見つければ、ここの警備デスクに届けられます。でも明日までに見つからなければ、人事部に再発行を申請する必要があります。
+M: Is there a charge for that?
+> それには料金がかかりますか。
+W: Yes, it's twenty dollars. It's deducted from your next paycheck.
+> はい、20ドルです。次の給与から差し引かれます。
+Q: What is the man's problem? | 男性の問題は何ですか。
+- He forgot his password.
+- He cannot enter the building. *
+- His car was damaged.
+- He missed a meeting.
+E: I can't get through the security gate と言っており、社員証がなくて建物に入れないので(B)が正解。
+Q: What does the woman ask the man to show? | 女性は男性に何を見せるよう求めていますか。
+- A business card
+- A parking ticket
+- A form of identification *
+- An employee contract
+E: May I see a photo ID, like a driver's license? とあるので、身分証明書の(C)が正解。
+Q: What will happen if the man needs a new badge? | 男性が新しい社員証を必要とする場合、どうなりますか。
+- He will have to wait a week.
+- His manager must sign a form.
+- He will need to take a new photo.
+- A fee will be taken from his pay. *
+E: it's twenty dollars. It's deducted from your next paycheck とあるので(D)が正解。
+
+=== p3-50 | Marketing Budget Review | 広告予算の見直し（3人） | M:M:男性（部長）, W:F:女性（マリア）, M2:M:男性2（ケン）
+M: Maria, Ken, I've been looking at our spending for this quarter. We've already used eighty percent of the marketing budget, and there are still five weeks left.
+> マリア、ケン、今四半期の支出を見ていたんだ。まだ5週間残っているのに、広告予算の80％をもう使っている。
+W: That's mostly because of the TV commercials. Production cost much more than we expected.
+> 主にテレビCMのせいです。制作費が予想よりずっと高くついたんです。
+M2: But the commercials seem to be working. Online orders have gone up by about twenty percent since they started.
+> でもCMは効果が出ているようです。放映開始以来、オンライン注文が約20％増えています。
+M: That's good to hear. Still, we need to cut back for the rest of the quarter. Which activities could we postpone?
+> それは良い知らせだ。それでも、四半期の残りは支出を抑えないといけない。どの活動を延期できる？
+W: The magazine ads planned for next month could wait until the summer issue.
+> 来月予定の雑誌広告は夏号まで待てます。
+M2: And I can cancel the printed flyers. We could send e-mail newsletters instead, which cost almost nothing.
+> それに印刷チラシはキャンセルできます。代わりにメールマガジンを送れば、ほとんど費用はかかりません。
+M: Good. Please send me a revised spending plan by Friday.
+> よし。金曜日までに修正した支出計画を送ってくれ。
+Q: What problem does the man mention? | 男性はどんな問題を述べていますか。
+- Sales have dropped.
+- Much of a budget has already been spent. *
+- A commercial was canceled.
+- A magazine raised its prices.
+E: We've already used eighty percent of the marketing budget, and there are still five weeks left とあるので(B)が正解。
+Q: What does Ken say about the commercials? | ケンはCMについて何と言っていますか。
+- They were too expensive.
+- They need to be shorter.
+- They have increased online orders. *
+- They will be shown in the summer.
+E: Online orders have gone up by about twenty percent since they started とあるので(C)が正解。制作費が高かったと言ったのはマリアです。
+Q: What does Ken offer to do? | ケンは何をすると申し出ていますか。
+- Replace printed materials with e-mails *
+- Delay some magazine ads
+- Write a spending plan
+- Contact a TV station
+E: I can cancel the printed flyers. We could send e-mail newsletters instead とあるので(A)が正解。雑誌広告の延期はマリアの提案です。

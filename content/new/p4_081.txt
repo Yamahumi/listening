@@ -1,0 +1,260 @@
+=== p4-81 | Advertisement | Coworking Space Plans | コワーキングスペース（図表問題） | F:CA
+G: Hub Workspace Membership | Plan;Access;Monthly fee | Day Pass;1 day;$25 | Flex;10 days;$150 | Resident;Unlimited;$280 | Private Office;Unlimited + own room;$600
+N: Tired of working from your kitchen table? Hub Workspace offers bright, modern desks in the heart of downtown, with fast Internet, free coffee, and meeting rooms you can book by the hour.
+> 台所のテーブルで仕事をするのに疲れていませんか？ハブ・ワークスペースは中心街の真ん中に明るくモダンなデスクを提供し、高速インターネット、無料コーヒー、時間単位で予約できる会議室を備えています。
+N: Our most popular plan gives you unlimited access to a shared desk any day of the week. And this month only, new members on that plan will get their first month for half price.
+> 一番人気のプランでは、共有デスクを毎日無制限に利用できます。今月限定で、そのプランに新しく入会された方は最初の1か月が半額になります。
+N: Not sure if it's right for you? Come in any weekday for a free tour and a complimentary day of work. Hub Workspace, on the corner of Fifth and Main.
+> 自分に合うかわからない？平日ならいつでも無料の見学と1日無料利用にお越しください。ハブ・ワークスペースは5番街とメイン通りの角です。
+Q: What is mentioned as a feature of the workspace? | ワークスペースの特徴として何が述べられていますか。
+- Free parking
+- Meeting rooms for hourly booking *
+- A fitness center
+- 24-hour security staff
+E: meeting rooms you can book by the hour とあるので(B)が正解。
+Q!: Look at the graphic. How much will new members of the most popular plan pay for their first month? | 図を見てください。一番人気のプランの新会員は最初の1か月にいくら払いますか。
+- $75
+- $140 *
+- $280
+- $300
+E: 一番人気は共有デスクを無制限に使えるプランで、表では Resident の$280です。最初の月は半額なので$140となり(B)が正解。
+Q: What can listeners do on weekdays? | 聞き手は平日に何ができますか。
+- Attend a networking event
+- Rent a private office for free
+- Try the space for a day at no cost *
+- Get a discount on coffee
+E: Come in any weekday for a free tour and a complimentary day of work とあるので(C)が正解。
+
+=== p4-82 | Announcement | Amusement Park Ride Closure | 遊園地のアトラクション休止 | M
+N: Attention, guests. Due to the high winds this afternoon, the Sky Wheel and the Thunder Coaster are temporarily closed for safety reasons. We'll reopen them as soon as the wind dies down.
+> ご来園の皆様にお知らせします。本日午後の強風のため、安全上の理由からスカイ・ホイールとサンダー・コースターを一時休止しています。風がおさまり次第、再開いたします。
+N: Guests who have a Fast Pass for either ride can use it on any other ride in the park today instead. All other attractions, including the water rides, are operating as usual.
+> どちらかのアトラクションのファストパスをお持ちのお客様は、本日は代わりに園内の他のどのアトラクションでもご利用いただけます。水上アトラクションを含むその他のアトラクションは通常どおり運行しています。
+N: Also, don't miss tonight's parade, which starts at seven p.m. on Main Street. For the best view, we recommend finding a spot near the castle about thirty minutes early.
+> また、今夜午後7時にメインストリートで始まるパレードもお見逃しなく。よく見えるよう、30分ほど前にお城の近くで場所を確保することをお勧めします。
+Q: Why are some rides closed? | なぜ一部のアトラクションが休止しているのですか。
+- They are being repaired.
+- The weather is windy. *
+- It is too crowded.
+- A parade is being held.
+E: Due to the high winds this afternoon とあるので(B)が正解。
+Q: What can Fast Pass holders do? | ファストパスの所持者は何ができますか。
+- Get a full refund
+- Return another day
+- Use the pass on other rides *
+- Watch the parade from a special area
+E: can use it on any other ride in the park today instead とあるので(C)が正解。
+Q: What does the speaker recommend? | 話し手は何を勧めていますか。
+- Arriving early for the parade *
+- Visiting the water rides
+- Buying a Fast Pass
+- Leaving before seven
+E: finding a spot near the castle about thirty minutes early とあり、パレードに早めに来ることを勧めているので(A)が正解。
+
+=== p4-83 | Speech | Volunteer Appreciation Dinner | ボランティア感謝の夕べ | F:AU
+N: Good evening, everyone. On behalf of the Westside Food Bank, thank you for coming to our annual volunteer appreciation dinner. This year, our volunteers gave more than twelve thousand hours of their time.
+> 皆さん、こんばんは。ウェストサイド・フードバンクを代表して、毎年恒例のボランティア感謝の夕べにお越しいただきありがとうございます。今年、ボランティアの皆さんは1万2千時間以上を捧げてくださいました。
+N: Thanks to your hard work, we delivered meals to over three thousand families, which is a thirty percent increase from last year. We also opened a second warehouse in March, which allowed us to store much more fresh food.
+> 皆さんの努力のおかげで、3千以上の家庭に食事を届けることができました。昨年より30％の増加です。また3月には第2倉庫を開き、生鮮食品をはるかに多く保管できるようになりました。
+N: Tonight's dinner was prepared by students from the city's cooking school, who volunteered their time as well. After dinner, we'll be presenting certificates to volunteers who have been with us for five years or more.
+> 今夜の夕食は市の料理学校の学生たちが、やはりボランティアで作ってくれました。夕食の後、5年以上活動してくださったボランティアの皆さんに感謝状を贈呈します。
+Q: What is the purpose of the event? | このイベントの目的は何ですか。
+- To raise money
+- To thank volunteers *
+- To open a warehouse
+- To recruit students
+E: our annual volunteer appreciation dinner とあり、ボランティアに感謝する会なので(B)が正解。
+Q: What happened in March? | 3月に何がありましたか。
+- A new storage facility opened. *
+- A fundraising event was held.
+- A cooking school was founded.
+- The organization changed its name.
+E: We also opened a second warehouse in March とあるので(A)が正解。
+Q: Who prepared the dinner? | 夕食は誰が作りましたか。
+- A famous chef
+- Food bank staff
+- A local restaurant
+- Cooking students *
+E: prepared by students from the city's cooking school とあるので(D)が正解。
+
+=== p4-84 | Recorded message | Power Outage Information | 停電の自動音声案内 | M
+N: Thank you for calling Metro Power. We are aware of a power outage affecting parts of the Northside and Riverview neighborhoods. The outage was caused by a storm that damaged power lines late last night.
+> メトロ電力にお電話いただきありがとうございます。ノースサイド地区とリバービュー地区の一部で停電が発生していることを把握しております。停電は昨夜遅くの嵐で送電線が損傷したことが原因です。
+N: Our crews are working to repair the damage, and we expect power to be restored to most customers by six p.m. today. You can check the latest updates on our Web site or by downloading the Metro Power app.
+> 作業員が修復にあたっており、ほとんどのお客様への電力は本日午後6時までに復旧する見込みです。最新情報はウェブサイト、またはメトロ電力アプリをダウンロードしてご確認いただけます。
+N: If you see a fallen power line, do not go near it. Please stay at least ten meters away and call our emergency line by pressing one now. For all other questions, please stay on the line.
+> 倒れた電線を見つけた場合は近づかないでください。少なくとも10メートル離れて、今すぐ1を押して緊急回線にお電話ください。その他のご質問は、このままお待ちください。
+Q: What caused the power outage? | 停電の原因は何ですか。
+- Construction work
+- A storm *
+- An equipment failure at a plant
+- High demand for electricity
+E: caused by a storm that damaged power lines とあるので(B)が正解。
+Q: When will power most likely be restored? | 電力はいつ復旧すると考えられますか。
+- Within an hour
+- By noon
+- By this evening *
+- Tomorrow morning
+E: we expect power to be restored to most customers by six p.m. today とあり、今日の夕方なので(C)が正解。
+Q: Why would a caller press one? | 電話をかけた人はどんなときに1を押しますか。
+- To report a fallen power line *
+- To pay a bill
+- To speak to a representative about a refund
+- To download an app
+E: If you see a fallen power line... call our emergency line by pressing one now とあるので(A)が正解。
+
+=== p4-85 | Workshop | Personal Budgeting Workshop | 家計管理のワークショップ | F:GB
+N: Hello, and welcome to Money Matters, a free workshop on managing your personal finances. I'm Claire, and I'm a financial adviser at Lloyds Community Bank.
+> こんにちは。個人のお金の管理についての無料ワークショップ『マネー・マターズ』へようこそ。ロイズ・コミュニティ銀行のファイナンシャル・アドバイザー、クレアです。
+N: Many people find it hard to save money because they don't know exactly where it goes each month. So, our first activity is simple. Using the worksheet in front of you, write down everything you spent money on last week, even small things like coffee.
+> 多くの人がお金を貯めるのに苦労するのは、毎月お金がどこに消えているのか正確にわからないからです。そこで最初の活動は簡単です。目の前のワークシートを使って、先週お金を使ったものを、コーヒーのような小さなものも含めてすべて書き出してください。
+N: Don't worry, you won't have to share your answers with anyone. After that, I'll show you an easy method to plan a monthly budget. At the end, you can book a free one-on-one session with me.
+> ご心配なく、答えを誰かに見せる必要はありません。その後、月々の予算を立てる簡単な方法をご紹介します。最後に、私との無料の個別相談を予約することもできます。
+Q: Who is the speaker? | 話し手は誰ですか。
+- A bank employee *
+- A university professor
+- A store manager
+- A journalist
+E: I'm a financial adviser at Lloyds Community Bank とあるので(A)が正解。
+Q: What are listeners asked to do first? | 聞き手は最初に何をするよう求められていますか。
+- Open a savings account
+- Share their goals with a partner
+- Calculate their monthly income
+- List their recent spending *
+E: write down everything you spent money on last week とあるので(D)が正解。
+Q: What can listeners do at the end of the workshop? | 聞き手はワークショップの最後に何ができますか。
+- Receive a free book
+- Schedule a private meeting *
+- Apply for a loan
+- Join an online course
+E: you can book a free one-on-one session with me とあるので(B)が正解。
+
+=== p4-86 | Voicemail | Print Order Ready | 印刷物の受け取り案内（留守電） | M:CA
+N: Hi, this is Ryan from QuickPrint calling for Ms. Angela Ruiz. Your order of five hundred business cards and two hundred brochures is ready for pickup.
+> もしもし、クイックプリントのライアンです。アンジェラ・ルイス様にお電話しました。名刺500枚とパンフレット200部のご注文が受け取り可能になりました。
+N: I wanted to let you know that we noticed a small error in the phone number on the brochure file you sent us. One digit was missing. We contacted your assistant, who gave us the correct number, so we fixed it before printing.
+> お送りいただいたパンフレットのデータの電話番号に小さな誤りがあったことをお伝えしたいと思います。数字が1桁抜けていました。アシスタントの方に連絡して正しい番号を教えていただき、印刷前に修正しました。
+N: We're open until seven tonight and from nine to five tomorrow. If you can't come in, we can also deliver the order to your office for ten dollars.
+> 今夜は7時まで、明日は9時から5時まで営業しています。ご来店が難しい場合は、10ドルで事務所までお届けすることもできます。
+Q: What is the purpose of the message? | このメッセージの目的は何ですか。
+- To say an order is ready *
+- To request payment
+- To recommend a new product
+- To apologize for a late order
+E: Your order... is ready for pickup とあるので(A)が正解。
+Q: What problem was found? | どんな問題が見つかりましたか。
+- The cards were the wrong color.
+- A phone number was incomplete. *
+- The order was too small.
+- A logo was missing.
+E: we noticed a small error in the phone number... One digit was missing とあるので(B)が正解。
+Q: What does the speaker offer? | 話し手は何を申し出ていますか。
+- A discount on the next order
+- Free extra copies
+- Delivery for a fee *
+- Longer opening hours
+E: we can also deliver the order to your office for ten dollars とあるので(C)が正解。
+
+=== p4-87 | Meeting | Regional Sales Results | 地域別の売上（会議） | M
+N: Okay, let's look at the sales results for the first half of the year. Overall, we're three percent above our target, which is great news. The strongest region was the Southwest, where sales rose by eighteen percent after we opened two new stores there.
+> では、上半期の売上結果を見てみましょう。全体として目標を3％上回っており、素晴らしい知らせです。最も好調だったのは南西部で、新店舗を2つ開いた後、売上が18％伸びました。
+N: The Northeast, however, was below target. The main reason was the unusually cold weather in March, which kept customers at home. Online sales in that region actually increased, though.
+> しかし北東部は目標を下回りました。主な原因は、3月の記録的な寒さで客足が遠のいたことです。ただ、その地域のオンライン売上はむしろ伸びました。
+N: For the second half, we'll be increasing our online advertising in the Northeast. I'd like each regional manager to send me a sales plan for the next six months by the end of the month.
+> 下半期は北東部でネット広告を増やします。各地域のマネージャーは、今後6か月の販売計画を月末までに私に送ってください。
+Q: Why did sales increase in the Southwest? | 南西部ではなぜ売上が伸びたのですか。
+- New stores were opened. *
+- Prices were reduced.
+- The weather was warm.
+- A new product was launched.
+E: sales rose by eighteen percent after we opened two new stores there とあるので(A)が正解。
+Q: What does the speaker say about the Northeast? | 話し手は北東部について何と言っていますか。
+- Several stores closed.
+- Online sales went up. *
+- It had the highest sales.
+- It will get a new manager.
+E: Online sales in that region actually increased とあるので(B)が正解。店舗売上は目標を下回っています。
+Q: What are regional managers asked to do? | 地域マネージャーは何をするよう求められていますか。
+- Visit new stores
+- Hire more staff
+- Submit a plan *
+- Reduce costs
+E: send me a sales plan for the next six months by the end of the month とあるので(C)が正解。
+
+=== p4-88 | Tour | Zoo Tour | 動物園のガイドツアー | F
+N: Hi, everyone, and welcome to Riverside Zoo. I'm Tasha, one of the animal keepers here. On today's tour, we'll visit our elephants, giraffes, and the new penguin house, which opened just last month.
+> 皆さん、こんにちは。リバーサイド動物園へようこそ。飼育員のターシャです。今日のツアーでは、ゾウ、キリン、そして先月オープンしたばかりの新しいペンギン館を訪れます。
+N: You'll have a chance to watch the penguins being fed at eleven o'clock. The keepers will explain what they eat and how much. It's one of our most popular events, so we'll head there first.
+> 11時にはペンギンの餌やりを見られます。飼育員が何をどれだけ食べるのか説明します。最も人気のあるイベントの1つなので、まずそこに向かいます。
+N: Please remember not to feed any of the animals yourselves, as human food can make them sick. And if you'd like to take photos, please turn off your camera flash. It can frighten the animals.
+> 人間の食べ物は動物の体調を崩すことがありますので、ご自身で動物に餌を与えないようお願いします。また写真を撮る場合はカメラのフラッシュを切ってください。動物を怖がらせることがあります。
+Q: What does the speaker say about the penguin house? | 話し手はペンギン館について何と言っていますか。
+- It is closed today.
+- It is being expanded.
+- It opened recently. *
+- It is the largest in the country.
+E: the new penguin house, which opened just last month とあるので(C)が正解。
+Q: Why will the group go to the penguins first? | なぜグループはまずペンギンのところに行くのですか。
+- The penguins sleep in the afternoon.
+- It is close to the entrance.
+- The weather will change later.
+- A popular feeding event is starting. *
+E: 11時の餌やりが It's one of our most popular events, so we'll head there first とあるので(D)が正解。
+Q: What are listeners asked not to do? | 聞き手は何をしないよう求められていますか。
+- Use flash photography *
+- Bring food into the zoo
+- Leave the group
+- Touch the fences
+E: please turn off your camera flash とあるので(A)が正解。自分で餌を与えることも禁止ですが、食べ物の持ち込み自体は禁止されていません。
+
+=== p4-89 | Radio | Interview with a Chef | シェフへのインタビューの導入（ラジオ） | M:GB
+N: Good afternoon, and welcome to City Bites on Radio London. My guest today is chef Oliver Grant, who has just opened his third restaurant, Ember, in Covent Garden.
+> こんにちは、ラジオ・ロンドンの『シティ・バイツ』へようこそ。今日のゲストは、コヴェント・ガーデンに3軒目のレストラン「エンバー」をオープンしたばかりのシェフ、オリバー・グラントさんです。
+N: Ember is unusual because everything on the menu is cooked over an open wood fire. Oliver spent a year travelling in South America learning traditional cooking methods before opening the restaurant.
+> エンバーが珍しいのは、メニューのすべてを直火の薪で調理することです。オリバーさんはレストランを開く前に、伝統的な調理法を学ぶため南米を1年間旅しました。
+N: We'll be talking about his travels and his plans for a cookbook. And Oliver has offered a free dinner for two at Ember to one lucky listener. Stay tuned to find out how to enter.
+> 彼の旅や料理本の計画についてお話を伺います。さらにオリバーさんは、幸運なリスナー1名にエンバーでの2名分の無料ディナーを提供してくださいます。応募方法はこのままお聴きください。
+Q: What is unusual about the restaurant Ember? | レストラン「エンバー」の何が珍しいのですか。
+- It has no menu.
+- It cooks food over a wood fire. *
+- It is open only at night.
+- It serves only vegetarian dishes.
+E: everything on the menu is cooked over an open wood fire とあるので(B)が正解。
+Q: What did Oliver Grant do before opening Ember? | オリバー・グラントはエンバーを開く前に何をしましたか。
+- He wrote a cookbook.
+- He worked in a hotel.
+- He traveled to learn cooking methods. *
+- He studied business.
+E: spent a year travelling in South America learning traditional cooking methods とあるので(C)が正解。料理本はこれからの計画です。
+Q: What will one listener receive? | 1名のリスナーは何を受け取りますか。
+- A signed cookbook
+- A cooking lesson
+- A tour of the kitchen
+- A free meal *
+E: a free dinner for two at Ember to one lucky listener とあるので(D)が正解。
+
+=== p4-90 | Announcement | Conference Information | 会議の連絡事項 | F
+N: Good morning, everyone, and welcome to day two of the Global Health Summit. Before the first session, I have a few announcements.
+> 皆さん、おはようございます。グローバル・ヘルス・サミットの2日目へようこそ。最初のセッションの前に、いくつかお知らせがあります。
+N: First, many of you have had trouble connecting to the Wi-Fi. The network name and password were printed incorrectly in the program. The correct password is now displayed on the screens in each room.
+> まず、多くの方がWi-Fiの接続に苦労されています。プログラムに印刷されたネットワーク名とパスワードに誤りがありました。正しいパスワードは各部屋の画面に表示しています。
+N: Second, a black leather wallet was found in the main hall yesterday. It's being kept at the registration desk. And finally, this afternoon's panel discussion has been moved to Room 4 because more people signed up than expected.
+> 次に、昨日メインホールで黒い革の財布が見つかりました。受付で保管しています。最後に、今日の午後のパネルディスカッションは、予想より多くの申し込みがあったため4号室に変更になりました。
+Q: What problem does the speaker mention? | 話し手はどんな問題について述べていますか。
+- A speaker is late.
+- Some information was printed incorrectly. *
+- A room is too cold.
+- Lunch will be delayed.
+E: The network name and password were printed incorrectly in the program とあるので(B)が正解。
+Q: Where can the owner of a wallet get it back? | 財布の持ち主はどこで取り戻せますか。
+- In the main hall
+- In Room 4
+- At the registration desk *
+- At the hotel front desk
+E: It's being kept at the registration desk とあるので(C)が正解。
+Q: Why has the panel discussion been moved? | パネルディスカッションはなぜ移動になったのですか。
+- More people registered than expected. *
+- The original room has no screen.
+- A panelist requested it.
+- The main hall is being cleaned.
+E: because more people signed up than expected とあるので(A)が正解。

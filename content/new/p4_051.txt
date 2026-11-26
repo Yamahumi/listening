@@ -1,0 +1,260 @@
+=== p4-51 | Voicemail | Invoice Error | 請求書の誤り（留守電） | M
+N: Hi, Ms. Patel. This is Andrew Lee from the accounting department at Delta Office Supplies. I'm calling about invoice number eight-two-seven, which we sent you last week.
+> パテル様、デルタ事務用品経理部のアンドリュー・リーです。先週お送りした請求書番号827の件でお電話しました。
+N: I'm afraid there was an error. We charged you for twenty boxes of toner, but you only ordered and received ten. I'm very sorry about the mistake.
+> 申し訳ありませんが、誤りがありました。トナーを20箱分ご請求しましたが、ご注文・お届けしたのは10箱だけでした。ご迷惑をおかけし大変申し訳ございません。
+N: Please don't pay the original invoice. I'll e-mail you a corrected one by the end of today. And as an apology, we've extended the payment deadline by two weeks. If you've already paid, just let me know and we'll issue a refund for the difference.
+> 元の請求書はお支払いにならないでください。本日中に訂正版をメールでお送りします。お詫びとして、お支払い期限を2週間延長しました。すでにお支払い済みの場合はお知らせください。差額を返金いたします。
+Q: What is the problem with the invoice? | 請求書の問題は何ですか。
+- It was sent to the wrong address.
+- It shows too many items. *
+- It has the wrong due date.
+- It was sent twice.
+E: We charged you for twenty boxes... but you only ordered and received ten とあり、品数が多すぎるので(B)が正解。
+Q: What will the speaker send by the end of the day? | 話し手は今日中に何を送りますか。
+- A refund check
+- Some extra toner
+- A revised invoice *
+- A product catalog
+E: I'll e-mail you a corrected one by the end of today とあるので(C)が正解。
+Q: What has the company done as an apology? | 会社はお詫びとして何をしましたか。
+- Given a discount
+- Sent a free gift
+- Upgraded the order
+- Allowed more time to pay *
+E: we've extended the payment deadline by two weeks とあるので(D)が正解。
+
+=== p4-52 | Announcement | In-Flight Announcement | 機内アナウンス | F:GB
+N: Ladies and gentlemen, this is your captain speaking. We're currently flying at thirty-six thousand feet, and we expect to land in Rome about fifteen minutes ahead of schedule, at four forty local time.
+> 皆様、機長です。現在高度3万6千フィートを飛行中で、ローマには予定より15分ほど早く、現地時間4時40分に着陸する見込みです。
+N: We may experience some turbulence over the Alps in about twenty minutes, so I'll be turning on the seat belt sign at that time. Our cabin crew will finish the meal service before then.
+> 20分ほどでアルプス上空で揺れが予想されますので、その時点でシートベルト着用サインを点灯します。客室乗務員はそれまでに機内食のサービスを終える予定です。
+N: Also, if you'd like to purchase any items from our duty-free catalog, please let a crew member know in the next thirty minutes. The weather in Rome is sunny, with a temperature of twenty-four degrees. Thank you for flying with us.
+> また、免税品カタログの商品をご購入希望の方は、30分以内に乗務員にお申し付けください。ローマの天気は晴れ、気温は24度です。ご搭乗ありがとうございます。
+Q: What does the speaker say about the flight? | 話し手はフライトについて何と言っていますか。
+- It will arrive early. *
+- It has been delayed.
+- It will land at a different airport.
+- It is flying at a lower altitude.
+E: we expect to land in Rome about fifteen minutes ahead of schedule とあるので(A)が正解。
+Q: Why will the seat belt sign be turned on? | なぜシートベルト着用サインが点灯されるのですか。
+- The plane is starting to land.
+- Rough air is expected. *
+- The meal service is finished.
+- The weather in Rome is bad.
+E: We may experience some turbulence over the Alps とあり、揺れが予想されるので(B)が正解。
+Q: What should listeners do if they want duty-free items? | 免税品が欲しい場合、聞き手はどうすべきですか。
+- Wait until landing
+- Order online
+- Visit a shop at the airport
+- Tell a flight attendant soon *
+E: please let a crew member know in the next thirty minutes とあるので(D)が正解。
+
+=== p4-53 | Advertisement | Home Cleaning App | 家事代行アプリ（広告） | M:AU
+N: Coming home to a messy house after a long day at work? With the Sparkle app, you can book a professional cleaner in less than a minute.
+> 長い一日の仕事の後、散らかった家に帰ってくる？スパークル・アプリなら、1分もかからずにプロの清掃員を予約できます。
+N: All of our cleaners have passed background checks and are fully insured, so you can trust them in your home. You can choose a one-time cleaning or set up a regular weekly visit, and you'll pay only after the job is done.
+> 当社の清掃員は全員身元確認を通過し、保険にも加入していますので、安心してご自宅をお任せいただけます。1回だけの清掃も、毎週の定期訪問も選べて、お支払いは作業完了後のみです。
+N: If you're not happy with the result, we'll send someone back to clean again for free. Download Sparkle today and get twenty dollars off your first booking.
+> 仕上がりにご満足いただけない場合は、無料で再清掃に伺います。今すぐスパークルをダウンロードして、初回のご予約で20ドル割引を。
+Q: What does the speaker say about the cleaners? | 話し手は清掃員について何と言っていますか。
+- They bring their own supplies.
+- They have been checked and insured. *
+- They work only on weekends.
+- They speak several languages.
+E: All of our cleaners have passed background checks and are fully insured とあるので(B)が正解。
+Q: When do customers pay? | 客はいつ支払いますか。
+- Before booking
+- At the end of the month
+- After the cleaning is completed *
+- When the cleaner arrives
+E: you'll pay only after the job is done とあるので(C)が正解。
+Q: What happens if customers are not satisfied? | 客が満足しなかった場合どうなりますか。
+- They receive a full refund.
+- They can choose another cleaner.
+- They get a free month.
+- A second cleaning is provided at no cost. *
+E: we'll send someone back to clean again for free とあるので(D)が正解。
+
+=== p4-54 | Meeting | Customer Survey Results | 顧客アンケートの結果（会議） | F
+N: Let's begin with the results of our annual customer survey. Overall, satisfaction with our stores increased from seventy-two percent last year to eighty-one percent this year. Customers especially liked our new self-checkout machines.
+> まず年次顧客アンケートの結果から始めましょう。全体として、当社店舗への満足度は昨年の72％から今年は81％に上がりました。特に新しいセルフレジが好評でした。
+N: However, many customers said it was hard to find products in our stores, particularly in the larger locations. Some even said they left without buying anything because they couldn't find what they wanted.
+> しかし、多くのお客様が店内で商品を見つけにくい、特に大型店ではそうだと答えました。欲しいものが見つからず何も買わずに帰ったという声さえありました。
+N: To solve this, we're going to test digital maps on screens near store entrances. We'll try them at our three biggest stores next month. I'd like each of you to choose one staff member from your store to help with the test.
+> これを解決するため、店の入口近くの画面にデジタル地図を表示する試験を行います。来月、最大の3店舗で試します。皆さんにはそれぞれ自分の店から試験を手伝うスタッフを1人選んでいただきたいと思います。
+Q: What did customers especially like? | 顧客は特に何を気に入りましたか。
+- Longer opening hours
+- New checkout machines *
+- Lower prices
+- Larger stores
+E: Customers especially liked our new self-checkout machines とあるので(B)が正解。
+Q: What problem did many customers mention? | 多くの顧客はどんな問題を挙げましたか。
+- Products were difficult to locate. *
+- Stores were too crowded.
+- Staff were unfriendly.
+- Parking was limited.
+E: it was hard to find products in our stores とあるので(A)が正解。
+Q: What are the listeners asked to do? | 聞き手は何をするよう求められていますか。
+- Visit the biggest stores
+- Design a store map
+- Select an employee to assist *
+- Conduct another survey
+E: choose one staff member from your store to help with the test とあるので(C)が正解。
+
+=== p4-55 | News | Record Tourism Numbers | 観光客数が過去最高（ニュース） | F:CA
+N: In local news, the city's tourism office reported today that a record two point five million visitors came to Lakeside last year, up fifteen percent from the year before.
+> 地元のニュースです。市の観光局は本日、昨年レイクサイドを訪れた観光客が過去最高の250万人に上り、前年より15％増えたと発表しました。
+N: Officials say the increase is mainly due to the new direct flights from Europe and Asia that began last spring. Hotels in the city were ninety percent full during the summer months.
+> 担当者によると、この増加は主に昨年春に始まったヨーロッパとアジアからの直行便によるものです。夏の間、市内のホテルの稼働率は90％でした。
+N: To handle the growing number of visitors, the city plans to build a new visitor information center near the waterfront, which is scheduled to open next June. The center will offer free walking tours in five languages.
+> 増え続ける観光客に対応するため、市は水辺の近くに新しい観光案内所を建設する計画で、来年6月に開館予定です。案内所では5か国語で無料のウォーキングツアーを提供します。
+Q: What did the tourism office report? | 観光局は何を発表しましたか。
+- A decrease in hotel prices
+- A record number of visitors *
+- A new tourism director
+- A change in flight schedules
+E: a record two point five million visitors came to Lakeside last year とあるので(B)が正解。
+Q: According to officials, what caused the increase? | 担当者によると、増加の原因は何ですか。
+- A popular festival
+- New hotels
+- An advertising campaign
+- New international flights *
+E: mainly due to the new direct flights from Europe and Asia とあるので(D)が正解。
+Q: What will the new center offer? | 新しい案内所では何が提供されますか。
+- Free tours in several languages *
+- Discounted hotel rooms
+- Boat rentals
+- Language classes
+E: The center will offer free walking tours in five languages とあるので(A)が正解。
+
+=== p4-56 | Podcast | Cooking Podcast Introduction | 料理ポッドキャストの導入 | M
+N: Welcome to Kitchen Stories, the podcast about the people behind your favorite dishes. I'm your host, Ray Dalton.
+> お気に入りの料理の背後にいる人々についてのポッドキャスト『キッチン・ストーリーズ』へようこそ。司会のレイ・ダルトンです。
+N: Today's guest is chef Amira Haddad, who opened her first restaurant in Chicago just two years ago. Last month, it was named one of the top ten new restaurants in the country by Food World Magazine.
+> 今日のゲストは、わずか2年前にシカゴで最初のレストランを開いたシェフのアミラ・ハダッドさんです。先月、そのレストランはフード・ワールド誌で国内の新しいレストラン・トップ10の1つに選ばれました。
+N: Amira is known for using vegetables from local farms, and she'll be telling us how she builds relationships with farmers. Later in the show, she'll share a simple recipe that you can make at home. You'll find the full recipe on our Web site after the episode.
+> アミラさんは地元の農場の野菜を使うことで知られており、農家とどのように関係を築いているかを話してくれます。番組の後半では、家庭で作れる簡単なレシピを紹介してくれます。レシピ全文はエピソードの後にウェブサイトに掲載されます。
+Q: What happened to Amira Haddad's restaurant last month? | 先月アミラ・ハダッドのレストランに何がありましたか。
+- It moved to a new location.
+- It received recognition from a magazine. *
+- It opened a second branch.
+- It was featured on TV.
+E: it was named one of the top ten new restaurants... by Food World Magazine とあり、雑誌から評価されたので(B)が正解。
+Q: What is Amira Haddad known for? | アミラ・ハダッドは何で知られていますか。
+- Writing cookbooks
+- Teaching cooking classes
+- Using local produce *
+- Cooking traditional desserts
+E: known for using vegetables from local farms とあるので(C)が正解。
+Q: What can listeners find on the Web site? | 聞き手はウェブサイトで何を見ることができますか。
+- A video of the interview
+- Restaurant reservations
+- A list of farms
+- A recipe *
+E: You'll find the full recipe on our Web site とあるので(D)が正解。
+
+=== p4-57 | Announcement | Department Store Sale | 百貨店のセール案内（図表問題） | F
+G: Store Directory | Floor;Department | 1;Cosmetics & Accessories | 2;Women's Clothing | 3;Men's Clothing | 4;Home & Kitchen
+N: Good morning, shoppers, and welcome to Hartwell's Department Store. Today is the first day of our annual summer sale, with discounts of up to fifty percent throughout the store.
+> ご来店の皆様、おはようございます。ハートウェル百貨店へようこそ。本日は毎年恒例の夏のセールの初日で、店内全体で最大50％の割引を実施しています。
+N: Our biggest savings today are in the department on our top floor, where all cookware and bedding is half price. And on the first floor, customers who spend more than one hundred dollars will receive a free tote bag.
+> 本日最もお得なのは最上階の売り場で、調理器具と寝具がすべて半額です。また1階では、100ドルを超えてお買い上げのお客様に無料のトートバッグを差し上げます。
+N: Please note that the escalator between the second and third floors is under maintenance this morning. Please use the elevators near the main entrance. Thank you for shopping at Hartwell's.
+> なお、2階と3階の間のエスカレーターは今朝点検中です。正面入口近くのエレベーターをご利用ください。ハートウェルでのお買い物ありがとうございます。
+Q: What is the occasion for the announcement? | この放送のきっかけは何ですか。
+- A store opening
+- The start of a sale *
+- A store renovation
+- A holiday closure
+E: Today is the first day of our annual summer sale とあるので(B)が正解。
+Q!: Look at the graphic. Which department has the biggest discounts today? | 図を見てください。今日最も割引が大きいのはどの売り場ですか。
+- Cosmetics & Accessories
+- Women's Clothing
+- Men's Clothing
+- Home & Kitchen *
+E: 最大の割引は the department on our top floor（最上階）で、調理器具と寝具が半額です。表で最上階の4階は Home & Kitchen なので(D)が正解。
+Q: What are listeners asked to do? | 聞き手は何をするよう求められていますか。
+- Use the elevators *
+- Pick up a tote bag
+- Show a membership card
+- Visit the second floor
+E: Please use the elevators near the main entrance とあるので(A)が正解。
+
+=== p4-58 | Talk | Fire Drill Instructions | 避難訓練の説明 | M:GB
+N: Good morning, everyone. I'd like to remind you that we'll be holding a fire drill at ten thirty this morning. When the alarm sounds, please stop what you're doing and leave the building immediately.
+> 皆さん、おはようございます。今朝10時半に避難訓練を行うことを改めてお知らせします。警報が鳴ったら作業を中断し、すぐに建物から出てください。
+N: Use the stairs, not the lifts, and gather in the car park across the road. Floor wardens wearing yellow vests will check that everyone has left their area.
+> エレベーターではなく階段を使い、道路の向かいの駐車場に集まってください。黄色いベストを着た各階の防火責任者が、全員が退出したかを確認します。
+N: Please don't stop to collect your belongings, and don't go back inside until you're told it's safe. The whole drill should take about fifteen minutes. If you're expecting visitors at that time, please let them know in advance.
+> 荷物を取りに立ち止まらないでください。また安全だと告げられるまで中に戻らないでください。訓練全体は15分ほどかかる見込みです。その時間に来客の予定がある方は、事前に伝えておいてください。
+Q: What will happen at 10:30? | 10時半に何が起こりますか。
+- A safety drill *
+- A staff meeting
+- A building inspection
+- A visitor's arrival
+E: we'll be holding a fire drill at ten thirty this morning とあるので(A)が正解。
+Q: Where should listeners gather? | 聞き手はどこに集まるべきですか。
+- In the lobby
+- On the roof
+- In a car park *
+- At the main entrance
+E: gather in the car park across the road とあるので(C)が正解。
+Q: What are listeners with visitors asked to do? | 来客の予定がある聞き手は何をするよう求められていますか。
+- Cancel the meetings
+- Inform the visitors beforehand *
+- Bring the visitors outside
+- Contact the floor wardens
+E: If you're expecting visitors at that time, please let them know in advance とあるので(B)が正解。
+
+=== p4-59 | Voicemail | Moving Company Confirmation | 引っ越し業者からの確認（留守電） | F
+N: Hi, Mr. Russo. This is Karen from Swift Movers, calling to confirm your move this Saturday. Our team of four will arrive at your current apartment at eight a.m.
+> ルッソ様、スウィフト引っ越しのカレンです。今週土曜日のお引っ越しの確認でお電話しました。当社の4人のチームが午前8時に現在のお住まいに伺います。
+N: Based on the list you sent us, we expect the move to take about six hours. Please make sure all boxes are packed and sealed before we arrive. Our team won't be able to move any open boxes for safety reasons.
+> いただいたリストから、引っ越しは6時間ほどかかる見込みです。到着前にすべての箱を詰めて封をしておいてください。安全上の理由から、開いた箱は運べません。
+N: Also, you mentioned that your new building has a loading area that must be reserved. Please book it for the afternoon and send me the confirmation. Call me if you have any questions.
+> また、新しい建物には予約が必要な搬入エリアがあるとおっしゃっていましたね。午後の時間帯で予約し、確認書を私に送ってください。ご質問があればお電話ください。
+Q: What is the purpose of the call? | この電話の目的は何ですか。
+- To confirm details of a move *
+- To provide a price quote
+- To reschedule a delivery
+- To apologize for damaged items
+E: calling to confirm your move this Saturday とあるので(A)が正解。
+Q: What does the speaker say about boxes? | 話し手は箱について何と言っていますか。
+- They will be provided free.
+- They must be labeled by room.
+- They should be closed before the move. *
+- They will be delivered on Friday.
+E: Please make sure all boxes are packed and sealed とあり、封をしておく必要があるので(C)が正解。
+Q: What is the listener asked to do? | 聞き手は何をするよう求められていますか。
+- Pay a deposit
+- Reserve a loading area *
+- Send an inventory list
+- Meet the team at the new building
+E: Please book it for the afternoon and send me the confirmation とあり、搬入エリアを予約するので(B)が正解。
+
+=== p4-60 | Advertisement | Bank Mobile App | 銀行のアプリ（広告） | M
+N: At Unity Bank, we know your time is valuable. That's why we've completely redesigned our mobile banking app.
+> ユニティ銀行は、皆様の時間が貴重であることを理解しています。だからこそ、モバイルバンキング・アプリを全面的に作り直しました。
+N: With the new app, you can deposit checks by taking a photo, send money to friends instantly, and track your spending with easy-to-read charts. You can even lock your card with a single tap if you lose it.
+> 新しいアプリでは、写真を撮るだけで小切手を入金でき、友人へ即座に送金でき、見やすいグラフで支出を管理できます。カードをなくしたときはワンタップでロックすることもできます。
+N: Existing customers can download the update today. And if you open a new account with us before June thirtieth, we'll add fifty dollars to your balance. Visit any branch or apply online.
+> 既存のお客様は本日からアップデートをダウンロードできます。また6月30日までに新規口座を開設されると、残高に50ドルを追加します。お近くの支店またはオンラインでお申し込みください。
+Q: What is being advertised? | 何が宣伝されていますか。
+- A new bank branch
+- An updated phone application *
+- A credit card
+- A savings plan
+E: we've completely redesigned our mobile banking app とあるので(B)が正解。
+Q: What can users do if they lose their card? | カードをなくした場合、利用者は何ができますか。
+- Get a new card instantly
+- Call a free number
+- Lock the card quickly *
+- Visit a branch
+E: lock your card with a single tap if you lose it とあるので(C)が正解。
+Q: How can new customers receive fifty dollars? | 新規客はどうすれば50ドルを受け取れますか。
+- By downloading the app
+- By referring a friend
+- By depositing a check
+- By opening an account before a date *
+E: if you open a new account with us before June thirtieth, we'll add fifty dollars とあるので(D)が正解。

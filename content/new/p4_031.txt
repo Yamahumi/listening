@@ -1,0 +1,260 @@
+=== p4-31 | Voicemail | Car Service Reminder | 車の点検のお知らせ（留守電） | M
+N: Hello, this is Eric from Summit Motors calling for Ms. Jane Holloway. Our records show that your car is due for its one-year maintenance check, which includes an oil change and a brake inspection.
+> もしもし、サミット・モーターズのエリックです。ジェーン・ホロウェイ様にお電話しました。記録によると、お客様のお車は1年点検の時期で、オイル交換とブレーキ点検が含まれます。
+N: This month we're offering a free car wash with every service appointment. We also have a free shuttle that can take you to the downtown area while you wait.
+> 今月は点検のご予約ごとに無料の洗車をサービスしています。また、お待ちの間に中心街までお送りする無料シャトルもございます。
+N: You can book an appointment on our Web site or by calling us at five five five, zero one three two. Appointments on Saturdays fill up quickly, so we recommend booking soon.
+> ご予約はウェブサイトか、555-0132へのお電話で承ります。土曜日の予約はすぐに埋まりますので、お早めのご予約をお勧めします。
+Q: What is the purpose of the call? | この電話の目的は何ですか。
+- To remind a customer about regular maintenance *
+- To report the results of a repair
+- To advertise a new car model
+- To confirm a payment
+E: your car is due for its one-year maintenance check とあり、定期点検を知らせる電話なので(A)が正解。
+Q: What is offered this month? | 今月は何が提供されていますか。
+- A discount on tires
+- A free car wash *
+- A loan car
+- Free oil for a year
+E: we're offering a free car wash with every service appointment とあるので(B)が正解。シャトルは毎回のサービスです。
+Q: Why does the speaker recommend booking soon? | 話し手はなぜ早めの予約を勧めていますか。
+- Prices will rise.
+- The offer ends this week.
+- Weekend slots are popular. *
+- The shop will close for a holiday.
+E: Appointments on Saturdays fill up quickly とあるので(C)が正解。
+
+=== p4-32 | Announcement | Ferry Delay | フェリーの遅延案内 | F:AU
+N: Attention, passengers waiting for the eleven a.m. ferry to Kangaroo Island. Because of strong winds this morning, the ferry's departure has been delayed until at least one p.m.
+> カンガルー島行き午前11時発のフェリーをお待ちのお客様にお知らせします。今朝の強風のため、フェリーの出発は少なくとも午後1時まで遅れます。
+N: Passengers who wish to travel on a later sailing may change their tickets at the ticket office at no charge. Full refunds are also available for anyone who decides not to travel today.
+> 後の便をご希望のお客様は、チケット売り場で無料で切符を変更できます。本日のご乗船を取りやめるお客様には全額払い戻しもいたします。
+N: The terminal café will be offering free coffee and tea to all ticket holders until the ferry departs. We'll make another announcement at twelve thirty with an update on the weather conditions.
+> フェリーの出発まで、ターミナルのカフェでは乗船券をお持ちの全てのお客様に無料でコーヒーと紅茶をご提供します。12時半に天候の最新情報を改めてお知らせします。
+Q: Why has the departure been delayed? | なぜ出発が遅れているのですか。
+- Mechanical problems
+- High winds *
+- A late crew
+- Heavy fog
+E: Because of strong winds this morning とあるので(B)が正解。
+Q: What can passengers do at the ticket office? | 乗客はチケット売り場で何ができますか。
+- Buy snacks
+- Upgrade their seats
+- Change their tickets for free *
+- Store their luggage
+E: may change their tickets at the ticket office at no charge とあるので(C)が正解。
+Q: What will happen at 12:30? | 12時半に何が起こりますか。
+- The ferry will depart.
+- The café will close.
+- Refunds will begin.
+- Another announcement will be made. *
+E: We'll make another announcement at twelve thirty とあるので(D)が正解。
+
+=== p4-33 | Advertisement | Meal Kit Delivery | ミールキット宅配（広告） | F
+N: Too busy to plan dinner every night? With FreshBox, you'll get fresh ingredients and easy recipes delivered to your door every week.
+> 毎晩の夕食を考える暇がない？フレッシュボックスなら、新鮮な食材と簡単なレシピが毎週玄関まで届きます。
+N: Each meal takes less than thirty minutes to cook, and you can choose from over forty recipes, including vegetarian and low-calorie options. You can skip a week or cancel at any time.
+> どの料理も30分以内で作れて、ベジタリアン向けや低カロリーのものを含む40種類以上のレシピから選べます。いつでも1週休んだり解約したりできます。
+N: Sign up this month and get your first box at half price. Just enter the code FRESH fifty when you order at freshbox dot com.
+> 今月お申し込みいただくと、最初の1箱が半額に。freshbox.com でのご注文時にコード「FRESH50」を入力するだけです。
+Q: What is being advertised? | 何が宣伝されていますか。
+- A restaurant
+- A cooking school
+- A food delivery service *
+- A grocery store
+E: fresh ingredients and easy recipes delivered to your door every week とあるので(C)が正解。
+Q: What is mentioned about the meals? | 料理について何が述べられていますか。
+- They can be prepared quickly. *
+- They are made by famous chefs.
+- They are delivered daily.
+- They are frozen.
+E: Each meal takes less than thirty minutes to cook とあるので(A)が正解。
+Q: How can listeners get a discount? | 聞き手はどうすれば割引を受けられますか。
+- By ordering forty meals
+- By calling a phone number
+- By referring a friend
+- By using a code online *
+E: enter the code FRESH fifty when you order とあるので(D)が正解。
+
+=== p4-34 | Talk | New Employee Orientation | 新入社員オリエンテーション | F:CA
+N: Good morning, and welcome to Vance Technologies. I'm Diane from Human Resources, and I'll be leading your orientation today.
+> おはようございます。ヴァンス・テクノロジーズへようこそ。人事部のダイアンです。本日のオリエンテーションを担当します。
+N: This morning we'll go over company policies and benefits, and after lunch, each of you will meet your team leader. Your laptops and ID badges are being set up now, and you'll receive them at the end of the day.
+> 午前中は会社の方針や福利厚生について説明し、昼食後はそれぞれのチームリーダーと面談していただきます。ノートパソコンと社員証は現在準備中で、本日の終わりにお渡しします。
+N: You'll notice a folder in front of you. Inside, there's a form for your bank details so we can set up your salary payments. Please fill it out and hand it to me before lunch.
+> 皆さんの前にフォルダーがありますね。中に給与振込を設定するための口座情報の用紙が入っています。記入して、昼食前に私に提出してください。
+Q: Who most likely are the listeners? | 聞き手は誰だと考えられますか。
+- Job applicants
+- New employees *
+- Team leaders
+- Visiting clients
+E: welcome to Vance Technologies... I'll be leading your orientation とあり、新入社員向けなので(B)が正解。
+Q: What will listeners receive at the end of the day? | 聞き手は一日の終わりに何を受け取りますか。
+- A schedule
+- A salary payment
+- Equipment and identification *
+- A training manual
+E: Your laptops and ID badges... you'll receive them at the end of the day とあるので(C)が正解。
+Q: What are listeners asked to do before lunch? | 聞き手は昼食前に何をするよう求められていますか。
+- Submit a form *
+- Meet their team leaders
+- Open a bank account
+- Take a building tour
+E: Please fill it out and hand it to me before lunch とあるので(A)が正解。
+
+=== p4-35 | Tour | Castle Tour | 古城の見学ツアー | M:GB
+N: Welcome to Ashford Castle. I'm Nigel, and I'll be showing you around this morning. The castle was built over eight hundred years ago and was home to the Ashford family until nineteen fifty.
+> アシュフォード城へようこそ。ナイジェルです。今朝は皆さんをご案内します。この城は800年以上前に建てられ、1950年までアシュフォード家の住まいでした。
+N: We'll start in the great hall, then climb the north tower, which has wonderful views of the countryside. Please be aware that the staircase is quite narrow and has over a hundred steps.
+> まず大広間から始めて、それから田園地帯の素晴らしい眺めが楽しめる北の塔に登ります。階段はかなり狭く、100段以上ありますのでご注意ください。
+N: If you'd prefer not to climb, you're welcome to wait in the rose garden, and we'll meet you there afterwards. The tour finishes at the gift shop, where you can buy a guidebook with photos of rooms that aren't open to the public.
+> 登りたくない方はバラ園でお待ちいただき、後でそこで合流します。ツアーはギフトショップで終わり、一般公開されていない部屋の写真が載ったガイドブックを購入できます。
+Q: What does the speaker say about the castle? | 話し手は城について何と言っていますか。
+- It was recently restored.
+- A family lived there until 1950. *
+- It is the largest in the country.
+- It is only open in summer.
+E: was home to the Ashford family until nineteen fifty とあるので(B)が正解。
+Q: Why does the speaker mention the staircase? | 話し手はなぜ階段について触れていますか。
+- To warn listeners that the climb is difficult *
+- To explain the castle's history
+- To point out a famous painting
+- To say it is closed today
+E: 狭くて100段以上あると注意を促しており、登るのが大変であることを伝えています。(A)が正解。
+Q: What can listeners buy at the gift shop? | 聞き手はギフトショップで何を買えますか。
+- Rose plants
+- Tickets for another tour
+- Postcards of the tower
+- A book with pictures of private rooms *
+E: a guidebook with photos of rooms that aren't open to the public とあるので(D)が正解。
+
+=== p4-36 | News | Airline Merger | 航空会社の合併（ニュース） | M
+N: In business news today, Skyline Airways and Coastal Air announced that they will merge, creating the third-largest airline in the country. The combined company will keep the Skyline name and will be based in Atlanta.
+> 本日の経済ニュースです。スカイライン航空とコースタル航空が合併し、国内3位の航空会社が誕生すると発表しました。統合後の会社はスカイラインの名前を残し、アトランタを拠点とします。
+N: Executives say passengers will benefit from more direct flights, especially between the East and West Coasts. Members of both companies' frequent flyer programs will be able to combine their points starting in January.
+> 経営陣によると、特に東海岸と西海岸の間で直行便が増え、乗客にとって利点があるとのことです。両社のマイレージ会員は1月からポイントを合算できるようになります。
+N: However, some experts are concerned that ticket prices could rise on routes where the two airlines currently compete. The merger still needs approval from government regulators, which is expected later this year.
+> しかし一部の専門家は、現在両社が競合している路線で航空券の価格が上がる可能性を懸念しています。合併には政府の規制当局の承認がまだ必要で、承認は今年後半になる見込みです。
+Q: What is the news report mainly about? | このニュースは主に何についてですか。
+- A new airport
+- The joining of two companies *
+- A change in travel rules
+- A new flight route
+E: Skyline Airways and Coastal Air announced that they will merge とあり、2社の合併の話なので(B)が正解。
+Q: What will passengers be able to do in January? | 乗客は1月に何ができるようになりますか。
+- Book cheaper flights
+- Use a new terminal
+- Combine reward points *
+- Fly directly to Europe
+E: will be able to combine their points starting in January とあるので(C)が正解。
+Q: What concern do some experts have? | 一部の専門家はどんな懸念を持っていますか。
+- Jobs may be lost.
+- Flights may be delayed.
+- The company name may confuse passengers.
+- Fares may increase. *
+E: ticket prices could rise とあるので、運賃が上がる可能性の(D)が正解。
+
+=== p4-37 | Voicemail | New Property Listing | 新着物件の紹介（留守電） | F
+N: Hi, Mr. Ferreira. This is Lisa Grant from Hillcrest Realty. You mentioned you were looking for a three-bedroom house near a good school, and a property just came on the market that I think you'll love.
+> フェレイラ様、ヒルクレスト不動産のリサ・グラントです。良い学校の近くで寝室3つの家をお探しとのことでしたが、きっと気に入っていただける物件がちょうど売りに出ました。
+N: It's on Willow Lane, just two blocks from Oakwood Elementary. It has a large backyard and a garage. The owners are moving overseas, so they're hoping to sell quickly, and the price is very reasonable.
+> ウィロー・レーンにあり、オークウッド小学校からわずか2ブロックです。広い裏庭とガレージがあります。持ち主が海外に引っ越すので早く売りたいとのことで、価格はとても手頃です。
+N: There's an open house this Sunday from one to four, but if you'd like a private viewing before then, call me back and I'll arrange it. I expect a lot of interest in this one.
+> 今週日曜日の1時から4時まで内覧会がありますが、それより前に個別に見学をご希望でしたら折り返しお電話ください。手配いたします。この物件には多くの関心が集まると思います。
+Q: Why is the speaker calling? | 話し手はなぜ電話をしていますか。
+- To tell a client about a house for sale *
+- To confirm the sale of a house
+- To ask about a rental payment
+- To schedule a home repair
+E: a property just came on the market that I think you'll love とあり、売り出し中の家を紹介しているので(A)が正解。
+Q: Why are the owners selling quickly? | 持ち主はなぜ早く売りたいのですか。
+- They bought a larger home.
+- They are moving abroad. *
+- They need money for a business.
+- The house needs repairs.
+E: The owners are moving overseas とあるので(B)が正解。
+Q: Why does the speaker say, "I expect a lot of interest in this one"? | 話し手はなぜ「この物件には多くの関心が集まると思う」と言っていますか。
+- To encourage the listener to act soon *
+- To explain why the price is high
+- To suggest attending a different event
+- To ask the listener to tell friends
+E: 日曜の内覧会より前の個別見学を勧めた後の発言で、人気が出るので早めに動くよう促しています。(A)が正解。
+
+=== p4-38 | Announcement | Museum Closing Soon | 閉館15分前の館内放送 | M:CA
+N: Good afternoon, visitors. The Natural History Museum will be closing in fifteen minutes, at five o'clock. Please begin making your way toward the main exit on the ground floor.
+> ご来館の皆様にお知らせします。自然史博物館はあと15分、5時に閉館いたします。1階の正面出口へお進みください。
+N: The museum shop will remain open until five thirty for anyone who'd like to pick up a souvenir. If you left items in a locker, please remember to collect them before you leave.
+> お土産をお求めの方のために、ミュージアムショップは5時半まで営業しております。ロッカーに荷物をお預けの方は、お帰りの前にお忘れなくお受け取りください。
+N: Also, we're pleased to announce that starting next week, the museum will be open until nine p.m. on Fridays. Our new dinosaur exhibit opens this Friday, so we hope to see you again soon.
+> また、来週から毎週金曜日は午後9時まで開館することになりました。新しい恐竜展は今週金曜日に開幕しますので、またのご来館をお待ちしております。
+Q: Where is the announcement being made? | この放送はどこで行われていますか。
+- At a museum *
+- At a library
+- At a shopping mall
+- At a zoo
+E: The Natural History Museum will be closing とあるので(A)が正解。
+Q: What does the speaker say about the shop? | 話し手はショップについて何と言っていますか。
+- It is having a sale.
+- It is on the top floor.
+- It will stay open later than the museum. *
+- It sells dinosaur toys.
+E: The museum shop will remain open until five thirty とあり、閉館後も開いているので(C)が正解。
+Q: What will change next week? | 来週何が変わりますか。
+- Admission prices will rise.
+- A new entrance will open.
+- Lockers will be removed.
+- Friday hours will be extended. *
+E: starting next week, the museum will be open until nine p.m. on Fridays とあるので(D)が正解。
+
+=== p4-39 | Advertisement | Dry Cleaning Service | クリーニング店（広告） | F:GB
+N: Is your busy schedule leaving you no time to collect your dry cleaning? Let Pristine Cleaners come to you.
+> 忙しくてクリーニングを取りに行く暇がない？プリスティン・クリーナーズがお伺いします。
+N: Simply book a pickup on our app, and our driver will collect your clothes from your home or office. They'll be cleaned, pressed, and returned within forty-eight hours. We also repair zips and buttons at no extra cost.
+> アプリで集荷を予約するだけで、ドライバーがご自宅や職場まで衣類を受け取りに伺います。48時間以内に洗浄・プレスしてお返しします。ファスナーやボタンの修理も追加料金なしで承ります。
+N: And for a limited time, new customers get their first pickup and delivery completely free. Download the Pristine app today and give yourself one less thing to worry about.
+> さらに期間限定で、新規のお客様は初回の集荷と配達が完全無料。今すぐプリスティンのアプリをダウンロードして、心配事を1つ減らしましょう。
+Q: What service does the business provide? | この店はどんなサービスを提供していますか。
+- Clothing design
+- Pickup and delivery of dry cleaning *
+- House cleaning
+- Moving services
+E: our driver will collect your clothes... cleaned, pressed, and returned とあるので(B)が正解。
+Q: What is offered at no extra cost? | 追加料金なしで何が提供されますか。
+- Same-day service
+- Storage of winter clothes
+- Minor repairs *
+- Stain removal
+E: We also repair zips and buttons at no extra cost とあり、小さな修理なので(C)が正解。
+Q: What do new customers receive? | 新規客は何を受け取りますか。
+- A free first pickup and delivery *
+- A gift card
+- A discount on repairs
+- A free garment bag
+E: new customers get their first pickup and delivery completely free とあるので(A)が正解。
+
+=== p4-40 | Meeting | Office Relocation Timeline | オフィス移転の日程（図表問題） | M
+G: Moving Schedule | Department;Moving date | Accounting;March 3 | Marketing;March 10 | Sales;March 17 | IT;March 24
+N: Okay, everyone. As you know, we're moving to the new building on Harbor Street next month. The handout shows the moving date for each department.
+> では皆さん。ご存じのとおり、来月ハーバー通りの新しいビルに移転します。配布資料に各部署の移転日が載っています。
+N: There's one change. The IT department needs to set up the network in the new building before anyone else moves in, so IT and accounting have switched dates. Accounting will now move on the last date on the list.
+> 1点変更があります。IT部は他の部署が入居する前に新しいビルのネットワークを整える必要があるため、IT部と経理部の日程を入れ替えました。経理部はリストの最後の日に移転することになります。
+N: Please pack your personal items in the boxes provided and label each one with your name and department. The boxes will be delivered to your desks on Friday.
+> 支給された箱に私物を詰めて、それぞれに名前と部署を書いたラベルを貼ってください。箱は金曜日に各自の机に届けられます。
+Q: What is the meeting mainly about? | この会議は主に何についてですか。
+- Hiring new staff
+- Moving to a new office *
+- Upgrading computers
+- Changing work hours
+E: we're moving to the new building on Harbor Street next month とあるので(B)が正解。
+Q!: Look at the graphic. When will the IT department move? | 図を見てください。IT部はいつ移転しますか。
+- March 3 *
+- March 10
+- March 17
+- March 24
+E: IT部と経理部の日程を入れ替えたと言っています。表では経理部が3月3日なので、IT部は3月3日に移転します。(A)が正解。
+Q: What will happen on Friday? | 金曜日に何が起こりますか。
+- Boxes will be delivered. *
+- The IT department will move.
+- A building tour will be held.
+- Labels will be printed.
+E: The boxes will be delivered to your desks on Friday とあるので(A)が正解。

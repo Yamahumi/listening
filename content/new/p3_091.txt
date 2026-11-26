@@ -1,0 +1,326 @@
+=== p3-91 | Art Supplies for a School | 学校の画材の注文 | W:F:女性（教師）, M:M:男性（店員）
+W: Hi. I'm an art teacher at Lincoln Elementary School. I'd like to place an order for supplies for the new school year.
+> こんにちは。リンカーン小学校の美術教師です。新学期用の画材を注文したいのですが。
+M: Of course. What do you need?
+> かしこまりました。何が必要ですか。
+W: Mainly paint, brushes, and drawing paper for about two hundred students. Here's my list.
+> 主に絵の具、筆、画用紙を、生徒約200人分です。これがリストです。
+M: Thanks. Most of these are in stock, but the washable paint is sold out until next month. Would you be interested in a similar brand? It's just as safe for children and a little cheaper.
+> ありがとうございます。ほとんど在庫がありますが、水で落ちる絵の具は来月まで品切れです。似たブランドはいかがですか。子どもにも同じく安全で、少し安いです。
+W: As long as it washes out of clothes easily, that's fine. Parents complain otherwise.
+> 服から簡単に落ちるなら、それで構いません。そうでないと保護者から苦情が来るので。
+M: It does. And since this is a school order, you'll get our education discount of fifteen percent. Should I send the invoice to the school office?
+> 落ちますよ。それに学校からのご注文ですので、15％の教育機関割引が適用されます。請求書は学校の事務室にお送りしましょうか。
+W: Yes, please. They handle all the payments.
+> はい、お願いします。支払いはすべて事務室が担当しています。
+Q: Who most likely is the woman? | 女性は誰だと考えられますか。
+- A store manager
+- A parent
+- A teacher *
+- An artist
+E: I'm an art teacher at Lincoln Elementary School と言っているので(C)が正解。
+Q: What does the woman say is important about the paint? | 女性は絵の具について何が重要だと言っていますか。
+- It must be easy to wash out. *
+- It must come in many colors.
+- It must be cheap.
+- It must dry quickly.
+E: As long as it washes out of clothes easily, that's fine と言っているので(A)が正解。
+Q: Where will the invoice be sent? | 請求書はどこに送られますか。
+- To the woman's home
+- To a parents' association
+- To the store's head office
+- To a school office *
+E: Should I send the invoice to the school office? に Yes, please と答えているので(D)が正解。
+
+=== p3-92 | Calibrating Lab Equipment | 実験機器の校正 | M:M:男性, W:F:女性
+M: Dr. Kwan, the readings from the new microscope camera seem a little off. The measurements don't match the ones from last month.
+> クワン博士、新しい顕微鏡カメラの数値が少しずれているようです。先月の測定値と合わないんです。
+W: Hmm. That machine needs to be calibrated every three months. When was it last done?
+> うーん。あの機械は3か月ごとに校正が必要なの。最後に校正したのはいつ？
+M: According to the log, it was done in January. So it's overdue.
+> 記録によると1月です。なので期限を過ぎています。
+W: That's probably the problem. The manufacturer's technician usually handles it. Can you call them and set up an appointment for this week?
+> おそらくそれが原因ね。普段はメーカーの技術者が担当しているわ。電話して今週中に予約を入れてくれる？
+M: Sure. In the meantime, should I stop using it for the experiment?
+> わかりました。その間、実験ではこの機械を使うのをやめた方がいいですか。
+W: Yes. Use the older microscope in Lab B instead. It's slower, but the results will be reliable.
+> ええ。代わりにB実験室の古い顕微鏡を使って。遅いけど、結果は信頼できるわ。
+Q: What problem does the man report? | 男性はどんな問題を報告していますか。
+- A machine is giving inaccurate results. *
+- A camera is missing.
+- An experiment was canceled.
+- A lab is too crowded.
+E: The measurements don't match the ones from last month とあり、正確でない数値が出ているので(A)が正解。
+Q: What does the woman ask the man to do? | 女性は男性に何をするよう頼んでいますか。
+- Order a new microscope
+- Check the log again
+- Schedule a technician's visit *
+- Repeat the experiment
+E: Can you call them and set up an appointment for this week? とあり、技術者の訪問を予約するので(C)が正解。
+Q: What does the woman say about the older microscope? | 女性は古い顕微鏡について何と言っていますか。
+- It needs to be repaired.
+- It is located in the man's office.
+- It is faster than the new one.
+- It produces dependable results. *
+E: It's slower, but the results will be reliable とあるので(D)が正解。
+
+=== p3-93 | Holiday Season Staffing | 年末商戦の人員配置（3人） | M:M:男性（店長）, W:F:女性（キャシー）, W2:F:女性2（ダナ）
+M: Cathy, Dana, the holiday shopping season starts in three weeks. Last year we didn't have enough staff, and the lines at the registers were very long.
+> キャシー、ダナ、年末の買い物シーズンが3週間後に始まる。昨年は人手が足りなくて、レジの列がとても長かった。
+W: I've already posted ads for ten seasonal workers. We've received about thirty applications so far.
+> 季節労働者10人分の求人広告はもう出しています。これまでに30件ほど応募がありました。
+W2: That's great. But new workers will need training on the registers before the busy period. Last year we trained them on their first day, and it slowed everything down.
+> いいですね。でも新人は繁忙期の前にレジの研修が必要です。昨年は初日に研修したので、すべてが遅くなってしまいました。
+M: Good point. Dana, could you plan a training day for the week before the season starts?
+> いい指摘だ。ダナ、シーズン開始の前の週に研修日を計画してくれる？
+W2: Sure. I'll schedule it for a Monday morning, since that's our quietest time.
+> はい。一番すいている時間なので、月曜日の午前に予定します。
+W: I'll start interviewing applicants this week, then.
+> では私は今週から応募者の面接を始めます。
+Q: What happened last year? | 昨年何がありましたか。
+- Sales decreased.
+- Customers waited a long time to pay. *
+- The store ran out of products.
+- Some registers broke down.
+E: the lines at the registers were very long とあり、支払いに長く待たされたので(B)が正解。
+Q: Why does Dana suggest training before the busy period? | ダナはなぜ繁忙期の前に研修することを提案していますか。
+- Training on the first day caused delays. *
+- Trainers are unavailable later.
+- The registers are being replaced.
+- New workers asked for it.
+E: Last year we trained them on their first day, and it slowed everything down とあるので(A)が正解。
+Q: What will Cathy do this week? | キャシーは今週何をしますか。
+- Post job advertisements
+- Lead a training session
+- Interview job candidates *
+- Order new registers
+E: キャシー（女性1）は I'll start interviewing applicants this week と言っているので(C)が正解。広告はすでに出しています。
+
+=== p3-94 | Booking a Cooking Class | 料理教室の予約 | W:F:女性（客）, M:M:男性（受付）:GB
+W: Hello. I'm calling about the Thai cooking class on your Web site. I'd like to book it for my husband's birthday.
+> もしもし。ウェブサイトに載っているタイ料理教室の件で電話しました。夫の誕生日に予約したいんです。
+M: Lovely. The class runs every Saturday from eleven to two, and you eat everything you cook for lunch. It's eighty-five pounds per person.
+> 素敵ですね。教室は毎週土曜日の11時から2時までで、作ったものは全部昼食に召し上がっていただけます。お一人85ポンドです。
+W: His birthday is on the twenty-first. Is there space that day?
+> 誕生日は21日なんです。その日は空いていますか。
+M: Let me look. Yes, there are two places left. Shall I reserve both?
+> 確認します。はい、2席残っています。2席ともお取りしましょうか。
+W: Yes, please. One more thing. My husband is allergic to peanuts. Is that a problem?
+> はい、お願いします。もう1つ。夫はピーナッツアレルギーなんです。問題になりますか。
+M: Not at all. Our chef can use other ingredients for you both. I'll make a note on your booking. You'll get a confirmation e-mail shortly.
+> まったく問題ありません。シェフがお二人には別の食材を使います。予約にメモしておきます。まもなく確認メールが届きます。
+Q: Why is the woman booking the class? | 女性はなぜ教室を予約しているのですか。
+- To celebrate a birthday *
+- To improve her career
+- To prepare for a trip
+- To use a gift card
+E: I'd like to book it for my husband's birthday とあるので(A)が正解。
+Q: What is included in the class? | 教室には何が含まれていますか。
+- A cookbook
+- A meal *
+- A market tour
+- A set of knives
+E: you eat everything you cook for lunch とあり、食事が含まれるので(B)が正解。
+Q: What does the woman ask about? | 女性は何について尋ねていますか。
+- Parking options
+- A refund policy
+- The length of the class
+- A food allergy *
+E: My husband is allergic to peanuts. Is that a problem? と尋ねているので(D)が正解。
+
+=== p3-95 | Choosing a Mobile Phone Plan | 社用携帯のプラン選び（図表問題） | M:M:男性, W:F:女性
+G: TeleOne Business Plans | Plan;Data per month;Price per line | Basic;5 GB;$20 | Plus;15 GB;$30 | Pro;40 GB;$45 | Unlimited;No limit;$60
+M: Nicole, our sales team's phone contract ends next month. I'm comparing plans from TeleOne. Here's their price list.
+> ニコール、営業チームの携帯の契約が来月で切れるんだ。テレワンのプランを比べているところだよ。これが料金表だ。
+W: How much data does the team use now?
+> 今チームはどのくらいデータを使っているの？
+M: About twelve gigabytes each per month. But they'll start using the new video sales app in the spring, and that uses a lot more data.
+> 1人あたり月に12ギガくらい。でも春から新しい動画営業アプリを使い始めるから、データ使用量がずっと増えるよ。
+W: Then fifteen gigabytes won't be enough. Is the unlimited plan necessary, though?
+> それなら15ギガでは足りないわね。でも無制限プランまで必要かしら？
+M: I don't think so. The app's developer says users need about twenty-five gigabytes a month at most.
+> 必要ないと思う。アプリの開発会社によると、利用者に必要なのは最大でも月25ギガくらいだって。
+W: Then let's go with the plan that covers that. I'll ask the finance team to approve the change.
+> じゃあそれをまかなえるプランにしましょう。経理チームに変更の承認をお願いするわ。
+Q: Why will the sales team need more data? | 営業チームはなぜより多くのデータが必要になるのですか。
+- They are hiring more staff.
+- They will travel abroad.
+- They will use a new application. *
+- They will hold more online meetings.
+E: they'll start using the new video sales app in the spring, and that uses a lot more data とあるので(C)が正解。
+Q!: Look at the graphic. How much per line will the company most likely pay? | 図を見てください。会社は1回線あたりいくら払うと考えられますか。
+- $20
+- $30
+- $45 *
+- $60
+E: 15GBでは足りず、無制限も不要で、必要なのは最大25GBです。それをまかなう Pro（40GB）は$45なので(C)が正解。
+Q: What will the woman do? | 女性は何をしますか。
+- Call TeleOne
+- Download an app
+- Request approval *
+- Cancel a contract
+E: I'll ask the finance team to approve the change とあり、承認を求めるので(C)が正解。
+
+=== p3-96 | Flowers for a Grand Opening | 開店祝いの花 | W:F:女性（客）, M:M:男性（花屋）
+W: Hi. One of our clients is opening a new restaurant on Friday, and I'd like to send them some flowers.
+> こんにちは。顧客の1社が金曜日に新しいレストランを開くので、花を贈りたいんです。
+M: Wonderful. For a grand opening, a large standing arrangement is popular. They start at one hundred twenty dollars.
+> 素晴らしいですね。開店祝いには大きなスタンド花が人気です。120ドルからです。
+W: That's a little more than I planned to spend. Do you have anything smaller?
+> 予定より少し高いですね。もっと小さいものはありますか。
+M: Sure. A table arrangement would look nice near their entrance or reception desk. These are around sixty dollars.
+> もちろんです。卓上のアレンジメントなら入口や受付の近くで素敵に見えます。こちらは60ドル前後です。
+W: That's perfect. Could you deliver it on Friday morning, before they open at eleven?
+> それはぴったりです。11時の開店前、金曜日の朝に届けてもらえますか。
+M: Yes. Would you like to include a card with a message?
+> はい。メッセージカードをお付けしますか。
+W: Yes. Please write, "Congratulations from everyone at Bayside Consulting."
+> はい。「ベイサイド・コンサルティング一同より、おめでとうございます」と書いてください。
+Q: Why is the woman sending flowers? | 女性はなぜ花を贈るのですか。
+- To thank a coworker
+- To celebrate a business opening *
+- To apologize to a client
+- To decorate her office
+E: One of our clients is opening a new restaurant on Friday とあり、開店を祝うので(B)が正解。
+Q: Why does the woman say, "That's a little more than I planned to spend"? | 女性はなぜ「予定より少し高い」と言っていますか。
+- To ask for a cheaper option *
+- To ask for free delivery
+- To complain about service
+- To cancel her order
+E: 120ドルのスタンド花を勧められた直後に言い、続けて Do you have anything smaller? と尋ねています。安い選択肢を求める(A)が正解。
+Q: When will the flowers be delivered? | 花はいつ届けられますか。
+- Today
+- On Thursday evening
+- At the opening at eleven
+- Before the restaurant opens on Friday *
+E: Could you deliver it on Friday morning, before they open at eleven? に Yes と答えているので(D)が正解。
+
+=== p3-97 | Renting Video Equipment | 撮影機材のレンタル | M:M:男性（客）, W:F:女性（店員）
+M: Hi. We're filming a promotional video for our hotel next week, and we need to rent a professional camera and some lights for three days.
+> こんにちは。来週ホテルの宣伝動画を撮影するので、プロ用のカメラと照明を3日間借りたいのですが。
+W: Sure. This camera kit is our most popular. It includes two lenses and a microphone. It's two hundred dollars for three days.
+> かしこまりました。こちらのカメラセットが一番人気です。レンズ2本とマイク付きで、3日間200ドルです。
+M: That looks good. We'll be filming some scenes outdoors by the pool. Is the camera waterproof?
+> よさそうですね。プールのそばの屋外でも撮影します。カメラは防水ですか。
+W: It isn't, but we can add a rain cover for an extra ten dollars. It'll protect it from splashes.
+> 防水ではありませんが、10ドル追加でレインカバーをお付けできます。水しぶきから守れます。
+M: Great, let's add that. Do I need to pay a deposit?
+> いいですね、それも付けてください。保証金は必要ですか。
+W: Yes, five hundred dollars, which we return when the equipment comes back undamaged. I'll just need a credit card.
+> はい、500ドルです。機材が傷なく返却されればお返しします。クレジットカードだけご用意ください。
+Q: What will the man's company film? | 男性の会社は何を撮影しますか。
+- A training video
+- A television drama
+- A wedding
+- An advertisement for a hotel *
+E: We're filming a promotional video for our hotel とあるので(D)が正解。
+Q: What does the woman offer to add? | 女性は何を追加することを提案していますか。
+- An extra lens
+- A protective cover *
+- A second microphone
+- A tripod
+E: we can add a rain cover for an extra ten dollars とあるので(B)が正解。マイクはすでにセットに含まれています。
+Q: What does the woman say about the deposit? | 女性は保証金について何と言っていますか。
+- It can be paid in cash.
+- It is not required for hotels.
+- It will be returned if nothing is damaged. *
+- It is included in the rental fee.
+E: we return when the equipment comes back undamaged とあるので(C)が正解。
+
+=== p3-98 | A Client Moves Up a Deadline | 顧客の都合で納期が前倒し | W:F:女性, M:M:男性
+W: Greg, I just got a call from Halvorsen Foods. They want the packaging designs by next Monday instead of the end of the month.
+> グレッグ、今ハルヴォーセン食品から電話があったの。包装デザインを月末ではなく来週月曜日までに欲しいんですって。
+M: Next Monday? Why the change?
+> 来週月曜日？どうして変わったの？
+W: They've decided to show the new products at a trade fair in Berlin, and they need samples printed before they leave.
+> ベルリンの見本市で新製品を披露することにしたそうで、出発前に見本を印刷する必要があるのよ。
+M: That's going to be tight. We've only finished two of the five designs.
+> 厳しいね。5つのデザインのうち2つしか終わっていないよ。
+W: I know. I've asked Martina to stop working on the calendar project for now and help us. She's great with color work.
+> わかってる。マルティナにカレンダーの仕事を一旦止めて手伝ってもらうよう頼んだわ。色の扱いが得意だから。
+M: That'll help. I'll also ask the client to send their final logo files today, so we don't lose any time.
+> それは助かる。時間を無駄にしないよう、最終版のロゴデータを今日送ってもらうよう顧客にも頼んでおくよ。
+Q: What did the client request? | 顧客は何を要求しましたか。
+- A lower price
+- An earlier deadline *
+- A different design
+- A meeting in Berlin
+E: They want the packaging designs by next Monday instead of the end of the month とあり、納期を早めることを求めたので(B)が正解。
+Q: Why does the man say, "We've only finished two of the five designs"? | 男性はなぜ「5つのデザインのうち2つしか終わっていない」と言っていますか。
+- To explain that the deadline will be difficult *
+- To ask the client for more time
+- To complain about Martina
+- To show the work is going well
+E: 直前の That's going to be tight（厳しい）を裏付ける発言で、納期が難しいことを示しています。(A)が正解。
+Q: What will the man ask the client to do? | 男性は顧客に何をするよう頼みますか。
+- Visit the office
+- Approve two designs
+- Print some samples
+- Send some files *
+E: I'll also ask the client to send their final logo files today とあるので(D)が正解。
+
+=== p3-99 | Sponsoring a Charity Run | チャリティーマラソンの協賛（3人） | W:F:女性（ジーナ）, M:M:男性（マイク）, W2:F:女性2（ヘレン）
+W: Mike, Helen, the city's charity run is next month. I think our company should be a sponsor this year. It's great publicity, and the money goes to the children's hospital.
+> マイク、ヘレン、市のチャリティーマラソンが来月あるわ。今年はうちの会社が協賛すべきだと思うの。いい宣伝になるし、お金は子ども病院に寄付されるのよ。
+M: I agree. What does sponsorship involve?
+> 賛成だ。協賛には何が必要なの？
+W: For two thousand dollars, our logo would be printed on all the runners' T-shirts, and we'd get a booth at the finish line.
+> 2,000ドルで、全ランナーのTシャツにうちのロゴが印刷されて、ゴール地点にブースがもらえるの。
+W2: A booth would be a great chance to hand out samples of our new sports drink.
+> ブースは新しいスポーツドリンクの試供品を配る絶好の機会になるわね。
+M: Good idea. And we could encourage our employees to join the run, too. Maybe we could pay their entry fees.
+> いい考えだね。社員にも参加を勧めたらいい。参加費を会社が払ってもいいかもしれない。
+W: I'll send the sponsorship form to the event organizers today. Helen, could you find out how many sample bottles we could get from the factory?
+> 今日イベントの主催者に協賛の申込書を送るわ。ヘレン、工場から試供品を何本用意してもらえるか確認してくれる？
+W2: Sure, I'll call them this afternoon.
+> ええ、今日の午後に電話するわ。
+Q: Who will receive the money from the event? | イベントの収益は誰に渡りますか。
+- A sports team
+- A local school
+- A hospital *
+- A running club
+E: the money goes to the children's hospital とあるので(C)が正解。
+Q: What does Helen want to do at the booth? | ヘレンはブースで何をしたいのですか。
+- Give away product samples *
+- Sell T-shirts
+- Register runners
+- Collect donations
+E: hand out samples of our new sports drink とあるので(A)が正解。
+Q: What will Helen do this afternoon? | ヘレンは今日の午後何をしますか。
+- Send a form
+- Sign up for the run
+- Design a T-shirt
+- Contact a factory *
+E: 工場から試供品が何本もらえるか確認を頼まれ I'll call them this afternoon と答えているので(D)が正解。
+
+=== p3-100 | Requesting Vacation Time | 休暇の申請 | M:M:男性（部下）, W:F:女性（上司）
+M: Hi, Ms. Bennett. Do you have a minute? I'd like to request some vacation time in August.
+> ベネットさん、少しよろしいですか。8月に休暇を取りたいのですが。
+W: Sure. Which dates are you thinking of?
+> いいわよ。いつごろを考えているの？
+M: From the fourth to the fifteenth. My family is going to Portugal for my cousin's wedding.
+> 4日から15日までです。いとこの結婚式で家族でポルトガルに行くんです。
+W: That sounds lovely. The only problem is that the Morgan project is due on the tenth. You're leading the design work.
+> 素敵ね。ただ1つ問題なのは、モーガンのプロジェクトが10日締め切りなのよ。あなたがデザイン作業の責任者でしょう。
+M: I know. I'm planning to finish my part by the end of July. And Kenji has agreed to handle any client questions while I'm away.
+> わかっています。7月末までに自分の担当分を終える予定です。それに、留守の間の顧客からの質問はケンジが対応してくれることになっています。
+W: Then I don't see a problem. Please submit the request through the online system, and I'll approve it today.
+> それなら問題ないわね。オンラインシステムで申請を出してくれれば、今日承認するわ。
+Q: Why does the man want time off? | 男性はなぜ休暇を取りたいのですか。
+- To attend a family wedding *
+- To move to a new home
+- To take a course
+- To visit a client in Portugal
+E: My family is going to Portugal for my cousin's wedding とあるので(A)が正解。
+Q: What concern does the woman mention? | 女性はどんな懸念を述べていますか。
+- The office will be short-staffed.
+- A project deadline falls during the vacation. *
+- A client has complained.
+- The man has used all his vacation days.
+E: the Morgan project is due on the tenth と言っており、休暇期間中に締め切りがあることを懸念しているので(B)が正解。
+Q: What does the woman ask the man to do? | 女性は男性に何をするよう頼んでいますか。
+- Talk to Kenji
+- Finish his work early
+- Submit a request online *
+- Change his travel dates
+E: Please submit the request through the online system とあるので(C)が正解。

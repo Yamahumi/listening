@@ -42,11 +42,12 @@
         <thead><tr><th></th><th>正答率</th><th>解答数</th><th>セット</th></tr></thead>
         <tbody id="statsBody"></tbody>
       </table>
-      <p class="hint" id="offlineInfo"></p>
+      <p class="hint" id="offlineInfo"></p><progress id="offlineBar" max="1" value="0" hidden></progress>
     </div>
     <div class="card">
       <h2>セット一覧</h2>
       <div class="tabs"><button class="tab on" data-p="3">Part 3</button><button class="tab" data-p="4">Part 4</button></div>
+      <div class="ranges" id="ranges"></div>
       <ul id="setList" class="setlist"></ul>
     </div>
     <div class="card">

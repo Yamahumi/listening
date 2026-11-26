@@ -1,0 +1,328 @@
+=== p3-81 | Choosing a City Tour | 市内観光ツアー選び（図表問題） | W:F:女性（客）, M:M:男性（案内所）
+G: Harbor City Tours | Tour;Length;Price | Old Town Walk;2 hours;$25 | Harbor Cruise;1.5 hours;$40 | Food Market Tour;3 hours;$55 | Full-Day Bus Tour;8 hours;$90
+W: Hi. I'm only in town until tomorrow afternoon, and I'd like to take a tour this evening. Which would you recommend?
+> こんにちは。明日の午後までしかこの町にいないので、今晩ツアーに参加したいんです。おすすめはどれですか。
+M: The Full-Day Bus Tour is the most popular, but it starts at eight in the morning, so that won't work. Are you interested in food or history?
+> 一日バスツアーが一番人気ですが、朝8時出発なので無理ですね。食べ物と歴史、どちらに興味がありますか。
+W: Food, definitely. But I have a dinner meeting at eight, so I can't do anything longer than two hours.
+> 断然食べ物です。でも8時に夕食会があるので、2時間より長いものは無理なんです。
+M: Then the Food Market Tour is too long. How about the Harbor Cruise? It leaves at five thirty, and they serve local snacks on board.
+> それならフードマーケット・ツアーは長すぎますね。ハーバー・クルーズはいかがですか。5時半出発で、船内で地元の軽食が出ます。
+W: That sounds perfect. Where does it leave from?
+> 完璧ですね。どこから出発しますか。
+M: Pier Seven, about ten minutes from here on foot. I'll mark it on a map for you.
+> 7番桟橋で、ここから歩いて10分ほどです。地図に印をつけますね。
+Q: Why can't the woman take the Full-Day Bus Tour? | 女性はなぜ一日バスツアーに参加できないのですか。
+- It is too expensive.
+- It is fully booked.
+- It starts in the morning. *
+- It does not include food.
+E: it starts at eight in the morning, so that won't work とあり、女性は今晩参加したいので(C)が正解。
+Q!: Look at the graphic. How much will the woman most likely pay? | 図を見てください。女性はいくら払うと考えられますか。
+- $25
+- $40 *
+- $55
+- $90
+E: 男性が勧めたハーバー・クルーズに女性は That sounds perfect と答えています。表で Harbor Cruise は$40なので(B)が正解。
+Q: What will the man do next? | 男性は次に何をしますか。
+- Mark a location on a map *
+- Call a taxi
+- Book a dinner table
+- Print a ticket
+E: I'll mark it on a map for you とあるので(A)が正解。
+
+=== p3-82 | Applying for a Parking Permit | 駐車許可証の申請 | M:M:男性（新入社員）, W:F:女性（総務）
+M: Hi, I'm Victor. I just started in the accounting department. I was told to come here to get a parking permit.
+> こんにちは、ビクターです。経理部に入ったばかりです。駐車許可証をもらうならここに来るように言われました。
+W: Welcome, Victor. Yes, I can help you with that. The employee garage is full at the moment, though. There's a waiting list of about two months.
+> ようこそ、ビクターさん。はい、お手伝いできます。ただ、社員用の駐車場は現在満車なんです。2か月ほどの順番待ちがあります。
+M: Two months? Where should I park until then?
+> 2か月ですか？それまではどこに停めればいいですか。
+W: The public parking lot on Elm Street offers a monthly rate of sixty dollars. Many of our employees use it. Or you could take the free shuttle bus from the Central Station.
+> エルム通りの公営駐車場に月60ドルのプランがあります。多くの社員が使っていますよ。あるいは中央駅から出ている無料のシャトルバスも使えます。
+M: The shuttle might be easier. I live near the Central Station anyway.
+> シャトルの方が楽かもしれません。どのみち中央駅の近くに住んでいるので。
+W: Great. Here's the shuttle schedule. And let me add your name to the garage waiting list, just in case.
+> よかった。これがシャトルの時刻表です。念のため、駐車場の順番待ちリストにお名前を加えておきますね。
+Q: Who most likely is the man? | 男性は誰だと考えられますか。
+- A new employee *
+- A parking attendant
+- A bus driver
+- A visitor
+E: I just started in the accounting department とあるので(A)が正解。
+Q: What problem does the woman mention? | 女性はどんな問題を述べていますか。
+- The shuttle bus is not running.
+- The parking fee has increased.
+- The employee garage has no space. *
+- The man's form is incomplete.
+E: The employee garage is full at the moment とあるので(C)が正解。
+Q: How will the man most likely get to work? | 男性はどのようにして通勤すると考えられますか。
+- By car
+- By taxi
+- By bicycle
+- By shuttle bus *
+E: The shuttle might be easier と言い、女性が時刻表を渡しているので(D)が正解。
+
+=== p3-83 | A Faulty Fitness Tracker | 不具合のある活動量計 | W:F:女性（客）, M:M:男性（サポート）
+M: Thank you for contacting FitPulse support. How can I help you?
+> フィットパルス・サポートにご連絡ありがとうございます。どのようなご用件でしょうか。
+W: Hi. I bought one of your fitness trackers last month, and it stopped counting my steps. It just shows zero every day.
+> もしもし。先月そちらの活動量計を買ったのですが、歩数を数えなくなったんです。毎日ゼロと表示されるだけで。
+M: I'm sorry to hear that. Have you updated the app on your phone recently? Some users had this problem with the older version.
+> それは申し訳ございません。最近スマートフォンのアプリを更新されましたか。旧バージョンでこの問題が起きたお客様がいらっしゃいます。
+W: Yes, I updated it yesterday, but nothing changed.
+> はい、昨日更新しましたが、何も変わりませんでした。
+M: In that case, the device itself is probably faulty. Since it's still under warranty, we'll send you a replacement. You'll receive a prepaid envelope to return the old one.
+> それでしたら、本体の不具合と思われます。まだ保証期間内ですので、交換品をお送りします。古いものを返送するための料金前払いの封筒もお届けします。
+W: Thank you. How long will that take?
+> ありがとうございます。どのくらいかかりますか。
+M: The new tracker should arrive in three to five business days.
+> 新しい機器は3〜5営業日で届くはずです。
+Q: What problem does the woman describe? | 女性はどんな問題を説明していますか。
+- A device does not record data. *
+- An app will not download.
+- A battery will not charge.
+- A screen is cracked.
+E: it stopped counting my steps. It just shows zero every day とあり、データを記録しないので(A)が正解。
+Q: What did the woman do yesterday? | 女性は昨日何をしましたか。
+- She returned a product.
+- She updated some software. *
+- She visited a store.
+- She bought a new phone.
+E: I updated it yesterday とあり、アプリを更新したので(B)が正解。
+Q: What will the woman receive? | 女性は何を受け取りますか。
+- A refund
+- A discount code
+- A new device and an envelope *
+- A repair manual
+E: we'll send you a replacement. You'll receive a prepaid envelope... とあるので(C)が正解。
+
+=== p3-84 | Swapping Shifts | シフトの交代 | M:M:男性, W:F:女性
+M: Hey, Rosa. Are you working this Saturday?
+> ねえ、ローザ。今週土曜日は勤務？
+W: No, I'm off on Saturday. I'm working Sunday morning, though. Why?
+> いいえ、土曜日は休みよ。日曜日の朝は勤務だけど。どうして？
+M: My brother's graduation ceremony is on Saturday, and I'm scheduled to work the dinner shift. Would you be willing to switch with me? I could take your Sunday shift.
+> 土曜日に弟の卒業式があるんだけど、僕はディナーのシフトが入っているんだ。交代してもらえないかな？君の日曜日のシフトを代わりに入るよ。
+W: Actually, that works out well. My parents are visiting next weekend, and I'd love to have Sunday free to take them to lunch.
+> 実はちょうどいいわ。来週末両親が来るんだけど、日曜日を空けて昼食に連れていきたかったの。
+M: Next weekend? I thought you meant this Sunday.
+> 来週末？今週の日曜日のことかと思った。
+W: Oh, no. I'm working both Sundays. If you could take next Sunday's shift instead, I'll work for you this Saturday.
+> いいえ。日曜日は両方とも勤務なの。代わりに来週の日曜日のシフトに入ってもらえるなら、今週土曜日はあなたの代わりに働くわ。
+M: Deal. I'll tell the manager so she can update the schedule.
+> 決まり。マネージャーに伝えて、シフト表を更新してもらうよ。
+Q: Why does the man want to change his shift? | 男性はなぜシフトを変えたいのですか。
+- He is going on vacation.
+- He has a family event. *
+- He has a doctor's appointment.
+- He wants more hours.
+E: My brother's graduation ceremony is on Saturday とあり、家族の行事なので(B)が正解。
+Q: What does the man mean when he says, "I thought you meant this Sunday"? | 男性が「今週の日曜日のことかと思った」と言うとき、何を意味していますか。
+- He cannot work this Sunday.
+- He misunderstood which day the woman wanted off. *
+- He wants to work both days.
+- He forgot about the woman's parents.
+E: 女性が「来週末」と言ったことに対する発言で、休みたい日を勘違いしていたことを示しています。(B)が正解。
+Q: What will the man do next? | 男性は次に何をしますか。
+- Inform a manager *
+- Call his brother
+- Change a reservation
+- Print a schedule
+E: I'll tell the manager so she can update the schedule とあるので(A)が正解。
+
+=== p3-85 | Picking Up Overseas Clients | 海外からの顧客の出迎え（3人） | W:F:女性（課長）, M:M:男性（ベン）, M2:M:男性2（ルイス）
+W: Ben, Luis, our clients from Madrid arrive on Monday. Who's picking them up at the airport?
+> ベン、ルイス、マドリードからの顧客が月曜日に到着するわ。空港には誰が迎えに行くの？
+M: I can do it. Their flight lands at ten fifteen. I'll take the company van.
+> 僕が行けます。便は10時15分着です。社用車のバンで行きます。
+M2: Just so you know, the van is at the repair shop until Tuesday. You'll need to use something else.
+> 言っておくけど、バンは火曜日まで修理工場なんだ。別のものを使わないと。
+W: Then let's book a car service. There are four of them, and they'll have a lot of luggage.
+> それならハイヤーを予約しましょう。4人だし、荷物も多いはずよ。
+M: All right. I'll reserve a large car and go with the driver to meet them.
+> わかりました。大きな車を予約して、運転手と一緒に迎えに行きます。
+M2: And I'll make sure their hotel rooms are ready for an early check-in. They'll probably be tired after the long flight.
+> 僕は早めにチェックインできるよう、ホテルの部屋を準備してもらうよ。長いフライトの後だからたぶん疲れているだろう。
+W: Thank you both. Let's plan the factory tour for Tuesday afternoon, then.
+> 二人ともありがとう。では工場見学は火曜日の午後にしましょう。
+Q: Who is arriving on Monday? | 月曜日に誰が到着しますか。
+- New employees
+- A group of clients *
+- A repair technician
+- A hotel manager
+E: our clients from Madrid arrive on Monday とあるので(B)が正解。
+Q: What problem does Luis mention? | ルイスはどんな問題を述べていますか。
+- A flight is delayed.
+- A hotel is fully booked.
+- A company vehicle is unavailable. *
+- A driver is sick.
+E: the van is at the repair shop until Tuesday とあり、社用車が使えないので(C)が正解。
+Q: What will Luis do? | ルイスは何をしますか。
+- Book a car service
+- Meet the clients at the airport
+- Plan a factory tour
+- Arrange an early hotel check-in *
+E: I'll make sure their hotel rooms are ready for an early check-in とあるので(D)が正解。車の予約はベンです。
+
+=== p3-86 | Scheduling a Performance Review | 人事評価面談の日程 | W:F:女性（上司）, M:M:男性（部下）
+W: Hi, Oscar. It's time for your annual performance review. Are you free sometime next week?
+> オスカー、年に1度の人事評価の時期よ。来週どこか空いている？
+M: Let me check. I'm visiting clients in Denver from Monday to Wednesday, but Thursday or Friday would be fine.
+> 確認します。月曜から水曜まではデンバーの顧客を訪問していますが、木曜か金曜なら大丈夫です。
+W: Let's say Thursday at two, in my office. Before then, please fill out the self-evaluation form. It's on the company intranet.
+> では木曜日の2時に、私の部屋で。それまでに自己評価シートを記入してね。社内イントラネットにあるわ。
+M: Sure. When do you need it by?
+> わかりました。いつまでに必要ですか。
+W: Tuesday, if possible. I'd like to read it before we meet. And think about any training you'd like to take next year. We have a bigger budget for professional development this year.
+> できれば火曜日までに。面談の前に読んでおきたいの。それと来年受けたい研修について考えておいて。今年は能力開発の予算が増えたのよ。
+M: Great. I've been wanting to take a course in project management.
+> よかった。プロジェクト管理の講座をずっと受けたいと思っていたんです。
+Q: Why is the man unavailable early next week? | 男性はなぜ来週前半は都合が悪いのですか。
+- He will be on a business trip. *
+- He has a training course.
+- He is taking time off.
+- He is moving offices.
+E: I'm visiting clients in Denver from Monday to Wednesday とあり、出張なので(A)が正解。
+Q: What does the woman ask the man to do by Tuesday? | 女性は男性に火曜日までに何をするよう頼んでいますか。
+- Book a meeting room
+- Submit a report on his trip
+- Complete a form *
+- Choose a training course
+E: please fill out the self-evaluation form... Tuesday, if possible とあるので(C)が正解。
+Q: What does the woman say about this year? | 女性は今年について何と言っていますか。
+- More staff will be hired.
+- Reviews will be done online.
+- The office will be renovated.
+- More money is available for training. *
+E: We have a bigger budget for professional development this year とあるので(D)が正解。
+
+=== p3-87 | Recruiting for a Focus Group | 座談会の参加者募集 | M:M:男性, W:F:女性
+M: Tina, how's the recruitment going for next week's focus group on our new snack products?
+> ティナ、新しいスナック製品についての来週の座談会、参加者集めはどう？
+W: Not great, unfortunately. We need twelve participants, but only seven people have signed up so far.
+> 残念ながらあまりよくないの。12人必要なのに、今のところ7人しか申し込んでいないのよ。
+M: What are we offering them?
+> 参加者に何を提供しているの？
+W: A twenty-dollar gift card. I think that might be too low. Similar studies usually pay at least fifty.
+> 20ドルのギフトカード。それでは少なすぎるかもしれないわ。似たような調査では普通少なくとも50ドル払っているもの。
+M: That could be why. I'll ask the research director if we can increase it to fifty dollars.
+> それが原因かもしれないね。50ドルに上げられないか研究部長に聞いてみるよ。
+W: Thanks. And we could also post the announcement on the university's job board. Students are often interested in this kind of thing.
+> ありがとう。それに大学の求人掲示板にも告知を出せるわ。学生はこういうことによく興味を持つのよ。
+Q: What is the focus group about? | 座談会は何についてですか。
+- A new snack product *
+- A store design
+- A television commercial
+- A university program
+E: next week's focus group on our new snack products とあるので(A)が正解。
+Q: What problem does the woman mention? | 女性はどんな問題を述べていますか。
+- The room is too small.
+- Not enough people have registered. *
+- The products are not ready.
+- The director is unavailable.
+E: We need twelve participants, but only seven people have signed up とあるので(B)が正解。
+Q: What does the woman suggest? | 女性は何を提案していますか。
+- Changing the date
+- Offering free snacks
+- Advertising to students *
+- Reducing the number of participants
+E: post the announcement on the university's job board. Students are often interested とあるので(C)が正解。
+
+=== p3-88 | Picking Up New Glasses | 眼鏡の受け取り | W:F:女性（店員）, M:M:男性（客）
+M: Hi. I got a text message saying my new glasses are ready.
+> こんにちは。新しい眼鏡ができたとメッセージをもらいました。
+W: Yes, Mr. Lambert. Here they are. Please try them on and look at the chart on the wall.
+> はい、ランバート様。こちらです。かけてみて、壁の表をご覧ください。
+M: Everything looks clear. But they feel a little loose. They slide down my nose when I look down.
+> よく見えます。でも少し緩い感じがします。下を向くと鼻からずり落ちてきます。
+W: That's easy to fix. I'll adjust the frame for you. It'll only take a couple of minutes.
+> それはすぐに直せます。フレームを調整しますね。2、3分で済みます。
+M: Thanks. Also, I'd like to buy a case for them. My old one is falling apart.
+> ありがとう。それと、眼鏡ケースも買いたいんです。古いのがボロボロで。
+W: A hard case comes free with every pair. But if you'd like a nicer leather one, we have some over by the window.
+> 硬いケースはどの眼鏡にも無料で付いています。でも、もっと良い革製をご希望でしたら、窓のそばにいくつかございます。
+Q: What problem does the man mention? | 男性はどんな問題を述べていますか。
+- The lenses are scratched.
+- The glasses do not fit well. *
+- He cannot see clearly.
+- The glasses are the wrong color.
+E: they feel a little loose. They slide down my nose とあり、サイズが合っていないので(B)が正解。よく見えるとは言っています。
+Q: What will the woman do? | 女性は何をしますか。
+- Order new lenses
+- Adjust the frame *
+- Clean the glasses
+- Check the man's eyes again
+E: I'll adjust the frame for you とあるので(B)が正解。
+Q: What does the woman say about cases? | 女性はケースについて何と言っていますか。
+- They are sold out.
+- They must be ordered online.
+- A basic one is included for free. *
+- They are on sale this week.
+E: A hard case comes free with every pair とあるので(C)が正解。
+
+=== p3-89 | Furniture Assembly Service | 家具組み立てサービス | M:M:男性（客）, W:F:女性（店員）
+M: Hi. I'd like to buy this desk and the matching chair. Do they come already assembled?
+> こんにちは。この机とおそろいの椅子を買いたいのですが、組み立て済みで届きますか。
+W: No, they come in flat boxes. But we offer an assembly service. One of our staff can come to your home and put them together for thirty-five dollars.
+> いいえ、平たい箱で届きます。ですが組み立てサービスがございます。35ドルでスタッフがご自宅に伺って組み立てます。
+M: That's worth it. I tried to put together a bookshelf myself last year, and it took me all afternoon.
+> その価値はありますね。去年自分で本棚を組み立てようとしたら、午後いっぱいかかったんです。
+W: I understand. When would you like the delivery and assembly?
+> わかります。配送と組み立てはいつがよろしいですか。
+M: Is Saturday possible? I work from Monday to Friday.
+> 土曜日は可能ですか。月曜から金曜は仕事なので。
+W: Saturday is very popular, so the earliest available is two weeks from now. If you can be home on a weekday evening, we could come this Thursday after six.
+> 土曜日は大変人気で、最短で2週間後になります。平日の夜にご在宅でしたら、今週木曜日の6時以降に伺えます。
+M: Thursday evening works. Let's do that.
+> 木曜日の夜で大丈夫です。それでお願いします。
+Q: What does the woman say about the furniture? | 女性はその家具について何と言っていますか。
+- It is on sale.
+- It needs to be put together. *
+- It is out of stock.
+- It comes in several colors.
+E: they come in flat boxes（平たい箱で届く）と言い、組み立てが必要であることを示しているので(B)が正解。
+Q: Why does the man mention a bookshelf? | 男性はなぜ本棚について触れていますか。
+- To explain why he wants the service *
+- To ask for a matching item
+- To complain about a past purchase
+- To ask about delivery fees
+E: 自分で組み立てたら午後いっぱいかかったという経験を述べ、サービスを頼む価値があると言っています。(A)が正解。
+Q: When will the furniture be delivered? | 家具はいつ配送されますか。
+- This Saturday
+- In two weeks
+- On a weekday morning
+- On Thursday evening *
+E: 男性が Thursday evening works. Let's do that と答えているので(D)が正解。
+
+=== p3-90 | Delay at the Port | 港での出荷遅延 | W:F:女性, M:M:男性（物流会社）:AU
+W: Hi, Tim. This is Erica at Coastline Fashions. I'm calling about our shipment of winter jackets. It was supposed to arrive at the warehouse yesterday.
+> ティム、コーストライン・ファッションのエリカよ。冬物ジャケットの出荷の件で電話したの。昨日倉庫に届く予定だったんだけど。
+M: Yes, I was about to call you. The container ship was delayed at the port because of a strike by dock workers. It's been waiting to unload for three days.
+> ああ、ちょうど電話しようと思っていたところなんだ。港湾労働者のストライキで、コンテナ船が港で足止めされているんだ。荷揚げ待ちで3日になる。
+W: That's a problem. We're launching our winter collection in stores next Friday.
+> それは困ったわ。来週の金曜日に店舗で冬物コレクションを発売するのよ。
+M: The strike is expected to end tomorrow. Once the containers are unloaded, I can have the jackets delivered by express truck within two days.
+> ストは明日終わる見込みだ。コンテナが荷揚げされたら、2日以内に速達トラックでジャケットを届けられるよ。
+W: That should be just in time. Will express delivery cost more?
+> それならぎりぎり間に合いそうね。速達だと費用は高くなる？
+M: Normally, yes, but we'll cover the extra cost since you're a long-term customer.
+> 普通はそうだけど、長年のお客様だから追加費用はうちで負担するよ。
+Q: What is the woman calling about? | 女性は何について電話していますか。
+- A damaged product
+- A late shipment *
+- A new order
+- An incorrect invoice
+E: 昨日届くはずだったジャケットの出荷について問い合わせているので(B)が正解。
+Q: What caused the delay? | 遅延の原因は何ですか。
+- Bad weather
+- A labor strike *
+- A customs inspection
+- A shortage of trucks
+E: because of a strike by dock workers とあるので(B)が正解。
+Q: What does the man offer to do? | 男性は何をすると申し出ていますか。
+- Pay for faster delivery *
+- Cancel the order
+- Send a different product
+- Find another ship
+E: we'll cover the extra cost since you're a long-term customer と、速達の追加費用を負担すると言っているので(A)が正解。

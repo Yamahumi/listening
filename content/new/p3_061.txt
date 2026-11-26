@@ -1,0 +1,325 @@
+=== p3-61 | Inventory Count Mismatch | 在庫数の不一致 | W:F:女性, M:M:男性
+W: Raj, I just finished the monthly inventory count, and the numbers don't match our records. We're missing forty units of the wireless keyboards.
+> ラージ、月次の棚卸しが終わったんだけど、数が記録と合わないの。ワイヤレスキーボードが40台足りないのよ。
+M: Forty? That's a lot. Could they have been shipped without being scanned?
+> 40台？多いね。スキャンされずに出荷されたってことはないかな？
+W: That's possible. We had that new temporary worker on the loading team last week.
+> ありうるわ。先週、積み込みチームに新しい臨時スタッフがいたから。
+M: Let's check the shipping records from last week against the customer orders. If a store received extra keyboards, they'll show up there.
+> 先週の出荷記録を顧客の注文と照らし合わせてみよう。どこかの店が余分にキーボードを受け取っていれば、そこでわかるはずだ。
+W: Good idea. I'll print out the shipping records now.
+> いい考えね。今から出荷記録を印刷するわ。
+M: And I'll talk to the loading team supervisor about making sure everyone knows the scanning procedure.
+> 僕は積み込みチームの監督者と、全員がスキャンの手順をちゃんと知っているようにする件を話してくるよ。
+Q: What problem does the woman report? | 女性はどんな問題を報告していますか。
+- Some products are damaged.
+- Some items are missing from inventory. *
+- A shipment arrived late.
+- A customer canceled an order.
+E: We're missing forty units of the wireless keyboards とあるので(B)が正解。
+Q: Why does the woman mention a temporary worker? | 女性はなぜ臨時スタッフについて触れていますか。
+- To suggest a possible cause of the problem *
+- To request more staff
+- To praise the worker's speed
+- To explain why she was late
+E: 「スキャンされずに出荷されたかも」という男性の推測に対して、新しい臨時スタッフがいたと答えています。原因の可能性を示しているので(A)が正解。
+Q: What will the woman do next? | 女性は次に何をしますか。
+- Call some stores
+- Talk to a supervisor
+- Count the keyboards again
+- Print some documents *
+E: I'll print out the shipping records now とあるので(D)が正解。監督者と話すのは男性です。
+
+=== p3-62 | A High Electricity Bill | 高額な電気料金 | M:M:男性（客）, W:F:女性（電力会社）
+M: Hello. I just received my electricity bill for October, and it's almost twice as high as usual. I think there must be a mistake.
+> もしもし。10月分の電気料金の請求書が届いたのですが、いつもの2倍近いんです。何かの間違いだと思うのですが。
+W: I'm sorry to hear that. Let me look at your account. It shows that your meter reading for October was estimated, not actually read.
+> それは申し訳ございません。お客様のアカウントを確認します。10月のメーターの値は実際の検針ではなく推定値になっていますね。
+M: Estimated? Why?
+> 推定？なぜですか。
+W: Our meter reader couldn't access your meter because the gate to your backyard was locked.
+> お客様の裏庭の門に鍵がかかっていて、検針員がメーターに近づけなかったためです。
+M: Oh, I see. We did lock it while we were on vacation.
+> ああ、なるほど。休暇中は確かに鍵をかけていました。
+W: If you can read the meter yourself and give me the number now, I'll correct your bill right away.
+> ご自身でメーターを読んで今数字を教えていただければ、すぐに請求書を訂正します。
+M: Sure. Let me go outside and check. Can you hold on for a minute?
+> わかりました。外に出て確認します。少し待っていてもらえますか。
+Q: Why is the man calling? | 男性はなぜ電話をしていますか。
+- To report a power outage
+- To question a bill *
+- To start a new service
+- To change his payment method
+E: 請求額がいつもの2倍近く there must be a mistake と言っているので、請求に疑問を呈する(B)が正解。
+Q: Why was the meter not read? | なぜメーターは検針されなかったのですか。
+- The meter was broken.
+- The reader was sick.
+- A gate was locked. *
+- The weather was bad.
+E: the gate to your backyard was locked とあるので(C)が正解。
+Q: What will the man do next? | 男性は次に何をしますか。
+- Check his meter *
+- Pay the bill
+- Unlock the gate for a technician
+- Call back later
+E: Let me go outside and check と言っており、自分でメーターを確認するので(A)が正解。
+
+=== p3-63 | Airport Shuttle Schedule | 空港シャトルの時刻（図表問題） | W:F:女性（客）, M:M:男性（フロント）
+G: Hotel Shuttle to Airport | Departs hotel;Arrives airport | 6:30 A.M.;7:10 A.M. | 7:30 A.M.;8:10 A.M. | 8:30 A.M.;9:10 A.M. | 9:30 A.M.;10:10 A.M.
+W: Excuse me. I'm checking out tomorrow morning, and my flight leaves at ten forty. Which shuttle should I take to the airport?
+> すみません。明朝チェックアウトするのですが、飛行機が10時40分発なんです。空港へはどのシャトルに乗ればいいですか。
+M: The airline recommends arriving at least two hours before an international flight. Is your flight international?
+> 航空会社は国際線の場合、少なくとも2時間前に到着するよう勧めています。国際線ですか。
+W: Yes, I'm flying to Seoul.
+> はい、ソウルに行きます。
+M: Then you should take the shuttle that gets to the airport before eight forty. I'd suggest that one rather than the earlier one, so you can have breakfast first. Breakfast starts at six thirty.
+> それでしたら、8時40分より前に空港に着くシャトルにお乗りください。朝食を先にとれるよう、それより早い便ではなくそちらをお勧めします。朝食は6時半からです。
+W: Great. Do I need to reserve a seat?
+> よかった。座席の予約は必要ですか。
+M: Yes, please sign up at the front desk by ten tonight. I can do that for you now if you like.
+> はい、今夜10時までにフロントでお申し込みください。よろしければ今お手続きします。
+Q: Why does the woman need to arrive early at the airport? | 女性はなぜ空港に早く到着する必要があるのですか。
+- She has to buy a ticket.
+- She is taking an international flight. *
+- She must return a rental car.
+- She wants to go shopping.
+E: 国際線の場合2時間前の到着が推奨されており、女性はソウルへ行く国際線なので(B)が正解。
+Q!: Look at the graphic. What time will the woman most likely leave the hotel? | 図を見てください。女性は何時にホテルを出発すると考えられますか。
+- 6:30 A.M.
+- 7:30 A.M. *
+- 8:30 A.M.
+- 9:30 A.M.
+E: 8時40分より前に空港に着き、かつ早い方の便ではない（朝食がとれる）シャトルを勧めています。8:10着の便のホテル出発は7:30なので(B)が正解。
+Q: What does the man offer to do? | 男性は何をすると申し出ていますか。
+- Call a taxi
+- Prepare a breakfast box
+- Register the woman for the shuttle *
+- Print a boarding pass
+E: I can do that for you now if you like と、シャトルの申し込みを代行すると申し出ているので(C)が正解。
+
+=== p3-64 | Cafeteria Menu Survey | 社員食堂のアンケート | M:M:男性, W:F:女性
+M: Have you seen the results of the cafeteria survey, Grace?
+> グレース、社員食堂のアンケート結果を見た？
+W: Yes. Most people said they wanted more healthy options, like salads and soups. A lot of them also complained that the lines are too long at lunchtime.
+> ええ。ほとんどの人がサラダやスープのような健康的なメニューを増やしてほしいと答えていたわ。それに昼食時の行列が長すぎるという不満も多かったの。
+M: The lines are a real problem. I usually wait at least fifteen minutes.
+> 行列は本当に問題だよね。僕はいつも少なくとも15分は待つよ。
+W: The cafeteria manager has an idea. She wants to add a self-service salad bar, so people who want salads won't have to wait in the main line.
+> 食堂のマネージャーに案があるの。セルフサービスのサラダバーを追加して、サラダを食べたい人がメインの列に並ばなくて済むようにしたいんですって。
+M: That would solve both problems. When will it start?
+> それなら両方の問題が解決するね。いつから始まるの？
+W: Next month, if the budget is approved. She's presenting the plan to management on Wednesday.
+> 予算が承認されれば来月から。彼女が水曜日に経営陣に計画を説明するの。
+Q: What did many employees request in the survey? | アンケートで多くの社員は何を求めましたか。
+- Lower prices
+- Longer lunch breaks
+- Healthier food choices *
+- More seating
+E: Most people said they wanted more healthy options とあるので(C)が正解。
+Q: Why does the man say, "I usually wait at least fifteen minutes"? | 男性はなぜ「いつも少なくとも15分は待つ」と言っていますか。
+- To agree that a problem is serious *
+- To explain why he is late for meetings
+- To suggest a new lunch time
+- To complain about the food quality
+E: 女性が述べた「行列が長い」という不満に対し The lines are a real problem と同意し、自分の経験を例に挙げています。(A)が正解。
+Q: What will happen on Wednesday? | 水曜日に何が起こりますか。
+- A salad bar will open.
+- A new survey will begin.
+- The cafeteria will close early.
+- A proposal will be presented. *
+E: She's presenting the plan to management on Wednesday とあるので(D)が正解。
+
+=== p3-65 | Software License Renewal | ソフトウェアの契約更新 | W:F:女性（客）, M:M:男性（営業）
+M: Hi, Ms. Carter. I'm calling because your company's license for our design software expires at the end of this month. Would you like to renew it?
+> カーター様、貴社の当社デザインソフトのライセンスが今月末で切れるため、お電話しました。更新なさいますか。
+W: Yes, we'd like to. But we've hired five new designers this year, so we'll need more licenses. We'll need twenty-five instead of twenty.
+> はい、更新したいです。ただ、今年デザイナーを5人雇ったので、ライセンスがもっと必要です。20ではなく25必要になります。
+M: No problem. Actually, for orders of twenty-five or more, we offer a business package that includes online training and priority technical support.
+> 問題ございません。実は25以上のご注文には、オンライン研修と優先技術サポートが付いたビジネスパッケージをご用意しています。
+W: That sounds useful, especially for our new staff. Is it more expensive?
+> それは便利そうですね。特に新しいスタッフにとって。値段は高くなりますか。
+M: The price per license is actually lower. If you sign a two-year contract, you'd save an additional ten percent.
+> 1ライセンスあたりの価格はむしろ安くなります。2年契約を結んでいただくと、さらに10％お得です。
+W: I'll need to check with our finance department about the two-year option. Could you send me a written proposal?
+> 2年契約については経理部に確認する必要があります。書面で提案書を送っていただけますか。
+Q: Why does the woman need more licenses? | 女性はなぜより多くのライセンスを必要としていますか。
+- Her company opened a new branch.
+- Her company has hired more staff. *
+- The old licenses were lost.
+- The software was updated.
+E: we've hired five new designers this year, so we'll need more licenses とあるので(B)が正解。
+Q: What is included in the business package? | ビジネスパッケージには何が含まれていますか。
+- Free computer equipment
+- Additional storage
+- Training and faster support *
+- A longer free trial
+E: includes online training and priority technical support とあるので(C)が正解。
+Q: What does the woman ask the man to do? | 女性は男性に何をするよう頼んでいますか。
+- Send a proposal in writing *
+- Call her finance department
+- Extend the current license
+- Visit her office
+E: Could you send me a written proposal? と頼んでいるので(A)が正解。経理部には女性自身が確認します。
+
+=== p3-66 | Exchanging Theater Tickets | 公演チケットの交換 | M:M:男性（客）, W:F:女性（窓口）
+M: Hi. I have two tickets for tonight's performance of Swan Lake, but my wife isn't feeling well. Is it possible to exchange them for another date?
+> こんにちは。今夜の『白鳥の湖』のチケットを2枚持っているのですが、妻の具合が悪いんです。別の日に交換できますか。
+W: I'm sorry to hear that. Exchanges are possible up to two hours before the show, so you're just in time. There's a five-dollar fee per ticket.
+> それはお気の毒です。開演の2時間前までなら交換できますので、ちょうど間に合います。1枚につき5ドルの手数料がかかります。
+M: That's fine. What dates are available?
+> 構いません。どの日が空いていますか。
+W: There are seats on Thursday and next Sunday. Sunday's performance is a matinee at two p.m.
+> 木曜日と来週の日曜日に席があります。日曜日はマチネで午後2時開演です。
+M: An afternoon show would be better for us, actually. We have young children, and finding a babysitter in the evening is hard.
+> 実は午後の公演の方が助かります。小さな子どもがいて、夜にベビーシッターを見つけるのは大変なんです。
+W: All right. I have two seats together in the tenth row. They're a little closer to the stage than your current seats.
+> かしこまりました。10列目に並びの席が2つございます。今のお席より少しステージに近いです。
+Q: Why does the man want to exchange the tickets? | 男性はなぜチケットを交換したいのですか。
+- He has to work late.
+- His wife is ill. *
+- He bought the wrong date.
+- The show was canceled.
+E: my wife isn't feeling well とあるので(B)が正解。
+Q: Why does the man prefer the Sunday performance? | 男性はなぜ日曜日の公演を好むのですか。
+- It is cheaper.
+- The seats are better.
+- It is easier to arrange child care. *
+- He is busy on Thursday.
+E: 夜にベビーシッターを見つけるのは大変なので午後の公演がいいと言っています。子どもの世話の手配がしやすいという(C)が正解。席が良いのは結果的な話です。
+Q: What does the woman say about the new seats? | 女性は新しい席について何と言っていますか。
+- They are on the balcony.
+- They are not next to each other.
+- They cost more.
+- They are closer to the stage. *
+E: They're a little closer to the stage than your current seats とあるので(D)が正解。
+
+=== p3-67 | Magazine Ad Rates | 雑誌広告の料金（図表問題） | W:F:女性, M:M:男性
+G: City Living Magazine Ad Rates | Ad size;Price per issue | Quarter page;$300 | Half page;$550 | Full page;$1,000 | Back cover;$1,800
+W: Sam, I'm looking at the ad rates for City Living Magazine. We should advertise the grand opening of our new restaurant in their May issue.
+> サム、『シティ・リビング』誌の広告料金を見ているの。新しいレストランのグランドオープンを5月号で宣伝しましょう。
+M: Good idea. Their readers are exactly the type of customers we want. How big an ad were you thinking?
+> いい考えだね。あの雑誌の読者はまさにうちが狙っている客層だ。どのくらいの大きさの広告を考えていたの？
+W: The back cover would be amazing, but it's way over our budget. I think a full page would make the best impression.
+> 裏表紙なら最高だけど、予算を大幅に超えるわ。1ページ全面が一番印象に残ると思う。
+M: Hmm, our budget for the opening is only eight hundred dollars, and we still need to print menus.
+> うーん、オープンの予算は800ドルしかないし、メニューの印刷もまだ必要だよ。
+W: You're right. Then let's go with the next size down. If we include some good photos of the dishes, it should still catch people's attention.
+> そうね。じゃあ1つ下のサイズにしましょう。料理の素敵な写真を入れれば、それでも人目を引くはずよ。
+M: I'll ask our chef to prepare a few dishes for a photo shoot this week.
+> 今週、撮影用に料理をいくつか作ってもらうようシェフに頼んでおくよ。
+Q: What is the speakers' business? | 話し手たちの事業は何ですか。
+- A magazine publisher
+- A restaurant *
+- A photography studio
+- A printing company
+E: the grand opening of our new restaurant とあるので(B)が正解。
+Q!: Look at the graphic. How much will the speakers most likely pay for the ad? | 図を見てください。話し手たちは広告にいくら払うと考えられますか。
+- $300
+- $550 *
+- $1,000
+- $1,800
+E: 全面（$1,000）は予算800ドルを超えるので「1つ下のサイズ」にすると決めています。全面の1つ下は Half page の$550なので(B)が正解。
+Q: What will the man ask the chef to do? | 男性はシェフに何を頼みますか。
+- Design a menu
+- Take some photographs
+- Prepare food for a photo shoot *
+- Write a magazine article
+E: I'll ask our chef to prepare a few dishes for a photo shoot とあるので(C)が正解。撮影自体をシェフに頼むわけではありません。
+
+=== p3-68 | Vaccination Appointment for a Dog | 犬の予防接種の予約 | M:M:男性（飼い主）, W:F:女性（動物病院）:AU
+M: Hi. I'd like to make an appointment for my dog, Max. He needs his yearly vaccinations.
+> もしもし。うちの犬のマックスの予約をしたいのですが。年1回の予防接種が必要なんです。
+W: Sure. We have openings on Wednesday at ten and Thursday at four. Which would you prefer?
+> かしこまりました。水曜日の10時と木曜日の4時が空いております。どちらがよろしいですか。
+M: Thursday at four, please. I work from home on Thursdays.
+> 木曜日の4時でお願いします。木曜日は在宅勤務なので。
+W: Great. Since it's been more than a year since his last visit, the doctor will also do a general checkup. Please don't feed him for three hours before the appointment, in case we need to take a blood sample.
+> 承知しました。前回の来院から1年以上たっていますので、先生が健康診断も行います。血液検査が必要になる場合に備えて、予約の3時間前からは食事を与えないでください。
+M: Okay. Should I bring anything?
+> わかりました。何か持っていくものはありますか。
+W: Please bring his vaccination record if you have it. And just so you know, our parking lot is being repaved this week, so you'll need to park on the street.
+> 予防接種の記録をお持ちでしたらお持ちください。それと、今週は駐車場の舗装工事中ですので、路上に駐車していただく必要があります。
+Q: Why is the man calling? | 男性はなぜ電話をしていますか。
+- To ask about pet food
+- To schedule a vet visit *
+- To report a lost dog
+- To change an appointment
+E: I'd like to make an appointment for my dog とあるので(B)が正解。
+Q: What is the man asked to do before the appointment? | 男性は予約の前に何をするよう求められていますか。
+- Not feed his dog *
+- Fill out a form online
+- Walk his dog
+- Pay in advance
+E: Please don't feed him for three hours before the appointment とあるので(A)が正解。
+Q: What does the woman say about the parking lot? | 女性は駐車場について何と言っていますか。
+- It is free on Thursdays.
+- It is very small.
+- It requires a permit.
+- It is being repaired. *
+E: our parking lot is being repaved this week（舗装工事中）とあるので、修理中という(D)が正解。
+
+=== p3-69 | Lease Renewal Negotiation | 事務所の賃料交渉（3人） | M:M:男性（オーナー）, W:F:女性（エイミー）, M2:M:男性2（ポール）
+M: Amy, Paul, thanks for coming in. As you know, your office lease ends in March. If you renew, the rent will go up by eight percent.
+> エイミー、ポール、来てくれてありがとう。ご存じのとおり、事務所の賃貸契約は3月で終わります。更新する場合、賃料は8％上がります。
+W: Eight percent is a big increase. We've been good tenants for five years and have always paid on time.
+> 8％は大幅な値上げです。私たちは5年間よい入居者で、いつも期限どおりに支払ってきました。
+M2: We've also seen offices in the new building across the street that are cheaper than that.
+> 通りの向かいの新しいビルで、それより安い事務所も見てきたんです。
+M: I understand. I'd hate to lose you. What if I limit the increase to four percent and repaint the office before the new lease begins?
+> わかります。お二人を失いたくありません。値上げを4％にとどめて、新しい契約が始まる前に事務所を塗り直すというのはどうでしょう。
+W: That's much better. Paul, what do you think?
+> ずっといいですね。ポール、どう思う？
+M2: I think it's a fair offer. Moving would cost us a lot, too.
+> 妥当な提案だと思うよ。引っ越しにもかなり費用がかかるしね。
+M: Great. I'll have my lawyer prepare the new lease and send it to you next week.
+> よかった。弁護士に新しい契約書を準備させて、来週お送りします。
+Q: Who most likely is the man? | 男性は誰だと考えられますか。
+- A building owner *
+- A lawyer
+- A real estate investor
+- A moving company employee
+E: 入居者に賃料の値上げを伝え、条件を提示しているので、建物のオーナーの(A)が正解。弁護士は契約書を準備させる相手です。
+Q: Why does Paul mention the new building? | ポールはなぜ新しいビルについて触れていますか。
+- To suggest moving there immediately
+- To complain about construction noise
+- To show they have cheaper options *
+- To ask about parking
+E: 値上げに対して「向かいの新しいビルにもっと安い事務所がある」と述べ、交渉材料にしています。(C)が正解。
+Q: What does the man offer? | 男性は何を提案していますか。
+- A shorter lease
+- Free parking spaces
+- A larger office
+- A smaller rent increase and painting *
+E: limit the increase to four percent and repaint the office と提案しているので(D)が正解。
+
+=== p3-70 | Preparing for a Safety Inspection | 安全監査の準備 | W:F:女性, M:M:男性
+W: Kevin, the safety inspector is visiting our factory next Tuesday. Is everything ready?
+> ケビン、来週火曜日に安全検査官が工場に来るわ。準備はすべてできている？
+M: Mostly. All the fire extinguishers have been checked, and the emergency exits are clearly marked.
+> ほぼです。消火器はすべて点検済みで、非常口もはっきり表示されています。
+W: What about the safety training records? Last year the inspector wanted to see them.
+> 安全研修の記録はどう？昨年、検査官が見たがっていたわ。
+M: That's the one thing I'm worried about. A few of the new workers haven't completed the training yet.
+> それだけが心配なんです。新人の何人かがまだ研修を終えていません。
+W: Then let's hold a session for them on Friday. I can lead it myself. It only takes about two hours.
+> それなら金曜日に彼ら向けの研修を開きましょう。私が自分で担当できるわ。2時間ほどで終わるから。
+M: Thanks. I'll let them know and book the training room.
+> ありがとうございます。彼らに知らせて、研修室を予約します。
+Q: What will happen next Tuesday? | 来週火曜日に何が起こりますか。
+- A factory will open.
+- An inspection will take place. *
+- New workers will start.
+- Fire alarms will be installed.
+E: the safety inspector is visiting our factory next Tuesday とあるので(B)が正解。
+Q: What is the man worried about? | 男性は何を心配していますか。
+- Some employees have not been trained. *
+- Some equipment is broken.
+- An exit is blocked.
+- A report has been lost.
+E: A few of the new workers haven't completed the training yet とあるので(A)が正解。
+Q: What does the woman offer to do? | 女性は何をすると申し出ていますか。
+- Call the inspector
+- Hire more workers
+- Lead a training session *
+- Check the fire extinguishers
+E: let's hold a session for them on Friday. I can lead it myself とあるので(C)が正解。
