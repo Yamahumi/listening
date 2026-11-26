@@ -1,0 +1,5071 @@
+{
+"version": 1,
+"accents": {
+"US": "アメリカ",
+"GB": "イギリス",
+"AU": "オーストラリア",
+"CA": "カナダ"
+},
+"sets": [
+{
+"id": "p3-01",
+"part": 3,
+"title": "Conference Room Conflict",
+"titleJa": "会議室の予約が重複",
+"speakers": {
+"W": {
+"voice": "en-US-JennyNeural",
+"accent": "US",
+"label": "女性"
+},
+"M": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi, Daniel. I booked the large conference room for Thursday afternoon, but the system says someone else has it reserved from two to four.",
+"ja": "ダニエル、木曜午後に大会議室を予約したんだけど、システムでは2時から4時まで別の人が予約していることになっているの。"
+},
+{
+"sp": "M",
+"en": "Oh, that's probably the marketing team. They're interviewing candidates for the designer position all afternoon.",
+"ja": "ああ、たぶんマーケティングチームだよ。午後はずっとデザイナー職の候補者の面接をしているんだ。"
+},
+{
+"sp": "W",
+"en": "Hmm. I really need a space with a projector for my presentation to the clients from Osaka. They're only in town until Friday.",
+"ja": "うーん。大阪から来るお客様へのプレゼンにどうしてもプロジェクターのある部屋が必要なの。金曜日までしかこちらにいないのよ。"
+},
+{
+"sp": "M",
+"en": "Well, the small meeting room on the third floor was just renovated, and it has a brand-new projector. It only seats eight, though.",
+"ja": "それなら、3階の小会議室が改装されたばかりで、新品のプロジェクターがあるよ。ただ8人しか座れないけど。"
+},
+{
+"sp": "W",
+"en": "That should be fine. There'll only be five of us. Could you show me how to reserve it?",
+"ja": "それで大丈夫。5人だけだから。予約の仕方を教えてくれる？"
+},
+{
+"sp": "M",
+"en": "Sure. Actually, I'm heading to my desk now. I'll pull up the booking page and walk you through it.",
+"ja": "いいよ。ちょうど今から席に戻るところなんだ。予約ページを開いて手順を説明するよ。"
+}
+],
+"qs": [
+{
+"q": "What problem does the woman mention?",
+"qja": "女性はどんな問題について述べていますか。",
+"c": [
+"A projector is broken.",
+"A room has already been reserved.",
+"A client meeting was canceled.",
+"An interview was rescheduled."
+],
+"a": 1,
+"exp": "冒頭で「大会議室を予約したが、2時から4時まで別の人が予約している」と言っています。already reserved と言い換えた(B)が正解。プロジェクターは故障していないので(A)は誤り。"
+},
+{
+"q": "According to the man, what is true about the third-floor room?",
+"qja": "男性によると、3階の部屋について正しいことは何ですか。",
+"c": [
+"It is unavailable on Thursday.",
+"It is larger than the conference room.",
+"It was recently renovated.",
+"It requires a manager's approval."
+],
+"a": 2,
+"exp": "男性は the small meeting room on the third floor was just renovated と述べています。just renovated → recently renovated の言い換えで(C)が正解。小会議室で8人しか座れないので(B)は逆。"
+},
+{
+"q": "What will the man probably do next?",
+"qja": "男性は次に何をすると考えられますか。",
+"c": [
+"Contact the marketing team",
+"Set up a projector",
+"Call the clients from Osaka",
+"Show the woman a booking page"
+],
+"a": 3,
+"exp": "最後に I'll pull up the booking page and walk you through it（予約ページを開いて手順を説明する）と言っているので(D)が正解。walk 人 through ～ は「～を一つずつ説明する」。"
+}
+],
+"graphic": null,
+"duration": 52.8
+},
+{
+"id": "p3-02",
+"part": 3,
+"title": "Planning a Retirement Party",
+"titleJa": "退職パーティーの準備（3人）",
+"speakers": {
+"M1": {
+"voice": "en-US-GuyNeural",
+"accent": "US",
+"label": "男性1"
+},
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性"
+},
+"M2": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性2"
+}
+},
+"turns": [
+{
+"sp": "M1",
+"en": "Lisa, Kevin, have you two decided where we're holding Mr. Patel's retirement party?",
+"ja": "リサ、ケビン、パテルさんの退職パーティーの会場は決まった？"
+},
+{
+"sp": "W",
+"en": "We were thinking about Bella Vista, the Italian place on Grant Street. They have a private room that holds up to forty people.",
+"ja": "グラント通りのイタリア料理店、ベラ・ヴィスタを考えています。最大40人入れる個室があるんです。"
+},
+{
+"sp": "M2",
+"en": "The only issue is that they need a deposit by this Friday, and we still don't know exactly how many people are coming.",
+"ja": "問題は、今週金曜日までに予約金が必要なのに、まだ正確な参加人数がわからないことなんです。"
+},
+{
+"sp": "M1",
+"en": "How many have replied so far?",
+"ja": "これまでに何人返事をくれた？"
+},
+{
+"sp": "M2",
+"en": "About twenty-five, but several people from the Boston office haven't answered yet.",
+"ja": "25人ほどです。でもボストン支社の何人かがまだ返事をくれていません。"
+},
+{
+"sp": "W",
+"en": "I'll send them a reminder this afternoon. If we hear back by Thursday, we can pay the deposit in time.",
+"ja": "今日の午後、その人たちに催促のメールを送ります。木曜日までに返事がもらえれば、予約金の支払いに間に合います。"
+},
+{
+"sp": "M1",
+"en": "Great. And let me know the amount. The department budget will cover it.",
+"ja": "よかった。金額を教えてね。部の予算でまかなうから。"
+}
+],
+"qs": [
+{
+"q": "What are the speakers mainly discussing?",
+"qja": "話し手たちは主に何について話していますか。",
+"c": [
+"A company anniversary",
+"A client dinner",
+"A training session",
+"A farewell event"
+],
+"a": 3,
+"exp": "冒頭の Mr. Patel's retirement party（退職パーティー）が話題の中心です。退職者を送り出す会なので a farewell event（送別のイベント）と言い換えた(D)が正解。"
+},
+{
+"q": "What problem does Kevin mention?",
+"qja": "ケビンはどんな問題を述べていますか。",
+"c": [
+"A restaurant is fully booked.",
+"The number of guests is not yet known.",
+"A private room is too small.",
+"The budget has been reduced."
+],
+"a": 1,
+"exp": "ケビン（2人目の男性）は we still don't know exactly how many people are coming（正確な参加人数がまだわからない）と言っています。(B)が正解。個室は40人入るので(C)は根拠がありません。"
+},
+{
+"q": "What does the woman say she will do this afternoon?",
+"qja": "女性は今日の午後に何をすると言っていますか。",
+"c": [
+"Contact some colleagues",
+"Pay a deposit",
+"Visit a restaurant",
+"Prepare a speech"
+],
+"a": 0,
+"exp": "女性は I'll send them a reminder this afternoon と言っています。them はボストン支社の未回答の人たち＝同僚なので(A)が正解。予約金の支払いは返事が来た後なので(B)は誤り。"
+}
+],
+"graphic": null,
+"duration": 48.0
+},
+{
+"id": "p3-03",
+"part": 3,
+"title": "A Late Furniture Delivery",
+"titleJa": "家具の配達遅延",
+"speakers": {
+"M": {
+"voice": "en-US-AndrewNeural",
+"accent": "US",
+"label": "男性"
+},
+"W": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "女性"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Thank you for calling Hartley Office Furniture. This is Josh speaking.",
+"ja": "ハートリー・オフィス家具にお電話ありがとうございます。ジョッシュです。"
+},
+{
+"sp": "W",
+"en": "Hi. I ordered twelve desk chairs for our new office last week, and the confirmation said they'd arrive yesterday. Nothing's come yet.",
+"ja": "もしもし。先週、新しい事務所用にデスクチェアを12脚注文して、確認メールでは昨日届く予定だったのですが、まだ何も届いていません。"
+},
+{
+"sp": "M",
+"en": "I'm sorry about that. Could I have your order number?",
+"ja": "申し訳ございません。注文番号を教えていただけますか。"
+},
+{
+"sp": "W",
+"en": "It's four, seven, two, nine, one.",
+"ja": "47291です。"
+},
+{
+"sp": "M",
+"en": "Let me check. I see. The chairs were shipped from our warehouse in Leeds, but the truck was delayed by the snowstorm up north.",
+"ja": "確認いたします。なるほど、椅子はリーズの倉庫から出荷されましたが、北部の吹雪でトラックが遅れています。"
+},
+{
+"sp": "W",
+"en": "Well, our staff start working there on Monday.",
+"ja": "でも、うちのスタッフは月曜日からそこで働き始めるんです。"
+},
+{
+"sp": "M",
+"en": "I understand. I can arrange for them to be delivered on Saturday morning at no extra charge. And I'll take ten percent off your order for the trouble.",
+"ja": "承知しました。追加料金なしで土曜日の午前中にお届けするよう手配いたします。また、ご迷惑をおかけしたお詫びにご注文から10％お値引きします。"
+},
+{
+"sp": "W",
+"en": "That would be great, thanks.",
+"ja": "それは助かります。ありがとう。"
+}
+],
+"qs": [
+{
+"q": "Why is the woman calling?",
+"qja": "女性はなぜ電話をしていますか。",
+"c": [
+"To place a new order",
+"To ask about a late delivery",
+"To change a delivery address",
+"To request a full refund"
+],
+"a": 1,
+"exp": "「昨日届くはずの椅子がまだ届いていない」と伝えているので、遅れている配達について問い合わせる(B)が正解。10％値引きは男性からの提案で、返金を求めてはいません。"
+},
+{
+"q": "What caused the problem?",
+"qja": "問題の原因は何ですか。",
+"c": [
+"An incorrect order number",
+"A shortage of stock",
+"Bad weather",
+"A closed warehouse"
+],
+"a": 2,
+"exp": "the truck was delayed by the snowstorm（吹雪でトラックが遅れた）とあります。snowstorm を bad weather と言い換えた(C)が正解。倉庫（warehouse）は出荷元として出てくるだけです。"
+},
+{
+"q": "Why does the woman say, \"our staff start working there on Monday\"?",
+"qja": "女性はなぜ「うちのスタッフは月曜日からそこで働き始める」と言っていますか。",
+"c": [
+"To ask for help moving offices",
+"To change the delivery date to Monday",
+"To complain about her work schedule",
+"To explain why she needs the chairs soon"
+],
+"a": 3,
+"exp": "配達が遅れると聞いた直後の発言で、「月曜には椅子が必要だ」という事情を伝える意図です。それを受けて男性が土曜配達を提案しているので(D)が正解。意図問題は前後の流れで判断します。"
+}
+],
+"graphic": null,
+"duration": 53.4
+},
+{
+"id": "p3-04",
+"part": 3,
+"title": "Ordering Brochures",
+"titleJa": "パンフレットの発注（図表問題）",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性"
+},
+"M": {
+"voice": "en-GB-ThomasNeural",
+"accent": "GB",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Martin, have you ordered the brochures for the trade show yet?",
+"ja": "マーティン、展示会用のパンフレットはもう注文した？"
+},
+{
+"sp": "M",
+"en": "Not yet. I'm looking at the price list from Speedy Print now. I was going to get the two-hundred-fifty-copy package.",
+"ja": "まだだよ。今スピーディー・プリントの価格表を見ているところ。250部のパッケージにしようと思っていたんだ。"
+},
+{
+"sp": "W",
+"en": "Actually, we'll need more than that. The organizers just told me they're expecting twice as many visitors as last year.",
+"ja": "実はそれでは足りないの。主催者から、来場者は去年の2倍を見込んでいると聞いたところよ。"
+},
+{
+"sp": "M",
+"en": "In that case, we should go with five hundred. It's still within our budget.",
+"ja": "それなら500部にしよう。それでも予算内だ。"
+},
+{
+"sp": "W",
+"en": "Good. And can they deliver by next Wednesday? The show opens on Thursday.",
+"ja": "よかった。来週の水曜日までに届けてもらえる？展示会は木曜日に始まるの。"
+},
+{
+"sp": "M",
+"en": "Their Web site says standard delivery takes three business days, so if I order today, we'll be fine. I'll place the order right after lunch.",
+"ja": "ウェブサイトによると通常配送は3営業日だから、今日注文すれば間に合うよ。昼食後すぐに注文するね。"
+}
+],
+"qs": [
+{
+"q": "What event are the speakers preparing for?",
+"qja": "話し手たちは何のイベントの準備をしていますか。",
+"c": [
+"A trade show",
+"A product launch",
+"A staff training",
+"A grand opening"
+],
+"a": 0,
+"exp": "冒頭で the brochures for the trade show（展示会用のパンフレット）と言っており、最後にも The show opens on Thursday とあるので(A)が正解。"
+},
+{
+"q": "Look at the graphic. How much will the speakers most likely pay?",
+"qja": "図を見てください。話し手たちはいくら支払うと考えられますか。",
+"c": [
+"$40",
+"$85",
+"$150",
+"$260"
+],
+"a": 2,
+"exp": "最初は250部（$85）の予定でしたが、来場者が2倍になると聞いて we should go with five hundred（500部にしよう）と決めています。表で500部は Premium の $150 なので(C)が正解。最初に出てくる情報に飛びつかないのがコツです。"
+},
+{
+"q": "When will the man place the order?",
+"qja": "男性はいつ注文しますか。",
+"c": [
+"This morning",
+"After lunch",
+"Tomorrow",
+"Next Wednesday"
+],
+"a": 1,
+"exp": "最後に I'll place the order right after lunch と言っているので(B)が正解。next Wednesday は納品の期限なので(D)は誤り。"
+}
+],
+"graphic": {
+"caption": "Speedy Print — Brochure Packages",
+"head": [
+"Package",
+"Copies",
+"Price"
+],
+"rows": [
+[
+"Basic",
+"100",
+"$40"
+],
+[
+"Standard",
+"250",
+"$85"
+],
+[
+"Premium",
+"500",
+"$150"
+],
+[
+"Deluxe",
+"1,000",
+"$260"
+]
+]
+},
+"duration": 47.5
+},
+{
+"id": "p3-05",
+"part": 3,
+"title": "A Problem at the Hotel",
+"titleJa": "ホテルでの客室トラブル（3人）",
+"speakers": {
+"W1": {
+"voice": "en-US-EmmaNeural",
+"accent": "US",
+"label": "女性1（宿泊客）"
+},
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性（フロント）"
+},
+"W2": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "女性2（支配人）"
+}
+},
+"turns": [
+{
+"sp": "W1",
+"en": "Excuse me. I checked in last night, and the air conditioning in my room isn't working. It was really hot all night.",
+"ja": "すみません。昨夜チェックインしたのですが、部屋のエアコンが効かないんです。一晩中とても暑かったです。"
+},
+{
+"sp": "M",
+"en": "I'm very sorry to hear that, ma'am. What's your room number?",
+"ja": "大変申し訳ございません。お部屋番号は何番でしょうか。"
+},
+{
+"sp": "W1",
+"en": "It's eight fourteen.",
+"ja": "814号室です。"
+},
+{
+"sp": "M",
+"en": "Let me check with my manager. Ms. Clarke, the guest in eight fourteen says her air conditioner is broken.",
+"ja": "支配人に確認いたします。クラークさん、814号室のお客様のエアコンが故障しているそうです。"
+},
+{
+"sp": "W2",
+"en": "Oh, we've had a few complaints about that floor this week. A technician is coming this afternoon, but I'd rather not make you wait. We can move you to a suite on the tenth floor at no extra charge.",
+"ja": "まあ、今週はその階について何件か苦情が来ているんです。午後に技術者が来ますが、お待たせしたくありません。追加料金なしで10階のスイートにお移りいただけます。"
+},
+{
+"sp": "W1",
+"en": "That's very kind. I'll be out at meetings all day, though. Could someone move my luggage?",
+"ja": "ご親切にありがとう。でも私は一日中会議で出かけているんです。誰かに荷物を運んでもらえますか。"
+},
+{
+"sp": "W2",
+"en": "Of course. Just leave your key at the front desk, and we'll take care of everything.",
+"ja": "もちろんです。鍵をフロントにお預けいただければ、すべてこちらで対応いたします。"
+}
+],
+"qs": [
+{
+"q": "Where most likely are the speakers?",
+"qja": "話し手たちはどこにいると考えられますか。",
+"c": [
+"At a repair shop",
+"At an airport",
+"At a conference center",
+"At a hotel"
+],
+"a": 3,
+"exp": "checked in last night、room number、front desk、suite などからホテルでの会話とわかるので(D)が正解。meetings（会議）は女性の予定なので(C)はひっかけです。"
+},
+{
+"q": "What does the manager say about the eighth floor?",
+"qja": "支配人は8階について何と言っていますか。",
+"c": [
+"It is being renovated.",
+"It has the best views in the hotel.",
+"It is closed to guests.",
+"Other guests have had similar problems."
+],
+"a": 3,
+"exp": "支配人は we've had a few complaints about that floor this week（今週その階について数件の苦情があった）と言っています。他の客も同様の問題を抱えていたということなので(D)が正解。"
+},
+{
+"q": "What does the guest ask for?",
+"qja": "宿泊客は何を頼んでいますか。",
+"c": [
+"Help with her luggage",
+"A discount",
+"A late checkout",
+"A wake-up call"
+],
+"a": 0,
+"exp": "Could someone move my luggage?（誰かに荷物を運んでもらえますか）と頼んでいるので(A)が正解。部屋の移動は無料ですが、割引を求めてはいません。"
+}
+],
+"graphic": null,
+"duration": 52.1
+},
+{
+"id": "p3-06",
+"part": 3,
+"title": "Software Keeps Freezing",
+"titleJa": "ソフトウェアが固まる",
+"speakers": {
+"M": {
+"voice": "en-US-BrianNeural",
+"accent": "US",
+"label": "男性"
+},
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Hi, Rachel. Do you have a minute? The new accounting software keeps freezing whenever I try to export a report.",
+"ja": "レイチェル、ちょっといい？新しい会計ソフトでレポートを書き出そうとするたびに固まってしまうんだ。"
+},
+{
+"sp": "W",
+"en": "You're the third person to tell me that today. Have you installed the update that came out on Monday?",
+"ja": "今日それを言ってきたのはあなたで3人目よ。月曜日に出たアップデートはインストールした？"
+},
+{
+"sp": "M",
+"en": "I don't think so. I didn't see any notice about it.",
+"ja": "していないと思う。お知らせを見なかったよ。"
+},
+{
+"sp": "W",
+"en": "It was in the IT newsletter. Anyway, the update fixes that exact problem. I can install it remotely right now if you save your work.",
+"ja": "IT部のニュースレターに載っていたのよ。とにかく、そのアップデートでまさにその問題が直るの。作業中のデータを保存してくれれば、今すぐリモートでインストールできるわ。"
+},
+{
+"sp": "M",
+"en": "Sure, give me two minutes. Oh, but I've got a call with a supplier at three.",
+"ja": "わかった、2分待って。あ、でも3時に仕入れ先と電話があるんだ。"
+},
+{
+"sp": "W",
+"en": "It only takes about ten minutes, so you'll be done well before then.",
+"ja": "10分くらいで終わるから、それよりずっと前に済むわ。"
+}
+],
+"qs": [
+{
+"q": "What problem does the man report?",
+"qja": "男性はどんな問題を報告していますか。",
+"c": [
+"He forgot his password.",
+"A printer is out of order.",
+"A program stops responding.",
+"A report contains errors."
+],
+"a": 2,
+"exp": "The new accounting software keeps freezing（新しい会計ソフトが固まり続ける）と言っています。freeze を stops responding と言い換えた(C)が正解。report は書き出す対象で、誤りがあるわけではありません。"
+},
+{
+"q": "What does the woman imply when she says, \"You're the third person to tell me that today\"?",
+"qja": "女性が「今日それを言ってきたのはあなたで3人目よ」と言うとき、何を示唆していますか。",
+"c": [
+"She is too busy to help.",
+"The man called the wrong department.",
+"She has already fixed his computer.",
+"The problem is not unique to the man."
+],
+"a": 3,
+"exp": "同じ問題を報告した人が他にもいる＝この男性だけの問題ではない、という意味です。続けてアップデートで直ると説明しているので、忙しくて断っているわけでもありません。(D)が正解。"
+},
+{
+"q": "What does the woman ask the man to do?",
+"qja": "女性は男性に何をするよう頼んでいますか。",
+"c": [
+"Read a newsletter",
+"Restart his computer",
+"Call a supplier",
+"Save his work"
+],
+"a": 3,
+"exp": "I can install it remotely right now if you save your work（作業を保存してくれれば今すぐインストールできる）と言っているので(D)が正解。ニュースレターは情報が載っていた場所として出てくるだけです。"
+}
+],
+"graphic": null,
+"duration": 43.7
+},
+{
+"id": "p3-07",
+"part": 3,
+"title": "Viewing an Office Space",
+"titleJa": "オフィス物件の内見",
+"speakers": {
+"W": {
+"voice": "en-US-MichelleNeural",
+"accent": "US",
+"label": "女性"
+},
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Thanks for showing me the space, Mr. Fischer. It's bright, and I love the view of the river.",
+"ja": "フィッシャーさん、物件を見せてくださってありがとうございます。明るくて、川の眺めがとても気に入りました。"
+},
+{
+"sp": "M",
+"en": "It's one of our most popular units. As I mentioned on the phone, the rent includes electricity and Internet.",
+"ja": "当社で最も人気のある物件の一つです。お電話でお伝えしたとおり、家賃には電気代とインターネット代が含まれています。"
+},
+{
+"sp": "W",
+"en": "That's helpful. My only concern is parking. A lot of my clients drive to their appointments.",
+"ja": "それは助かります。唯一の心配は駐車場です。顧客の多くが車で来所するので。"
+},
+{
+"sp": "M",
+"en": "The building has a garage underneath, and tenants get four free spaces. Visitors can park there for two dollars an hour.",
+"ja": "建物の地下に駐車場があり、入居者は4台分を無料で使えます。来客は1時間2ドルで駐車できます。"
+},
+{
+"sp": "W",
+"en": "That works. I'd like to discuss it with my business partner before signing anything, though.",
+"ja": "それなら大丈夫です。ただ、契約する前に共同経営者と相談したいです。"
+},
+{
+"sp": "M",
+"en": "Of course. Why don't I e-mail you a copy of the lease so you can both review it?",
+"ja": "もちろんです。お二人で確認できるよう、賃貸契約書のコピーをメールでお送りしましょうか。"
+}
+],
+"qs": [
+{
+"q": "Who most likely is the man?",
+"qja": "男性は誰だと考えられますか。",
+"c": [
+"A real estate agent",
+"A parking attendant",
+"A building architect",
+"A business consultant"
+],
+"a": 0,
+"exp": "物件を案内し、家賃の内容を説明し、賃貸契約書（lease）を送ると申し出ているので不動産業者と考えられます。(A)が正解。"
+},
+{
+"q": "What is the woman concerned about?",
+"qja": "女性は何を心配していますか。",
+"c": [
+"The cost of utilities",
+"Parking for her clients",
+"The size of the space",
+"The length of the lease"
+],
+"a": 1,
+"exp": "My only concern is parking. A lot of my clients drive...（唯一の心配は駐車場。顧客の多くが車で来る）と言っているので(B)が正解。光熱費（utilities）は家賃に含まれると説明済みです。"
+},
+{
+"q": "What does the man offer to send?",
+"qja": "男性は何を送ると申し出ていますか。",
+"c": [
+"A floor plan",
+"A parking permit",
+"A rental agreement",
+"An invoice"
+],
+"a": 2,
+"exp": "e-mail you a copy of the lease と言っています。lease（賃貸契約書）を rental agreement と言い換えた(C)が正解。Why don't I ～? は「～しましょうか」という申し出の表現です。"
+}
+],
+"graphic": null,
+"duration": 47.3
+},
+{
+"id": "p3-08",
+"part": 3,
+"title": "Production Delay Meeting",
+"titleJa": "生産遅延の打ち合わせ（3人）",
+"speakers": {
+"W": {
+"voice": "en-US-AriaNeural",
+"accent": "US",
+"label": "女性"
+},
+"M1": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "男性1（ダニエル）"
+},
+"M2": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性2（ヒロシ）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Thanks for coming, both of you. As you know, the new packaging machine was supposed to be running by now.",
+"ja": "お二人とも来てくれてありがとう。ご存じのとおり、新しい包装機は今ごろ稼働しているはずでした。"
+},
+{
+"sp": "M1",
+"en": "Right. The manufacturer sent the wrong part for the conveyor belt. The correct one should arrive on Wednesday.",
+"ja": "そうですね。メーカーがベルトコンベヤーの部品を間違えて送ってきたんです。正しい部品は水曜日に届くはずです。"
+},
+{
+"sp": "W",
+"en": "So we're about a week behind schedule. Hiroshi, can your team still fill the order for Greenleaf Market by the end of the month?",
+"ja": "つまり予定より1週間ほど遅れているのね。ヒロシ、あなたのチームは月末までにグリーンリーフ・マーケットの注文に対応できる？"
+},
+{
+"sp": "M2",
+"en": "If we add a second shift starting next Monday, I think so. But I'd need about six more workers.",
+"ja": "来週の月曜日から2交代制にすれば、できると思います。ただ、あと6人ほど人手が必要です。"
+},
+{
+"sp": "W",
+"en": "I'll talk to human resources about bringing in temporary staff. Daniel, please confirm the delivery date with the manufacturer today.",
+"ja": "臨時スタッフを入れられるか人事部と話してみるわ。ダニエル、今日中にメーカーに納期を確認してちょうだい。"
+},
+{
+"sp": "M1",
+"en": "I'll call them right after this meeting.",
+"ja": "この会議が終わったらすぐに電話します。"
+}
+],
+"qs": [
+{
+"q": "What caused the delay?",
+"qja": "遅れの原因は何ですか。",
+"c": [
+"An order was canceled.",
+"A shipment was damaged.",
+"The wrong part was delivered.",
+"Some workers were sick."
+],
+"a": 2,
+"exp": "The manufacturer sent the wrong part（メーカーが間違った部品を送った）とあるので(C)が正解。破損（damaged）ではないので(B)は誤り。"
+},
+{
+"q": "What does Hiroshi suggest?",
+"qja": "ヒロシは何を提案していますか。",
+"c": [
+"Changing suppliers",
+"Adding an extra work shift",
+"Delaying a client's order",
+"Buying a new machine"
+],
+"a": 1,
+"exp": "If we add a second shift starting next Monday（来週月曜から2交代制にすれば）と提案しているので(B)が正解。3人の会話では名前で呼びかけた直後の発言者に注目しましょう。"
+},
+{
+"q": "What will the woman do?",
+"qja": "女性は何をしますか。",
+"c": [
+"Talk to the human resources department",
+"Call the manufacturer",
+"Contact Greenleaf Market",
+"Inspect the machine"
+],
+"a": 0,
+"exp": "女性は I'll talk to human resources about bringing in temporary staff と言っているので(A)が正解。メーカーに電話するのはダニエル（男性1）なので(B)はひっかけです。"
+}
+],
+"graphic": null,
+"duration": 46.9
+},
+{
+"id": "p3-09",
+"part": 3,
+"title": "Joining a Gym",
+"titleJa": "ジムの入会",
+"speakers": {
+"M": {
+"voice": "en-US-ChristopherNeural",
+"accent": "US",
+"label": "男性"
+},
+"W": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "女性"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Hi. I'm interested in joining the gym. Could you tell me about your membership plans?",
+"ja": "こんにちは。ジムに入会したいのですが、会員プランについて教えてもらえますか。"
+},
+{
+"sp": "W",
+"en": "Sure. We have a monthly plan for fifty dollars, or you can pay for a full year up front for four hundred and eighty.",
+"ja": "はい。月額50ドルのプランと、1年分を前払いで480ドルのプランがあります。"
+},
+{
+"sp": "M",
+"en": "The yearly plan sounds like a better deal. Does it include the swimming pool?",
+"ja": "年間プランの方がお得そうですね。プールも使えますか。"
+},
+{
+"sp": "W",
+"en": "It does. And this month, anyone who signs up for a year also gets two free sessions with a personal trainer.",
+"ja": "使えます。それに今月は、1年契約をされた方にパーソナルトレーナーの無料セッションを2回お付けしています。"
+},
+{
+"sp": "M",
+"en": "Great. I'd like to start today, but I left my wallet in the car.",
+"ja": "いいですね。今日から始めたいのですが、財布を車に置いてきてしまいました。"
+},
+{
+"sp": "W",
+"en": "No problem. While you get it, I'll print out the registration form for you.",
+"ja": "大丈夫ですよ。取りに行かれている間に、登録用紙を印刷しておきます。"
+}
+],
+"qs": [
+{
+"q": "What does the man ask about?",
+"qja": "男性は何について尋ねていますか。",
+"c": [
+"Membership plans",
+"Class schedules",
+"Opening hours",
+"Parking fees"
+],
+"a": 0,
+"exp": "Could you tell me about your membership plans? と尋ねているので(A)が正解。車（car）は財布を置いてきた場所として出てくるだけで、駐車料金の話はありません。"
+},
+{
+"q": "According to the woman, what is offered this month?",
+"qja": "女性によると、今月は何が提供されていますか。",
+"c": [
+"A discount on the monthly plan",
+"A free swimming lesson",
+"A complimentary towel",
+"Free sessions with a trainer"
+],
+"a": 3,
+"exp": "this month, anyone who signs up for a year also gets two free sessions with a personal trainer とあるので(D)が正解。プールは年間プランに含まれるだけで、無料レッスンではありません。"
+},
+{
+"q": "Why does the man say, \"I left my wallet in the car\"?",
+"qja": "男性はなぜ「財布を車に置いてきた」と言っていますか。",
+"c": [
+"To explain why he must leave briefly",
+"To ask where he can park",
+"To decline the woman's offer",
+"To ask for a lower price"
+],
+"a": 0,
+"exp": "今日入会したいが支払いに必要な財布が車にある、つまり一度取りに行く必要があるという意味です。女性が While you get it（取りに行っている間に）と応じていることからも(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 45.2
+},
+{
+"id": "p3-10",
+"part": 3,
+"title": "Changing a Flight",
+"titleJa": "フライトの変更",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性"
+},
+"M": {
+"voice": "en-US-EricNeural",
+"accent": "US",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Good morning, Lane Travel. How can I help you?",
+"ja": "おはようございます、レーン・トラベルです。ご用件をどうぞ。"
+},
+{
+"sp": "M",
+"en": "Hi, this is Peter Grant. You booked my flight to Singapore for next Tuesday, but my meeting there has been moved to Thursday. Is it possible to change my flight?",
+"ja": "ピーター・グラントです。来週火曜日のシンガポール行きの便を予約してもらったのですが、現地での会議が木曜日に変更になりました。便を変更できますか。"
+},
+{
+"sp": "W",
+"en": "Let me see. Yes, there's a flight on Wednesday evening that arrives Thursday morning, but there'd be a change fee of seventy-five dollars.",
+"ja": "確認します。はい、水曜日の夜に出発して木曜日の朝に到着する便がありますが、75ドルの変更手数料がかかります。"
+},
+{
+"sp": "M",
+"en": "Hmm, that would give me very little time to prepare. Is there anything earlier on Wednesday?",
+"ja": "うーん、それだと準備する時間がほとんどありませんね。水曜日のもっと早い便はありますか。"
+},
+{
+"sp": "W",
+"en": "There's a morning flight, but it's already full. I could put you on the waiting list.",
+"ja": "午前の便がありますが、すでに満席です。キャンセル待ちに登録することはできます。"
+},
+{
+"sp": "M",
+"en": "Let's do that, but please book the evening flight just in case.",
+"ja": "そうしてください。でも念のため夜の便も予約しておいてください。"
+},
+{
+"sp": "W",
+"en": "Certainly. I'll send you the updated itinerary by e-mail within the hour.",
+"ja": "かしこまりました。1時間以内に更新した旅程表をメールでお送りします。"
+}
+],
+"qs": [
+{
+"q": "Why is the man calling?",
+"qja": "男性はなぜ電話をしていますか。",
+"c": [
+"To cancel a business trip",
+"To book a hotel room",
+"To ask about baggage rules",
+"To reschedule a flight"
+],
+"a": 3,
+"exp": "会議が木曜日に変更になり Is it possible to change my flight? と尋ねているので(D)が正解。出張自体はキャンセルしていないので(A)は誤り。"
+},
+{
+"q": "What does the woman say about the Wednesday morning flight?",
+"qja": "女性は水曜日の午前の便について何と言っていますか。",
+"c": [
+"It is more expensive.",
+"It has no seats available.",
+"It has been canceled.",
+"It arrives too late."
+],
+"a": 1,
+"exp": "There's a morning flight, but it's already full（すでに満席）と言っているので(B)が正解。full を no seats available と言い換えています。"
+},
+{
+"q": "What will the woman send the man?",
+"qja": "女性は男性に何を送りますか。",
+"c": [
+"A refund",
+"A revised travel schedule",
+"A boarding pass",
+"A hotel voucher"
+],
+"a": 1,
+"exp": "I'll send you the updated itinerary by e-mail とあります。updated itinerary（更新された旅程表）を revised travel schedule と言い換えた(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 53.1
+},
+{
+"id": "p3-11",
+"part": 3,
+"title": "Picking Up a Rental Car",
+"titleJa": "レンタカーの受け取り",
+"speakers": {
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（係員）"
+},
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（客）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Good afternoon. Welcome to Coastline Car Rental. Do you have a reservation?",
+"ja": "こんにちは。コーストライン・レンタカーへようこそ。ご予約はございますか。"
+},
+{
+"sp": "M",
+"en": "Yes, it's under Robert Chen. I reserved a compact car for three days.",
+"ja": "はい、ロバート・チェンで予約しています。小型車を3日間です。"
+},
+{
+"sp": "W",
+"en": "Let me see. Mr. Chen, I'm afraid all of our compact cars were returned late this morning, so none are ready yet. But I can give you a midsize car for the same price.",
+"ja": "確認します。チェン様、申し訳ありませんが、今朝小型車がすべて遅れて返却されたため、まだご用意できるものがありません。ですが、同じ料金で中型車をご用意できます。"
+},
+{
+"sp": "M",
+"en": "Oh, that's fine. I'm driving up to the mountains, so a bigger car might actually be more comfortable.",
+"ja": "ああ、それで構いません。山の方まで運転するので、大きい車の方がむしろ快適かもしれません。"
+},
+{
+"sp": "W",
+"en": "Great. Would you like to add a GPS navigation system? It's eight dollars a day.",
+"ja": "よかったです。カーナビをお付けしますか。1日8ドルです。"
+},
+{
+"sp": "M",
+"en": "No, thanks. I'll just use my phone. But could you tell me where the nearest gas station is? I'll need to fill up before I return the car.",
+"ja": "いいえ、結構です。スマートフォンを使います。でも一番近いガソリンスタンドの場所を教えてもらえますか。返却前に満タンにしないといけないので。"
+},
+{
+"sp": "W",
+"en": "Sure. I'll mark it on this map for you.",
+"ja": "はい。こちらの地図に印をつけますね。"
+}
+],
+"qs": [
+{
+"q": "What problem does the woman mention?",
+"qja": "女性はどんな問題を述べていますか。",
+"c": [
+"A reservation cannot be found.",
+"The price has increased.",
+"The type of car he reserved is not available.",
+"The office is about to close."
+],
+"a": 2,
+"exp": "all of our compact cars were returned late this morning, so none are ready yet（小型車がまだ用意できない）と言っているので(C)が正解。同じ料金で中型車を提供するので(B)は誤り。"
+},
+{
+"q": "Why does the man say a bigger car might be more comfortable?",
+"qja": "男性はなぜ大きい車の方が快適かもしれないと言っていますか。",
+"c": [
+"He will drive to a mountain area.",
+"He is traveling with his family.",
+"He has a lot of luggage.",
+"He will rent it for a long time."
+],
+"a": 0,
+"exp": "I'm driving up to the mountains, so a bigger car might actually be more comfortable と理由を述べているので(A)が正解。家族や荷物についての発言はありません。"
+},
+{
+"q": "What does the man ask about?",
+"qja": "男性は何について尋ねていますか。",
+"c": [
+"The cost of a GPS system",
+"The return time",
+"Insurance options",
+"The location of a gas station"
+],
+"a": 3,
+"exp": "could you tell me where the nearest gas station is? と尋ねているので(D)が正解。カーナビの料金は女性が説明したもので、男性は断っています。"
+}
+],
+"graphic": null,
+"duration": 61.3
+},
+{
+"id": "p3-12",
+"part": 3,
+"title": "Ordering a Custom Cake",
+"titleJa": "特注ケーキの注文",
+"speakers": {
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性（店員）"
+},
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性（客）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi. I'd like to order a cake for my office. We're celebrating our company's tenth anniversary next Friday.",
+"ja": "こんにちは。職場用のケーキを注文したいのですが。来週の金曜日に会社の創立10周年のお祝いをするんです。"
+},
+{
+"sp": "M",
+"en": "Congratulations! How many people will it need to serve?",
+"ja": "おめでとうございます！何人分必要ですか。"
+},
+{
+"sp": "W",
+"en": "Around sixty. And could you put our company logo on top? I have the image on my phone.",
+"ja": "60人くらいです。それと、上に会社のロゴを入れてもらえますか。画像はスマートフォンに入っています。"
+},
+{
+"sp": "M",
+"en": "Sure, we can print it on edible paper. For sixty people, I'd recommend our large sheet cake. It comes in chocolate, vanilla, or lemon.",
+"ja": "はい、食べられるシートに印刷できます。60人分でしたら、大きなシートケーキをお勧めします。チョコレート、バニラ、レモンからお選びいただけます。"
+},
+{
+"sp": "W",
+"en": "Hmm, I'm not sure what everyone likes. Let me check with my coworkers and call you back tomorrow.",
+"ja": "うーん、みんなの好みがわからないわ。同僚に確認して、明日また電話します。"
+},
+{
+"sp": "M",
+"en": "No problem. Just keep in mind that we need at least five days' notice for custom designs. In the meantime, could you e-mail me the logo?",
+"ja": "かしこまりました。ただ、オリジナルデザインには少なくとも5日前までのご注文が必要ですのでご注意ください。その間に、ロゴをメールで送っていただけますか。"
+}
+],
+"qs": [
+{
+"q": "What is the woman's company celebrating?",
+"qja": "女性の会社は何を祝っていますか。",
+"c": [
+"A new office opening",
+"A record sales year",
+"An anniversary",
+"An employee's promotion"
+],
+"a": 2,
+"exp": "We're celebrating our company's tenth anniversary（会社の創立10周年を祝う）と言っているので(C)が正解。"
+},
+{
+"q": "Why will the woman call back tomorrow?",
+"qja": "女性はなぜ明日電話をかけ直すのですか。",
+"c": [
+"To confirm the number of guests",
+"To give her credit card details",
+"To change the delivery date",
+"To tell the man which flavor to choose"
+],
+"a": 3,
+"exp": "ケーキの味（chocolate, vanilla, lemon）を聞いて「みんなの好みがわからないので同僚に確認して明日電話する」と言っています。味を伝えるためなので(D)が正解。人数は60人と既に伝えています。"
+},
+{
+"q": "What does the man ask the woman to do?",
+"qja": "男性は女性に何をするよう頼んでいますか。",
+"c": [
+"Send an image by e-mail",
+"Pay a deposit",
+"Visit the store again",
+"Fill out an order form"
+],
+"a": 0,
+"exp": "最後に could you e-mail me the logo? と頼んでいます。ロゴの画像をメールで送ることなので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 53.9
+},
+{
+"id": "p3-13",
+"part": 3,
+"title": "Choosing a Launch Date",
+"titleJa": "新製品の発売日決め（3人）",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性"
+},
+"M1": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性1（ジェームズ）"
+},
+"M2": {
+"voice": "en-US-AndrewNeural",
+"accent": "US",
+"label": "男性2（トム）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Let's finalize the launch date for our new line of sports drinks. James, is the factory ready?",
+"ja": "新しいスポーツドリンクシリーズの発売日を決めてしまいましょう。ジェームズ、工場の準備はできている？"
+},
+{
+"sp": "M1",
+"en": "We can start full production on June first. That means products could be in stores by the fifteenth.",
+"ja": "6月1日から本格生産を始められます。つまり15日までには店頭に並べられます。"
+},
+{
+"sp": "W",
+"en": "That's good timing, since summer is our busiest season. Tom, what about the advertising campaign?",
+"ja": "夏は一番の繁忙期だから、いいタイミングね。トム、広告キャンペーンはどう？"
+},
+{
+"sp": "M2",
+"en": "The TV commercial is finished, but the online ads are still being designed. The agency says they need two more weeks.",
+"ja": "テレビCMは完成していますが、ネット広告はまだ制作中です。代理店はあと2週間必要だと言っています。"
+},
+{
+"sp": "W",
+"en": "Two weeks puts us right at the beginning of June, so that works. Let's go with June fifteenth, then.",
+"ja": "2週間だとちょうど6月初めね、それなら間に合うわ。では6月15日にしましょう。"
+},
+{
+"sp": "M2",
+"en": "Great. I'll let the agency know today, and I'll also ask them to send us a draft of the online ads by the end of next week.",
+"ja": "了解です。今日代理店に伝えて、来週末までにネット広告の案を送ってもらうよう頼んでおきます。"
+}
+],
+"qs": [
+{
+"q": "What kind of product are the speakers discussing?",
+"qja": "話し手たちはどんな製品について話していますか。",
+"c": [
+"Sportswear",
+"Fitness equipment",
+"Beverages",
+"Snack foods"
+],
+"a": 2,
+"exp": "冒頭で our new line of sports drinks（新しいスポーツドリンクのシリーズ）と言っているので、飲料を表す(C)が正解。sports に引っかかって(A)を選ばないように。"
+},
+{
+"q": "What does Tom say about the online ads?",
+"qja": "トムはネット広告について何と言っていますか。",
+"c": [
+"They are over budget.",
+"They will be finished in two weeks.",
+"They have been approved.",
+"They will be shown on TV."
+],
+"a": 1,
+"exp": "the online ads are still being designed. The agency says they need two more weeks とあるので(B)が正解。テレビで流れるのはCMの方です。"
+},
+{
+"q": "What will Tom do today?",
+"qja": "トムは今日何をしますか。",
+"c": [
+"Visit the factory",
+"Review a budget",
+"Film a commercial",
+"Contact an advertising agency"
+],
+"a": 3,
+"exp": "トムは I'll let the agency know today（今日代理店に伝える）と言っているので(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 49.7
+},
+{
+"id": "p3-14",
+"part": 3,
+"title": "Finding the Right Office",
+"titleJa": "ビルの案内板（図表問題）",
+"speakers": {
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（訪問者）"
+},
+"M": {
+"voice": "en-GB-ThomasNeural",
+"accent": "GB",
+"label": "男性（受付）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Excuse me. I have an interview at Nova Design Studio at ten o'clock. Could you tell me how to get there?",
+"ja": "すみません。10時にノヴァ・デザイン・スタジオで面接があるのですが、行き方を教えていただけますか。"
+},
+{
+"sp": "M",
+"en": "Certainly. Actually, that directory hasn't been updated yet. Nova Design moved last week, and they switched floors with Harper Law Office.",
+"ja": "かしこまりました。実はあの案内板はまだ更新されていないんです。ノヴァ・デザインは先週移転して、ハーパー法律事務所とフロアを入れ替えたんですよ。"
+},
+{
+"sp": "W",
+"en": "Oh, I'm glad I asked. Is it all right to take the elevator?",
+"ja": "まあ、聞いてよかったです。エレベーターを使っても大丈夫ですか。"
+},
+{
+"sp": "M",
+"en": "Normally, yes, but the elevators are being inspected until ten thirty this morning. You'll have to use the stairs on your right.",
+"ja": "普段は大丈夫ですが、今朝は10時半までエレベーターの点検中なんです。右手の階段をお使いください。"
+},
+{
+"sp": "W",
+"en": "No problem. Should I sign in here first?",
+"ja": "わかりました。まずここで受付の記入をした方がいいですか。"
+},
+{
+"sp": "M",
+"en": "Yes, please write your name on this sheet, and I'll give you a visitor's badge.",
+"ja": "はい、こちらの用紙にお名前をご記入ください。来客用のバッジをお渡しします。"
+}
+],
+"qs": [
+{
+"q": "Why is the woman visiting the building?",
+"qja": "女性はなぜそのビルを訪れていますか。",
+"c": [
+"To deliver some documents",
+"To see a dentist",
+"To meet a lawyer",
+"To attend a job interview"
+],
+"a": 3,
+"exp": "I have an interview at Nova Design Studio と言っているので(D)が正解。案内板にある歯科・法律事務所は別のテナントです。"
+},
+{
+"q": "Look at the graphic. Which floor will the woman go to?",
+"qja": "図を見てください。女性は何階に行きますか。",
+"c": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1,
+"exp": "案内板ではノヴァ・デザインは4階ですが、「案内板は未更新で、ハーパー法律事務所とフロアを入れ替えた」と言っています。ハーパー法律事務所は3階なので、ノヴァ・デザインは現在3階。(B)が正解。"
+},
+{
+"q": "What does the man say about the elevators?",
+"qja": "男性はエレベーターについて何と言っていますか。",
+"c": [
+"They are being checked.",
+"They are very crowded.",
+"They require a badge.",
+"They are located on the right."
+],
+"a": 0,
+"exp": "the elevators are being inspected until ten thirty（10時半まで点検中）とあるので(A)が正解。右手にあるのは階段なので(D)はひっかけです。"
+}
+],
+"graphic": {
+"caption": "Westgate Tower — Floor Directory",
+"head": [
+"Floor",
+"Tenant"
+],
+"rows": [
+[
+"2",
+"Clearview Dental"
+],
+[
+"3",
+"Harper Law Office"
+],
+[
+"4",
+"Nova Design Studio"
+],
+[
+"5",
+"Kline Accounting"
+]
+]
+},
+"duration": 47.2
+},
+{
+"id": "p3-15",
+"part": 3,
+"title": "Special-Ordering a Book",
+"titleJa": "書店での取り寄せ",
+"speakers": {
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（客）"
+},
+"W": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "女性（店員）"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Hi. I'm looking for a book called The Quiet Harbor by Ellen Marsh. I couldn't find it on the shelves.",
+"ja": "こんにちは。エレン・マーシュの『静かな港』という本を探しているのですが、棚に見つかりませんでした。"
+},
+{
+"sp": "W",
+"en": "Let me look it up. Ah, we sold our last copy yesterday. It's been very popular since the author appeared on a TV talk show.",
+"ja": "調べてみますね。ああ、昨日最後の1冊が売れてしまいました。著者がテレビのトーク番組に出てから、とても人気なんです。"
+},
+{
+"sp": "M",
+"en": "That's too bad. I wanted to give it to my sister for her birthday on Saturday.",
+"ja": "残念です。土曜日の妹の誕生日にプレゼントしたかったんです。"
+},
+{
+"sp": "W",
+"en": "I can order a copy for you. It usually takes three to four days, so it should arrive by Friday. Or our branch on Maple Avenue might have it in stock.",
+"ja": "お取り寄せできますよ。通常3、4日かかるので、金曜日までには届くはずです。あるいは、メープル通りの支店に在庫があるかもしれません。"
+},
+{
+"sp": "M",
+"en": "Maple Avenue isn't far from my office. Could you check for me?",
+"ja": "メープル通りなら職場から遠くありません。確認してもらえますか。"
+},
+{
+"sp": "W",
+"en": "Of course. I'll give them a call right now.",
+"ja": "もちろんです。今すぐ電話してみます。"
+}
+],
+"qs": [
+{
+"q": "Why is the book popular?",
+"qja": "その本はなぜ人気なのですか。",
+"c": [
+"It won a literary award.",
+"It was made into a movie.",
+"Its author was on television.",
+"It is on sale this week."
+],
+"a": 2,
+"exp": "since the author appeared on a TV talk show（著者がテレビのトーク番組に出てから）人気だと言っているので(C)が正解。"
+},
+{
+"q": "What does the man say he wants to do with the book?",
+"qja": "男性はその本をどうしたいと言っていますか。",
+"c": [
+"Use it for a class",
+"Read it on a trip",
+"Give it as a gift",
+"Have it signed"
+],
+"a": 2,
+"exp": "I wanted to give it to my sister for her birthday（妹の誕生日にあげたかった）と言っているので(C)が正解。"
+},
+{
+"q": "What will the woman do next?",
+"qja": "女性は次に何をしますか。",
+"c": [
+"Place an order online",
+"Look on another shelf",
+"Telephone another store",
+"Reserve a copy at the counter"
+],
+"a": 2,
+"exp": "男性に支店の在庫確認を頼まれて I'll give them a call right now と答えています。them はメープル通りの支店なので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 47.0
+},
+{
+"id": "p3-16",
+"part": 3,
+"title": "A Train Line Closure",
+"titleJa": "電車の運休と相乗り",
+"speakers": {
+"W": {
+"voice": "en-US-JennyNeural",
+"accent": "US",
+"label": "女性"
+},
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hey, Sam. Did you hear that the Green Line will be closed for repairs all next week?",
+"ja": "ねえ、サム。来週ずっと、グリーン線が工事で運休になるって聞いた？"
+},
+{
+"sp": "M",
+"en": "I did. That's a real problem for me. It's the only train that comes near my apartment.",
+"ja": "聞いたよ。僕には本当に困るんだ。うちのアパートの近くに来る電車はそれしかないから。"
+},
+{
+"sp": "W",
+"en": "You live on Oak Street, right? I drive past there every morning. Why don't you ride with me?",
+"ja": "オーク通りに住んでいるのよね？私は毎朝そこを車で通るの。一緒に乗っていかない？"
+},
+{
+"sp": "M",
+"en": "Really? That would be a huge help. I'd be happy to pay for some of the gas.",
+"ja": "本当に？それはすごく助かるよ。ガソリン代を少し出させてもらうよ。"
+},
+{
+"sp": "W",
+"en": "Don't worry about it. I'm usually there around seven forty-five. Is that too early?",
+"ja": "気にしないで。だいたい7時45分ごろに通るんだけど、早すぎる？"
+},
+{
+"sp": "M",
+"en": "Not at all. I'll wait in front of the coffee shop on the corner. And I'll buy you a coffee every morning, then.",
+"ja": "全然。角のコーヒーショップの前で待っているよ。じゃあ、毎朝コーヒーをおごるね。"
+}
+],
+"qs": [
+{
+"q": "What will happen next week?",
+"qja": "来週何が起こりますか。",
+"c": [
+"A train line will not run.",
+"A new station will open.",
+"Train fares will increase.",
+"A road will be repaired."
+],
+"a": 0,
+"exp": "the Green Line will be closed for repairs all next week（グリーン線が工事で運休）とあるので(A)が正解。repairs は電車の路線の工事で、道路ではありません。"
+},
+{
+"q": "What does the woman offer to do?",
+"qja": "女性は何をすると申し出ていますか。",
+"c": [
+"Lend the man her car",
+"Pay for a taxi",
+"Change her work hours",
+"Drive the man to work"
+],
+"a": 3,
+"exp": "Why don't you ride with me?（一緒に乗っていかない？）と申し出ているので、車で職場まで送る(D)が正解。"
+},
+{
+"q": "Where will the man wait for the woman?",
+"qja": "男性はどこで女性を待ちますか。",
+"c": [
+"At a train station",
+"At his apartment door",
+"Outside a coffee shop",
+"In a parking lot"
+],
+"a": 2,
+"exp": "I'll wait in front of the coffee shop on the corner と言っているので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 46.5
+},
+{
+"id": "p3-17",
+"part": 3,
+"title": "Scheduling a Job Interview",
+"titleJa": "面接日程の調整",
+"speakers": {
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（応募者）"
+},
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（採用担当）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hello, is this Mr. Alan Brooks? This is Megan Ford from Silverline Engineering. I'm calling about your application for the project manager position.",
+"ja": "もしもし、アラン・ブルックスさんですか。シルバーライン・エンジニアリングのミーガン・フォードです。プロジェクトマネージャー職へのご応募の件でお電話しました。"
+},
+{
+"sp": "M",
+"en": "Oh, yes. Thank you for calling.",
+"ja": "ああ、はい。お電話ありがとうございます。"
+},
+{
+"sp": "W",
+"en": "We were impressed by your experience, and we'd like to invite you for an interview. Are you available next Tuesday at two?",
+"ja": "ご経歴に感銘を受けまして、面接にお招きしたいと思います。来週火曜日の2時はご都合いかがですか。"
+},
+{
+"sp": "M",
+"en": "I'm afraid I'm at a training course all day Tuesday. Would Wednesday work instead?",
+"ja": "あいにく火曜日は一日中研修があるんです。代わりに水曜日はいかがでしょうか。"
+},
+{
+"sp": "W",
+"en": "Wednesday morning is fine. How about ten o'clock? The interview will take about an hour, and you'll meet two of our senior engineers.",
+"ja": "水曜日の午前でしたら大丈夫です。10時はいかがですか。面接は1時間ほどで、当社のシニアエンジニア2名と面談していただきます。"
+},
+{
+"sp": "M",
+"en": "That's perfect. Is there anything I should bring?",
+"ja": "完璧です。何か持っていくものはありますか。"
+},
+{
+"sp": "W",
+"en": "Yes, please bring samples of projects you've managed. I'll e-mail you directions to our office this afternoon.",
+"ja": "はい、担当されたプロジェクトの資料をお持ちください。今日の午後、事務所への道順をメールでお送りします。"
+}
+],
+"qs": [
+{
+"q": "Why is the woman calling?",
+"qja": "女性はなぜ電話をしていますか。",
+"c": [
+"To offer the man a job",
+"To ask for a reference",
+"To cancel a meeting",
+"To schedule an interview"
+],
+"a": 3,
+"exp": "we'd like to invite you for an interview と言い、日時を調整しているので(D)が正解。まだ採用を申し出ているわけではないので(A)は誤り。"
+},
+{
+"q": "Why is the man unavailable on Tuesday?",
+"qja": "男性はなぜ火曜日は都合が悪いのですか。",
+"c": [
+"He has another interview.",
+"He will be on vacation.",
+"He is meeting a client.",
+"He is attending a training course."
+],
+"a": 3,
+"exp": "I'm at a training course all day Tuesday と言っているので(D)が正解。"
+},
+{
+"q": "What is the man asked to bring?",
+"qja": "男性は何を持ってくるよう言われていますか。",
+"c": [
+"A copy of his résumé",
+"A letter of recommendation",
+"An identification card",
+"Examples of his work"
+],
+"a": 3,
+"exp": "please bring samples of projects you've managed（担当したプロジェクトの資料）とあり、これを examples of his work と言い換えた(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 57.6
+},
+{
+"id": "p3-18",
+"part": 3,
+"title": "A Supplier Shortage",
+"titleJa": "仕入れ不足とメニュー変更（3人）",
+"speakers": {
+"M": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "男性（料理長）"
+},
+"W1": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性1（ジュリア）"
+},
+"W2": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性2（エミリー）"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Julia, Emily, I just got a call from our seafood supplier. They can't deliver any salmon until next Monday.",
+"ja": "ジュリア、エミリー、今シーフードの仕入れ先から電話があった。来週の月曜日までサーモンを一切納品できないそうだ。"
+},
+{
+"sp": "W1",
+"en": "Oh no. Our grilled salmon is the most popular dish on the menu. What should we do?",
+"ja": "そんな。グリルサーモンはメニューで一番人気の料理なのに。どうしましょう？"
+},
+{
+"sp": "W2",
+"en": "What if we offer grilled trout instead? It's similar, and the market on Bay Street usually has it.",
+"ja": "代わりにマスのグリルを出すのはどうでしょう？似ているし、ベイ通りの市場にはたいていありますよ。"
+},
+{
+"sp": "M",
+"en": "Good idea. Emily, could you go to the market this afternoon and see if they have enough for the weekend?",
+"ja": "いい考えだ。エミリー、今日の午後市場に行って、週末分が足りるか見てきてくれる？"
+},
+{
+"sp": "W2",
+"en": "Sure. I'll head over after the lunch rush.",
+"ja": "はい。ランチのピークが過ぎたら行ってきます。"
+},
+{
+"sp": "W1",
+"en": "And I'll update the menu boards and let the servers know, so they can explain the change to customers.",
+"ja": "では私はメニューボードを書き換えて、お客様に変更を説明できるようホールスタッフに伝えておきます。"
+}
+],
+"qs": [
+{
+"q": "Where do the speakers most likely work?",
+"qja": "話し手たちはどこで働いていると考えられますか。",
+"c": [
+"At a restaurant",
+"At a fish market",
+"At a grocery store",
+"At a food factory"
+],
+"a": 0,
+"exp": "the most popular dish on the menu、servers、lunch rush などからレストランの従業員とわかるので(A)が正解。市場（market）は仕入れに行く先です。"
+},
+{
+"q": "What problem does the man mention?",
+"qja": "男性はどんな問題を述べていますか。",
+"c": [
+"A dish received complaints.",
+"An ingredient will not be delivered.",
+"Some staff called in sick.",
+"A delivery was the wrong size."
+],
+"a": 1,
+"exp": "They can't deliver any salmon until next Monday（来週月曜までサーモンを納品できない）とあり、食材が届かないという(B)が正解。"
+},
+{
+"q": "What will Julia do?",
+"qja": "ジュリアは何をしますか。",
+"c": [
+"Go to a market",
+"Inform the serving staff",
+"Call a supplier",
+"Cook a new dish"
+],
+"a": 1,
+"exp": "ジュリア（女性1）は I'll update the menu boards and let the servers know と言っているので(B)が正解。市場に行くのはエミリーです。"
+}
+],
+"graphic": null,
+"duration": 43.2
+},
+{
+"id": "p3-19",
+"part": 3,
+"title": "Returning a Laptop",
+"titleJa": "ノートパソコンの返品",
+"speakers": {
+"W": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "女性（客）"
+},
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（店員）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi. I bought this laptop here two weeks ago, but the screen keeps flickering. I'd like to return it.",
+"ja": "こんにちは。2週間前にここでこのノートパソコンを買ったのですが、画面がちらつき続けるんです。返品したいのですが。"
+},
+{
+"sp": "M",
+"en": "I'm sorry about that. Do you have your receipt?",
+"ja": "申し訳ございません。レシートはお持ちですか。"
+},
+{
+"sp": "W",
+"en": "Yes, here it is.",
+"ja": "はい、どうぞ。"
+},
+{
+"sp": "M",
+"en": "Thanks. Since it's within thirty days, you can get a full refund or exchange it for the same model.",
+"ja": "ありがとうございます。30日以内ですので、全額返金か同じ機種への交換が可能です。"
+},
+{
+"sp": "W",
+"en": "I'll take a new one. I really like this model, and I need it for a business trip on Thursday.",
+"ja": "新しいものと交換します。この機種はとても気に入っていますし、木曜日の出張で必要なんです。"
+},
+{
+"sp": "M",
+"en": "Unfortunately, we're out of that model at the moment. We're getting more on Wednesday, though. I could call you as soon as they arrive.",
+"ja": "あいにく、その機種はただいま在庫切れです。ただ、水曜日に入荷予定です。届き次第お電話しましょうか。"
+},
+{
+"sp": "W",
+"en": "That should be just in time. Here's my number.",
+"ja": "それならぎりぎり間に合いそうです。これが私の番号です。"
+}
+],
+"qs": [
+{
+"q": "What is wrong with the laptop?",
+"qja": "ノートパソコンの何が問題ですか。",
+"c": [
+"The battery runs out quickly.",
+"The keyboard is damaged.",
+"The screen does not work properly.",
+"It is missing a cable."
+],
+"a": 2,
+"exp": "the screen keeps flickering（画面がちらつく）と言っているので、画面が正常に動かないという(C)が正解。"
+},
+{
+"q": "Why does the woman want the same model?",
+"qja": "女性はなぜ同じ機種を希望していますか。",
+"c": [
+"It is cheaper than other models.",
+"It was recommended by her company.",
+"It is lighter than other models.",
+"She likes it very much."
+],
+"a": 3,
+"exp": "I really like this model と言っているので(D)が正解。出張は「急いでいる理由」で、機種を選ぶ理由ではありません。"
+},
+{
+"q": "What does the man offer to do?",
+"qja": "男性は何をすると申し出ていますか。",
+"c": [
+"Repair the laptop for free",
+"Give her a discount",
+"Call her when new stock arrives",
+"Order a different model"
+],
+"a": 2,
+"exp": "I could call you as soon as they arrive（入荷し次第電話する）と申し出ているので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 48.3
+},
+{
+"id": "p3-20",
+"part": 3,
+"title": "A Leaking Sink",
+"titleJa": "台所の水漏れ",
+"speakers": {
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性（管理人）"
+},
+"W": {
+"voice": "en-US-EmmaNeural",
+"accent": "US",
+"label": "女性（入居者）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi, Mr. Walsh. This is Anna in apartment five B. There's water leaking from under my kitchen sink.",
+"ja": "ウォルシュさん、5B号室のアンナです。台所のシンクの下から水が漏れているんです。"
+},
+{
+"sp": "M",
+"en": "Thanks for letting me know. Is it a lot of water?",
+"ja": "知らせてくれてありがとう。水の量は多いですか。"
+},
+{
+"sp": "W",
+"en": "Not too much, but the cabinet floor is getting wet. I put a bucket under the pipe for now.",
+"ja": "それほどではないのですが、棚の床が濡れてきています。とりあえず配管の下にバケツを置きました。"
+},
+{
+"sp": "M",
+"en": "Good thinking. Our plumber is fixing a heater in another building this morning, but he can come by around one. Will you be home?",
+"ja": "いい判断です。配管工は今朝は別の建物で給湯器を修理していますが、1時ごろには行けます。ご在宅ですか。"
+},
+{
+"sp": "W",
+"en": "I have to leave for work at noon. Can he get in without me?",
+"ja": "正午には仕事に出なければなりません。私がいなくても入ってもらえますか。"
+},
+{
+"sp": "M",
+"en": "Yes, I have a spare key. Just sign the permission form I'll slide under your door, and leave it on the kitchen counter.",
+"ja": "はい、合鍵があります。ドアの下に差し込んでおく許可書にサインして、台所のカウンターに置いておいてください。"
+}
+],
+"qs": [
+{
+"q": "Why is the woman calling?",
+"qja": "女性はなぜ電話をしていますか。",
+"c": [
+"To ask about her rent",
+"To complain about noise",
+"To report a problem in her apartment",
+"To request a spare key"
+],
+"a": 2,
+"exp": "台所のシンクの下から水が漏れていると報告しているので(C)が正解。合鍵は男性が持っていると言っただけです。"
+},
+{
+"q": "Why does the woman say, \"I have to leave for work at noon\"?",
+"qja": "女性はなぜ「正午には仕事に出なければならない」と言っていますか。",
+"c": [
+"To ask the man to hurry",
+"To indicate she will not be home at one",
+"To explain why she called early",
+"To ask for a different plumber"
+],
+"a": 1,
+"exp": "配管工が1時ごろ来ると聞いた直後の発言で、「その時間は家にいない」ことを伝えています。続けて「私がいなくても入れるか」と聞いているので(B)が正解。"
+},
+{
+"q": "What does the man ask the woman to do?",
+"qja": "男性は女性に何をするよう頼んでいますか。",
+"c": [
+"Sign a form",
+"Turn off the water",
+"Buy a new pipe",
+"Call the plumber directly"
+],
+"a": 0,
+"exp": "sign the permission form I'll slide under your door と頼んでいるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 43.6
+},
+{
+"id": "p3-21",
+"part": 3,
+"title": "Planning a Company Picnic",
+"titleJa": "社内ピクニックの日程（図表問題）",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性"
+},
+"M": {
+"voice": "en-GB-ThomasNeural",
+"accent": "GB",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Graham, have you seen the forecast? We'd planned the company picnic for Saturday, but it looks like it's going to rain.",
+"ja": "グレアム、天気予報見た？社内ピクニックを土曜日に予定していたけど、雨になりそうよ。"
+},
+{
+"sp": "M",
+"en": "I saw that. We could move it to Friday, when it's supposed to be sunny.",
+"ja": "見たよ。晴れる予報の金曜日に移してもいいね。"
+},
+{
+"sp": "W",
+"en": "Friday's a workday, though. A lot of people have client meetings. Monday is a holiday, but many staff will be away on short trips.",
+"ja": "でも金曜日は平日よ。顧客との打ち合わせがある人が多いわ。月曜日は祝日だけど、多くの社員が小旅行に出かけているし。"
+},
+{
+"sp": "M",
+"en": "Then the day after Saturday is our best option. It won't be sunny, but at least it'll be dry.",
+"ja": "それなら土曜日の翌日が一番いいね。晴れではないけど、少なくとも雨は降らない。"
+},
+{
+"sp": "W",
+"en": "Agreed. The park reservation will need to be changed, though. Could you take care of that?",
+"ja": "賛成。ただ、公園の予約を変更しないといけないわ。お願いできる？"
+},
+{
+"sp": "M",
+"en": "Sure. I'll call the parks office this morning. You can send the announcement to everyone once I've confirmed it.",
+"ja": "いいよ。今朝、公園管理事務所に電話するよ。確定したら、みんなへのお知らせを送ってくれればいい。"
+}
+],
+"qs": [
+{
+"q": "Why can't the picnic be held on Friday?",
+"qja": "なぜピクニックを金曜日に開催できないのですか。",
+"c": [
+"The park is closed.",
+"It will be too hot.",
+"Many employees have meetings.",
+"Many staff will be traveling."
+],
+"a": 2,
+"exp": "Friday's a workday... A lot of people have client meetings と言っているので(C)が正解。旅行に出かけるのは月曜日の理由なので(D)はひっかけです。"
+},
+{
+"q": "Look at the graphic. What will the weather most likely be on the day of the picnic?",
+"qja": "図を見てください。ピクニック当日の天気はどうなると考えられますか。",
+"c": [
+"Sunny",
+"Rain",
+"Windy",
+"Cloudy"
+],
+"a": 3,
+"exp": "the day after Saturday（土曜日の翌日＝日曜日）に決め、「晴れではないが雨は降らない」と言っています。表で日曜日は Cloudy なので(D)が正解。"
+},
+{
+"q": "What will the man do this morning?",
+"qja": "男性は今朝何をしますか。",
+"c": [
+"Send an announcement",
+"Change a reservation",
+"Buy some food",
+"Visit the park"
+],
+"a": 1,
+"exp": "公園の予約変更を頼まれ I'll call the parks office this morning と答えています。予約を変更するという(B)が正解。お知らせを送るのは女性です。"
+}
+],
+"graphic": {
+"caption": "Weekend Forecast",
+"head": [
+"Day",
+"Weather",
+"High"
+],
+"rows": [
+[
+"Friday",
+"Sunny",
+"24°C"
+],
+[
+"Saturday",
+"Rain",
+"18°C"
+],
+[
+"Sunday",
+"Cloudy",
+"21°C"
+],
+[
+"Monday",
+"Sunny",
+"26°C"
+]
+]
+},
+"duration": 50.4
+},
+{
+"id": "p3-22",
+"part": 3,
+"title": "Submitting Expense Reports",
+"titleJa": "経費精算の締め切り",
+"speakers": {
+"M": {
+"voice": "en-US-BrianNeural",
+"accent": "US",
+"label": "男性"
+},
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（経理）"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Hi, Olivia. I just got back from the sales conference in Denver. When's the deadline for submitting expense reports this month?",
+"ja": "オリビア、デンバーの営業会議から戻ったところなんだ。今月の経費精算の締め切りはいつ？"
+},
+{
+"sp": "W",
+"en": "It's this Friday. But remember, we've switched to a new online system. Paper forms aren't accepted anymore.",
+"ja": "今週の金曜日よ。でも、新しいオンラインシステムに切り替わったのを忘れないでね。紙の書類はもう受け付けていないの。"
+},
+{
+"sp": "M",
+"en": "Oh, right. I haven't used it yet. Do I still need to keep the original receipts?",
+"ja": "ああ、そうだった。まだ使ったことがないんだ。領収書の原本はまだ保管しておく必要がある？"
+},
+{
+"sp": "W",
+"en": "You just take a photo of each receipt with your phone and upload it. But hold on to the originals for three months, in case of an audit.",
+"ja": "領収書をそれぞれスマホで撮影してアップロードするだけよ。ただ、監査に備えて原本は3か月保管しておいてね。"
+},
+{
+"sp": "M",
+"en": "Got it. Is there a guide for the system somewhere?",
+"ja": "了解。システムの手引きはどこかにある？"
+},
+{
+"sp": "W",
+"en": "There's a short video on the company intranet. It's only five minutes long, and it explains everything.",
+"ja": "社内イントラネットに短い動画があるわ。たった5分で、全部説明しているわよ。"
+}
+],
+"qs": [
+{
+"q": "What did the man recently do?",
+"qja": "男性は最近何をしましたか。",
+"c": [
+"He moved to a new office.",
+"He started a new job.",
+"He took a vacation.",
+"He attended a conference."
+],
+"a": 3,
+"exp": "I just got back from the sales conference in Denver と言っているので(D)が正解。"
+},
+{
+"q": "What does the woman say has changed?",
+"qja": "女性は何が変わったと言っていますか。",
+"c": [
+"The deadline for reports",
+"The amount employees can spend",
+"The way reports are submitted",
+"The person who approves reports"
+],
+"a": 2,
+"exp": "we've switched to a new online system. Paper forms aren't accepted anymore と、提出方法が変わったことを伝えているので(C)が正解。締め切りは金曜日と述べているだけです。"
+},
+{
+"q": "What does the woman suggest the man do?",
+"qja": "女性は男性に何をするよう勧めていますか。",
+"c": [
+"Attend a training session",
+"Ask his manager",
+"Call the IT department",
+"Watch a video"
+],
+"a": 3,
+"exp": "手引きを聞かれて There's a short video on the company intranet と答えているので(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 47.7
+},
+{
+"id": "p3-23",
+"part": 3,
+"title": "At the Museum Ticket Counter",
+"titleJa": "美術館のチケット売り場",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性（客）"
+},
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性（係員）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi. Two adult tickets, please. And is the special exhibition on Japanese prints included?",
+"ja": "こんにちは。大人2枚お願いします。それと、日本の版画の特別展も入っていますか。"
+},
+{
+"sp": "M",
+"en": "The special exhibition is an extra five dollars per person. Would you like to add it?",
+"ja": "特別展はお一人様5ドル追加になります。お付けしますか。"
+},
+{
+"sp": "W",
+"en": "Yes, please. I heard there's a guided tour of it. What time does it start?",
+"ja": "はい、お願いします。特別展のガイドツアーがあると聞いたのですが、何時に始まりますか。"
+},
+{
+"sp": "M",
+"en": "There are tours at eleven and at two. The eleven o'clock one is in fifteen minutes, but it's almost full. The afternoon tour has plenty of space.",
+"ja": "11時と2時にあります。11時のツアーは15分後ですが、ほぼ満員です。午後のツアーは空きが十分あります。"
+},
+{
+"sp": "W",
+"en": "We'll do the afternoon one, then. That gives us time to have lunch first. Is there a café in the building?",
+"ja": "では午後のにします。先に昼食をとる時間ができますし。館内にカフェはありますか。"
+},
+{
+"sp": "M",
+"en": "Yes, on the top floor. And if you show your ticket there, you'll get ten percent off.",
+"ja": "はい、最上階にございます。そこでチケットを見せると10％割引になります。"
+}
+],
+"qs": [
+{
+"q": "What does the man say about the special exhibition?",
+"qja": "男性は特別展について何と言っていますか。",
+"c": [
+"It closes next week.",
+"It is on the top floor.",
+"It requires an additional fee.",
+"It is free for students."
+],
+"a": 2,
+"exp": "The special exhibition is an extra five dollars per person（1人5ドル追加）とあるので(C)が正解。最上階にあるのはカフェです。"
+},
+{
+"q": "Why does the woman choose the afternoon tour?",
+"qja": "女性はなぜ午後のツアーを選んでいますか。",
+"c": [
+"It is shorter.",
+"It is cheaper.",
+"She prefers a smaller group.",
+"She wants to eat lunch first."
+],
+"a": 3,
+"exp": "That gives us time to have lunch first と理由を述べているので(D)が正解。午前のツアーがほぼ満員なのも背景ですが、本人が述べた理由は昼食です。"
+},
+{
+"q": "How can the woman get a discount at the café?",
+"qja": "女性はどうすればカフェで割引を受けられますか。",
+"c": [
+"By joining the tour",
+"By paying in cash",
+"By showing her ticket",
+"By visiting before noon"
+],
+"a": 2,
+"exp": "if you show your ticket there, you'll get ten percent off とあるので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 50.2
+},
+{
+"id": "p3-24",
+"part": 3,
+"title": "Testing a New App",
+"titleJa": "新アプリのテスト結果（3人）",
+"speakers": {
+"W": {
+"voice": "en-US-MichelleNeural",
+"accent": "US",
+"label": "女性1（マネージャー）"
+},
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（ルーカス）"
+},
+"W2": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "女性2（プリヤ）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Lucas, Priya, how did the user testing go for our new banking app?",
+"ja": "ルーカス、プリヤ、新しい銀行アプリのユーザーテストはどうだった？"
+},
+{
+"sp": "M",
+"en": "Mostly positive. Users liked the design and said it was faster than the old version.",
+"ja": "おおむね好評でした。デザインが気に入られて、旧バージョンより速いと言われました。"
+},
+{
+"sp": "W2",
+"en": "But several people had trouble finding the button to transfer money. It's hidden in a menu at the bottom.",
+"ja": "でも、送金ボタンが見つけにくいという人が何人かいました。下のメニューの中に隠れているんです。"
+},
+{
+"sp": "W",
+"en": "That's one of the most important features. We need to fix that before the launch.",
+"ja": "それは最も重要な機能の一つね。リリース前に直さないと。"
+},
+{
+"sp": "M",
+"en": "We could put it right on the home screen. It wouldn't take long. Maybe two days.",
+"ja": "ホーム画面に直接置けますよ。時間はかかりません。2日くらいでしょう。"
+},
+{
+"sp": "W",
+"en": "Let's do that. Priya, once it's ready, could you run another test with a small group of users?",
+"ja": "そうしましょう。プリヤ、できあがったら少人数のユーザーでもう一度テストしてもらえる？"
+},
+{
+"sp": "W2",
+"en": "Sure. I'll contact some of today's participants and ask if they can come back next week.",
+"ja": "わかりました。今日の参加者の何人かに連絡して、来週また来られるか聞いてみます。"
+}
+],
+"qs": [
+{
+"q": "What did users like about the app?",
+"qja": "ユーザーはアプリのどこを気に入りましたか。",
+"c": [
+"Its low price",
+"Its security features",
+"Its design and speed",
+"Its many languages"
+],
+"a": 2,
+"exp": "Users liked the design and said it was faster than the old version とあるので、デザインと速さの(C)が正解。"
+},
+{
+"q": "What problem does Priya mention?",
+"qja": "プリヤはどんな問題を述べていますか。",
+"c": [
+"The app crashes often.",
+"Some text is too small.",
+"A feature is difficult to find.",
+"Users cannot log in."
+],
+"a": 2,
+"exp": "several people had trouble finding the button to transfer money と言っているので、機能が見つけにくいという(C)が正解。"
+},
+{
+"q": "What will Priya do?",
+"qja": "プリヤは何をしますか。",
+"c": [
+"Redesign the home screen",
+"Contact test participants",
+"Postpone the launch",
+"Write a report"
+],
+"a": 1,
+"exp": "I'll contact some of today's participants と言っているので(B)が正解。ホーム画面の変更はルーカスの担当です。"
+}
+],
+"graphic": null,
+"duration": 49.5
+},
+{
+"id": "p3-25",
+"part": 3,
+"title": "Slow Internet Connection",
+"titleJa": "インターネットが遅い",
+"speakers": {
+"M": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "男性（サポート）"
+},
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（客）"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Thank you for calling Linkwave Internet. How can I help you today?",
+"ja": "リンクウェーブ・インターネットにお電話ありがとうございます。本日はどのようなご用件でしょうか。"
+},
+{
+"sp": "W",
+"en": "Hi. My Internet connection has been really slow for the past three days. I work from home, so it's a big problem.",
+"ja": "もしもし。この3日間、インターネットの接続がとても遅いんです。在宅勤務なので大問題なんです。"
+},
+{
+"sp": "M",
+"en": "I'm sorry to hear that. Have you tried restarting your router?",
+"ja": "それは申し訳ございません。ルーターの再起動はお試しになりましたか。"
+},
+{
+"sp": "W",
+"en": "Several times. It helps for a few minutes, and then it gets slow again.",
+"ja": "何度も。数分は良くなるのですが、また遅くなるんです。"
+},
+{
+"sp": "M",
+"en": "I see. Your router is quite old. It may need to be replaced. I can send a technician to install a new one free of charge. The earliest appointment is tomorrow between nine and twelve.",
+"ja": "なるほど。お客様のルーターはかなり古いですね。交換が必要かもしれません。無料で新しいものを設置する技術者を派遣できます。最も早い枠は明日の9時から12時です。"
+},
+{
+"sp": "W",
+"en": "Tomorrow morning is great. I'll make sure I'm home.",
+"ja": "明日の午前は助かります。必ず家にいるようにします。"
+},
+{
+"sp": "M",
+"en": "Wonderful. You'll receive a text message about thirty minutes before the technician arrives.",
+"ja": "承知しました。技術者が到着する約30分前にショートメッセージが届きます。"
+}
+],
+"qs": [
+{
+"q": "Why does the woman say the problem is serious?",
+"qja": "女性はなぜ問題が深刻だと言っていますか。",
+"c": [
+"She works from home.",
+"She is expecting an important e-mail.",
+"She runs an online store.",
+"She has a video call today."
+],
+"a": 0,
+"exp": "I work from home, so it's a big problem と言っているので(A)が正解。"
+},
+{
+"q": "According to the man, what is the likely cause of the problem?",
+"qja": "男性によると、問題の原因は何だと考えられますか。",
+"c": [
+"The woman's equipment is outdated.",
+"A storm damaged a cable.",
+"Too many devices are connected.",
+"The woman's bill is unpaid."
+],
+"a": 0,
+"exp": "Your router is quite old. It may need to be replaced と言っているので、機器が古いという(A)が正解。"
+},
+{
+"q": "What will the woman receive before the technician arrives?",
+"qja": "技術者が到着する前に女性は何を受け取りますか。",
+"c": [
+"A text message",
+"A new router",
+"A phone call",
+"An invoice"
+],
+"a": 0,
+"exp": "You'll receive a text message about thirty minutes before the technician arrives とあるので(A)が正解。新しいルーターは技術者が設置するものです。"
+}
+],
+"graphic": null,
+"duration": 56.2
+},
+{
+"id": "p3-26",
+"part": 3,
+"title": "Hiring a Photographer",
+"titleJa": "記念式典のカメラマン手配",
+"speakers": {
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性"
+},
+"M": {
+"voice": "en-US-GuyNeural",
+"accent": "US",
+"label": "男性"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Steve, I've been looking for a photographer for our twenty-fifth anniversary dinner. I found two good options.",
+"ja": "スティーブ、創立25周年記念ディナーのカメラマンを探していたの。良さそうな候補が2人見つかったわ。"
+},
+{
+"sp": "M",
+"en": "Great. What's the difference between them?",
+"ja": "いいね。2人の違いは？"
+},
+{
+"sp": "W",
+"en": "Kim Studio is cheaper, but they only provide printed photos. Lens and Light costs about two hundred dollars more, but they'll also make a short video of the event.",
+"ja": "キム・スタジオの方が安いけど、写真のプリントだけなの。レンズ・アンド・ライトは200ドルほど高いけど、イベントの短い動画も作ってくれるのよ。"
+},
+{
+"sp": "M",
+"en": "A video would be nice for our Web site. The CEO wants to share the celebration with our customers.",
+"ja": "動画はうちのウェブサイトに良さそうだね。社長が顧客にもお祝いの様子を共有したいと言っていたから。"
+},
+{
+"sp": "W",
+"en": "That's what I was thinking. Is two hundred dollars more all right for the budget?",
+"ja": "私もそう思っていたの。200ドル高くても予算的に大丈夫？"
+},
+{
+"sp": "M",
+"en": "We spent less than expected on decorations, so we have some extra. Go ahead and book them. Just make sure they can arrive by six for the group photo.",
+"ja": "装飾費が予想より少なかったから、少し余裕があるよ。予約して構わない。ただ、集合写真のために6時までに来られるか確認してね。"
+}
+],
+"qs": [
+{
+"q": "What event are the speakers preparing for?",
+"qja": "話し手たちは何のイベントの準備をしていますか。",
+"c": [
+"A product launch",
+"A company anniversary",
+"A wedding",
+"An awards ceremony"
+],
+"a": 1,
+"exp": "our twenty-fifth anniversary dinner（創立25周年記念ディナー）と言っているので(B)が正解。"
+},
+{
+"q": "Why does the man prefer Lens and Light?",
+"qja": "男性はなぜレンズ・アンド・ライトの方が良いと考えていますか。",
+"c": [
+"It is less expensive.",
+"It has more experience.",
+"It was recommended by the CEO.",
+"It can create a video for the Web site."
+],
+"a": 3,
+"exp": "A video would be nice for our Web site と言っているので(D)が正解。安いのはキム・スタジオなので(A)は誤り。社長は推薦していません。"
+},
+{
+"q": "Why does the man say there is enough money?",
+"qja": "男性はなぜ資金が足りると言っていますか。",
+"c": [
+"Less was spent on decorations.",
+"A sponsor provided extra funds.",
+"Fewer guests are coming.",
+"The CEO increased the budget."
+],
+"a": 0,
+"exp": "We spent less than expected on decorations, so we have some extra とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 49.7
+},
+{
+"id": "p3-27",
+"part": 3,
+"title": "Mentoring a New Employee",
+"titleJa": "新入社員の指導",
+"speakers": {
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性"
+},
+"W": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "女性"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Sophie, I'd like you to be a mentor for our new designer, Ryan Ito. He starts on Monday.",
+"ja": "ソフィー、新しいデザイナーのライアン・イトウの指導役をお願いしたいんだ。月曜日から来るよ。"
+},
+{
+"sp": "W",
+"en": "I'd be happy to. I remember how helpful my mentor was when I first joined. What does it involve?",
+"ja": "喜んで。私が入社したとき、指導役の先輩にとても助けてもらったのを覚えています。何をすればいいですか。"
+},
+{
+"sp": "M",
+"en": "Mainly showing him how our team works, and meeting with him once a week for the first two months to answer any questions.",
+"ja": "主にチームの仕事の進め方を見せて、最初の2か月は週に1回面談して質問に答えてほしい。"
+},
+{
+"sp": "W",
+"en": "That sounds manageable. But I'm going to be at the client's site in Leeds most of next week.",
+"ja": "それならできそうです。ただ、来週はほとんどリーズの顧客先にいる予定なんです。"
+},
+{
+"sp": "M",
+"en": "Hmm. Then why don't you take him with you? It would be a great way for him to learn about our biggest project.",
+"ja": "うーん。それなら彼を連れていったらどうだい？うちの最大のプロジェクトを知るいい機会になるよ。"
+},
+{
+"sp": "W",
+"en": "Good idea. I'll ask the travel office to book an extra train ticket.",
+"ja": "いい考えですね。出張手配課に追加の列車の切符を頼んでおきます。"
+}
+],
+"qs": [
+{
+"q": "What does the man ask the woman to do?",
+"qja": "男性は女性に何をするよう頼んでいますか。",
+"c": [
+"Interview a job applicant",
+"Guide a new staff member",
+"Lead a client project",
+"Design a training course"
+],
+"a": 1,
+"exp": "I'd like you to be a mentor for our new designer と頼んでいます。新入社員を指導するという(B)が正解。"
+},
+{
+"q": "What does the woman mean when she says, \"I'm going to be at the client's site in Leeds most of next week\"?",
+"qja": "女性が「来週はほとんどリーズの顧客先にいる予定だ」と言うとき、何を意味していますか。",
+"c": [
+"She might not be available at the office.",
+"She wants a new assignment.",
+"She needs help with a project.",
+"She would like to change her travel date."
+],
+"a": 0,
+"exp": "新入社員が来る週に自分はほとんど不在、つまり職場で指導できないかもしれないという懸念を伝えています。男性が「連れていけば」と解決策を出していることからも(A)が正解。"
+},
+{
+"q": "What will the woman do next?",
+"qja": "女性は次に何をしますか。",
+"c": [
+"Request a ticket",
+"Call the client",
+"Meet with Ryan",
+"Postpone her trip"
+],
+"a": 0,
+"exp": "I'll ask the travel office to book an extra train ticket と言っているので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 47.8
+},
+{
+"id": "p3-28",
+"part": 3,
+"title": "Sending a Package",
+"titleJa": "郵便局で荷物を送る",
+"speakers": {
+"W": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "女性（客）"
+},
+"M": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "男性（局員）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Hi. I need to send this package to Toronto. It's a set of product samples for a client.",
+"ja": "こんにちは。この荷物をトロントに送りたいんです。顧客向けの製品サンプルです。"
+},
+{
+"sp": "M",
+"en": "Okay. Standard shipping takes about five business days and costs twelve dollars. Express takes two days and costs thirty.",
+"ja": "はい。通常便は約5営業日で12ドル、速達は2日で30ドルです。"
+},
+{
+"sp": "W",
+"en": "The client's meeting is next Wednesday, so standard won't get there in time. I'll go with express.",
+"ja": "顧客の会議が来週の水曜日なので、通常便では間に合いません。速達にします。"
+},
+{
+"sp": "M",
+"en": "All right. Would you like to add insurance? Since these are samples, it might be a good idea.",
+"ja": "わかりました。保険をお付けしますか。サンプルですから、付けた方がいいかもしれません。"
+},
+{
+"sp": "W",
+"en": "How much is it?",
+"ja": "いくらですか。"
+},
+{
+"sp": "M",
+"en": "It's three dollars for items worth up to five hundred dollars.",
+"ja": "500ドル相当までの品物で3ドルです。"
+},
+{
+"sp": "W",
+"en": "Then yes, please. And can I get a tracking number? My client will want to know when it arrives.",
+"ja": "では、お願いします。それと追跡番号をもらえますか。顧客がいつ届くか知りたがるでしょうから。"
+},
+{
+"sp": "M",
+"en": "Of course. It'll be printed on your receipt.",
+"ja": "もちろんです。レシートに印字されます。"
+}
+],
+"qs": [
+{
+"q": "What is the woman sending?",
+"qja": "女性は何を送っていますか。",
+"c": [
+"Legal documents",
+"A birthday present",
+"Office supplies",
+"Product samples"
+],
+"a": 3,
+"exp": "It's a set of product samples for a client と言っているので(D)が正解。"
+},
+{
+"q": "Why does the woman choose express shipping?",
+"qja": "女性はなぜ速達を選んでいますか。",
+"c": [
+"It includes free insurance.",
+"It is cheaper than expected.",
+"The client requested it.",
+"The package must arrive before a meeting."
+],
+"a": 3,
+"exp": "The client's meeting is next Wednesday, so standard won't get there in time と理由を述べているので(D)が正解。"
+},
+{
+"q": "Where will the tracking number be printed?",
+"qja": "追跡番号はどこに印字されますか。",
+"c": [
+"On the package",
+"On a receipt",
+"On an e-mail",
+"On a form"
+],
+"a": 1,
+"exp": "It'll be printed on your receipt とあるので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 56.4
+},
+{
+"id": "p3-29",
+"part": 3,
+"title": "Car Service Estimate",
+"titleJa": "自動車整備の見積もり",
+"speakers": {
+"M": {
+"voice": "en-US-ChristopherNeural",
+"accent": "US",
+"label": "男性（整備士）"
+},
+"W": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "女性（客）"
+}
+},
+"turns": [
+{
+"sp": "M",
+"en": "Ms. Novak? We've finished inspecting your car. The brakes are fine, but the front tires are very worn. I'd recommend replacing them soon.",
+"ja": "ノヴァクさん？お車の点検が終わりました。ブレーキは問題ありませんが、前輪のタイヤがかなりすり減っています。早めの交換をお勧めします。"
+},
+{
+"sp": "W",
+"en": "How much would that cost?",
+"ja": "いくらかかりますか。"
+},
+{
+"sp": "M",
+"en": "About two hundred and forty dollars, including labor. We have the tires in stock, so we could do it today.",
+"ja": "工賃込みで約240ドルです。タイヤは在庫がありますので、今日交換できます。"
+},
+{
+"sp": "W",
+"en": "That's more than I expected. I'm driving to my parents' house this weekend, though, so I don't want to take any risks.",
+"ja": "思っていたより高いですね。でも今週末に実家まで車で行くので、危険は冒したくありません。"
+},
+{
+"sp": "M",
+"en": "That's a wise decision. It'll take about an hour and a half. You're welcome to wait in our lounge. There's free coffee and Wi-Fi.",
+"ja": "賢明なご判断です。1時間半ほどかかります。ラウンジでお待ちいただけます。無料のコーヒーとWi-Fiがございます。"
+},
+{
+"sp": "W",
+"en": "Actually, there's a shopping center across the street. I'll go there and come back in two hours.",
+"ja": "実は通りの向かいにショッピングセンターがあるので、そこに行って2時間後に戻ってきます。"
+}
+],
+"qs": [
+{
+"q": "What does the man recommend?",
+"qja": "男性は何を勧めていますか。",
+"c": [
+"Repairing the brakes",
+"Changing the oil",
+"Replacing some tires",
+"Washing the car"
+],
+"a": 2,
+"exp": "the front tires are very worn. I'd recommend replacing them soon とあるので(C)が正解。ブレーキは問題ないと言っています。"
+},
+{
+"q": "Why does the woman decide to have the work done?",
+"qja": "女性はなぜ作業を依頼することにしたのですか。",
+"c": [
+"She is planning a long drive.",
+"The price is discounted today.",
+"Her car failed an inspection.",
+"She is selling her car."
+],
+"a": 0,
+"exp": "I'm driving to my parents' house this weekend, so I don't want to take any risks と言っているので(A)が正解。費用は「予想より高い」と言っており、割引ではありません。"
+},
+{
+"q": "What will the woman do while she waits?",
+"qja": "女性は待っている間何をしますか。",
+"c": [
+"Go shopping nearby",
+"Use the Wi-Fi in the lounge",
+"Have coffee with a friend",
+"Call her parents"
+],
+"a": 0,
+"exp": "ラウンジを勧められましたが、there's a shopping center across the street. I'll go there と答えているので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 50.9
+},
+{
+"id": "p3-30",
+"part": 3,
+"title": "Editorial Meeting",
+"titleJa": "新聞の編集会議（3人）",
+"speakers": {
+"W": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "女性1（編集長）"
+},
+"M": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "男性（ネイサン）"
+},
+"W2": {
+"voice": "en-US-AriaNeural",
+"accent": "US",
+"label": "女性2（クレア）"
+}
+},
+"turns": [
+{
+"sp": "W",
+"en": "Nathan, how's your article on the new city stadium coming along? It's scheduled for Sunday's front page.",
+"ja": "ネイサン、新しい市営スタジアムの記事はどう？日曜版の1面に予定しているのよ。"
+},
+{
+"sp": "M",
+"en": "The writing's almost done, but I'm still waiting for a comment from the mayor's office. They promised to reply by tomorrow.",
+"ja": "原稿はほぼ書き終えましたが、市長室からのコメント待ちです。明日までに返事をくれると約束してくれました。"
+},
+{
+"sp": "W",
+"en": "Good. Claire, are the photos ready?",
+"ja": "よかった。クレア、写真の準備はできている？"
+},
+{
+"sp": "W2",
+"en": "Not yet. I was supposed to take pictures inside the stadium yesterday, but the construction company postponed my visit to Friday.",
+"ja": "まだです。昨日スタジアムの中を撮影する予定だったのですが、建設会社に訪問を金曜日に延期されてしまって。"
+},
+{
+"sp": "W",
+"en": "Friday's cutting it close, but it should still work. If anything goes wrong, use the photos from the opening ceremony announcement.",
+"ja": "金曜日はぎりぎりだけど、まだ間に合うわね。何か問題があったら、開業式典発表のときの写真を使って。"
+},
+{
+"sp": "W2",
+"en": "Will do. I'll send you my best shots on Friday evening.",
+"ja": "そうします。金曜日の夕方にいちばん良い写真を送ります。"
+}
+],
+"qs": [
+{
+"q": "What is Nathan's article about?",
+"qja": "ネイサンの記事は何についてですか。",
+"c": [
+"A local election",
+"A construction company",
+"A new sports facility",
+"A city festival"
+],
+"a": 2,
+"exp": "your article on the new city stadium（新しい市営スタジアムの記事）とあるので、新しいスポーツ施設の(C)が正解。"
+},
+{
+"q": "What is Nathan waiting for?",
+"qja": "ネイサンは何を待っていますか。",
+"c": [
+"Approval from his editor",
+"Some photographs",
+"Payment for an article",
+"A response from a government office"
+],
+"a": 3,
+"exp": "I'm still waiting for a comment from the mayor's office と言っています。市長室＝行政機関からの返答なので(D)が正解。"
+},
+{
+"q": "Why was Claire unable to take photos?",
+"qja": "クレアはなぜ写真を撮れなかったのですか。",
+"c": [
+"Her camera was broken.",
+"The weather was bad.",
+"Her visit was rescheduled.",
+"She was sick yesterday."
+],
+"a": 2,
+"exp": "the construction company postponed my visit to Friday（建設会社が訪問を金曜日に延期した）と言っているので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 46.2
+},
+{
+"id": "p4-01",
+"part": 4,
+"kind": "Voicemail",
+"title": "Rescheduling a Dental Appointment",
+"titleJa": "歯科予約の変更（留守電）",
+"speakers": {
+"N": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Hi, Mr. Okada. This is Karen from Brightsmile Dental Clinic, calling about your appointment tomorrow at ten a.m.",
+"ja": "オカダ様、ブライトスマイル歯科クリニックのカレンです。明日午前10時のご予約の件でお電話しました。"
+},
+{
+"sp": "N",
+"en": "Unfortunately, Dr. Hughes has been called away for a family emergency and won't be in the office for the rest of the week. We'd like to reschedule you with Dr. Lin, who has openings on Thursday morning, or you can wait until Dr. Hughes returns next Monday.",
+"ja": "あいにく、ヒューズ先生がご家族の急用で呼び出され、今週いっぱい不在となります。木曜日の午前に空きのあるリン先生にご予約を変更するか、来週月曜日にヒューズ先生が戻るまでお待ちいただくことができます。"
+},
+{
+"sp": "N",
+"en": "Either way, please call us back at five five five, zero one eight seven by five o'clock today so we can confirm. Also, as a reminder, please bring your new insurance card to your next visit, since our records show that your old one has expired. Thank you, and sorry for the inconvenience.",
+"ja": "いずれの場合も、確認のため本日5時までに555-0187にお電話ください。また、念のため、記録では以前の保険証の有効期限が切れておりますので、次回のご来院時に新しい保険証をお持ちください。ご不便をおかけして申し訳ございません。"
+}
+],
+"qs": [
+{
+"q": "Where does the speaker work?",
+"qja": "話し手はどこで働いていますか。",
+"c": [
+"At a dental clinic",
+"At an insurance company",
+"At a pharmacy",
+"At a hospital cafeteria"
+],
+"a": 0,
+"exp": "冒頭で This is Karen from Brightsmile Dental Clinic と名乗っているので(A)が正解。insurance（保険）は後半に出てくるひっかけです。"
+},
+{
+"q": "Why is the appointment being changed?",
+"qja": "予約はなぜ変更されるのですか。",
+"c": [
+"The clinic is closing for repairs.",
+"A doctor is unavailable.",
+"The listener requested a new time.",
+"Some equipment needs to be replaced."
+],
+"a": 1,
+"exp": "Dr. Hughes has been called away for a family emergency and won't be in the office（ヒューズ先生が不在）とあるので(B)が正解。"
+},
+{
+"q": "What is the listener asked to bring?",
+"qja": "聞き手は何を持ってくるよう頼まれていますか。",
+"c": [
+"An updated insurance card",
+"A payment receipt",
+"A medical form",
+"A list of medications"
+],
+"a": 0,
+"exp": "please bring your new insurance card to your next visit とあるので(A)が正解。new を updated と言い換えています。"
+}
+],
+"graphic": null,
+"duration": 46.3
+},
+{
+"id": "p4-02",
+"part": 4,
+"kind": "Announcement",
+"title": "Flight Delay at the Gate",
+"titleJa": "空港での遅延案内",
+"speakers": {
+"N": {
+"voice": "en-US-ChristopherNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Attention, passengers on Pacific Air flight two oh eight to Vancouver. Due to a mechanical inspection, this flight's departure has been delayed by approximately ninety minutes. The new departure time is four fifteen p.m. We've also changed the departure gate from B twelve to C five.",
+"ja": "バンクーバー行きパシフィック航空208便をご利用のお客様にお知らせします。機体点検のため、当便の出発は約90分遅れます。新しい出発時刻は午後4時15分です。また、出発ゲートをB12からC5に変更いたしました。"
+},
+{
+"sp": "N",
+"en": "Passengers who will miss connecting flights as a result of this delay should speak with an agent at our customer service desk, located next to Gate C one.",
+"ja": "この遅延により乗り継ぎ便に間に合わなくなるお客様は、C1ゲートの隣にあるカスタマーサービスカウンターの係員にお申し出ください。"
+},
+{
+"sp": "N",
+"en": "As a token of our apology, all passengers on this flight will receive a ten-dollar meal voucher, which can be used at any restaurant in the terminal. Vouchers are available at Gate C five. We apologize for the inconvenience and thank you for your patience.",
+"ja": "お詫びのしるしとして、当便の全てのお客様に、ターミナル内のどのレストランでもご利用いただける10ドルのお食事券をお渡しします。お食事券はC5ゲートでお受け取りいただけます。ご不便をおかけして申し訳ございません。ご理解に感謝いたします。"
+}
+],
+"qs": [
+{
+"q": "What is the reason for the delay?",
+"qja": "遅延の理由は何ですか。",
+"c": [
+"Bad weather",
+"An aircraft inspection",
+"A crew shortage",
+"Heavy air traffic"
+],
+"a": 1,
+"exp": "Due to a mechanical inspection（機体点検のため）とあるので、(B)が正解。"
+},
+{
+"q": "What should passengers with connecting flights do?",
+"qja": "乗り継ぎ便のある乗客は何をすべきですか。",
+"c": [
+"Talk to an agent at a service desk",
+"Board the plane early",
+"Call the airline",
+"Go to Gate B12"
+],
+"a": 0,
+"exp": "should speak with an agent at our customer service desk とあるので(A)が正解。B12は変更前のゲートです。"
+},
+{
+"q": "What will passengers receive?",
+"qja": "乗客は何を受け取りますか。",
+"c": [
+"A seat upgrade",
+"A meal voucher",
+"A discount on a future flight",
+"Free Internet access"
+],
+"a": 1,
+"exp": "all passengers on this flight will receive a ten-dollar meal voucher とあるので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 46.3
+},
+{
+"id": "p4-03",
+"part": 4,
+"kind": "Advertisement",
+"title": "Garden Center Anniversary Sale",
+"titleJa": "園芸店の記念セール（広告）",
+"speakers": {
+"N": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Is your garden ready for spring? At Greenway Garden Center, we have everything you need, from seeds and tools to outdoor furniture.",
+"ja": "お庭の春の準備はできていますか？グリーンウェイ・ガーデンセンターには、種や道具から屋外用家具まで、必要なものがすべてそろっています。"
+},
+{
+"sp": "N",
+"en": "And this weekend only, we're celebrating our twentieth anniversary with special savings throughout the store. All flowering plants are thirty percent off, and every customer who spends more than fifty dollars will receive a free bag of organic soil.",
+"ja": "そして今週末限定で、創業20周年を記念して店内全体で特別セールを実施します。花の咲く植物はすべて30％引き、50ドルを超えてお買い上げのお客様全員に有機培養土を1袋プレゼントします。"
+},
+{
+"sp": "N",
+"en": "Not sure what to plant? Our gardening experts will be giving free workshops on Saturday at eleven and two. Space is limited, so sign up on our Web site in advance. Greenway Garden Center is on Route nine, just past the Riverside Shopping Mall. Open seven days a week.",
+"ja": "何を植えたらいいかわからない？土曜日の11時と2時に園芸の専門家が無料講座を開きます。定員がありますので、ウェブサイトで事前にお申し込みください。グリーンウェイ・ガーデンセンターは9号線沿い、リバーサイド・ショッピングモールのすぐ先です。年中無休で営業中。"
+}
+],
+"qs": [
+{
+"q": "What is being advertised?",
+"qja": "何が宣伝されていますか。",
+"c": [
+"A landscaping service",
+"A shopping mall",
+"A farmers' market",
+"A garden store"
+],
+"a": 3,
+"exp": "At Greenway Garden Center, we have everything you need... と店の商品を紹介しているので、園芸用品店の(D)が正解。ショッピングモールは場所の目印です。"
+},
+{
+"q": "Why is the business holding a sale?",
+"qja": "この店はなぜセールを行っていますか。",
+"c": [
+"It is celebrating an anniversary.",
+"It is opening a new location.",
+"It is clearing old stock.",
+"It is changing its name."
+],
+"a": 0,
+"exp": "we're celebrating our twentieth anniversary with special savings とあるので(A)が正解。"
+},
+{
+"q": "What does the speaker recommend listeners do?",
+"qja": "話し手は聞き手に何をするよう勧めていますか。",
+"c": [
+"Bring a coupon",
+"Sign up for a workshop online",
+"Arrive early in the morning",
+"Call for directions"
+],
+"a": 1,
+"exp": "Space is limited, so sign up on our Web site in advance と講座の事前申し込みを勧めているので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 45.9
+},
+{
+"id": "p4-04",
+"part": 4,
+"kind": "Talk",
+"title": "New Chat Support Service",
+"titleJa": "チャットサポート導入のお知らせ（会議）",
+"speakers": {
+"N": {
+"voice": "en-US-JennyNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good morning, everyone. Before we start, I want to share some news about our customer service center. Starting next month, we'll be offering support by online chat in addition to phone and e-mail. Our survey showed that more than half of our customers prefer chat, especially younger users.",
+"ja": "皆さん、おはようございます。始める前に、カスタマーサービスセンターについてお知らせがあります。来月から、電話とメールに加えてオンラインチャットでのサポートを開始します。調査では、お客様の半数以上、特に若い利用者がチャットを好むことがわかりました。"
+},
+{
+"sp": "N",
+"en": "To prepare, all team members will attend a two-day training session on the new chat software. The sessions will be held on the fifteenth and sixteenth.",
+"ja": "準備として、チームの全員が新しいチャットソフトの2日間の研修に参加します。研修は15日と16日に行われます。"
+},
+{
+"sp": "N",
+"en": "Now, I know many of you are worried about the extra workload. We've hired eight new agents, and they'll start the same week. Please check the schedule I sent you yesterday and let me know by Friday if you have any conflicts.",
+"ja": "さて、多くの皆さんが仕事量の増加を心配しているのはわかっています。新たにオペレーターを8人採用し、同じ週から勤務を始めます。昨日送った予定表を確認して、都合の悪い日があれば金曜日までに知らせてください。"
+}
+],
+"qs": [
+{
+"q": "What is the main topic of the talk?",
+"qja": "話の主な話題は何ですか。",
+"c": [
+"A new office location",
+"A product recall",
+"A new way to contact customer support",
+"A hiring freeze"
+],
+"a": 2,
+"exp": "we'll be offering support by online chat in addition to phone and e-mail と、新しいサポート手段の導入が中心なので(C)が正解。"
+},
+{
+"q": "Why does the speaker say, \"We've hired eight new agents\"?",
+"qja": "話し手はなぜ「新たにオペレーターを8人採用した」と言っていますか。",
+"c": [
+"To ease concerns about the workload",
+"To ask listeners to train new staff",
+"To announce a promotion",
+"To explain a budget increase"
+],
+"a": 0,
+"exp": "直前の I know many of you are worried about the extra workload（仕事量増加が心配だろう）を受けた発言で、心配を和らげる意図です。(A)が正解。"
+},
+{
+"q": "What are listeners asked to do by Friday?",
+"qja": "聞き手は金曜日までに何をするよう求められていますか。",
+"c": [
+"Report any schedule conflicts",
+"Complete a survey",
+"Install some software",
+"Submit a training report"
+],
+"a": 0,
+"exp": "let me know by Friday if you have any conflicts とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 44.0
+},
+{
+"id": "p4-05",
+"part": 4,
+"kind": "Tour",
+"title": "Chocolate Factory Tour",
+"titleJa": "チョコレート工場の見学ツアー",
+"speakers": {
+"N": {
+"voice": "en-GB-ThomasNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Welcome to the Hamilton Chocolate Factory. My name is Oliver, and I'll be your guide today. Our tour lasts about forty-five minutes. We'll begin in the roasting room, where cocoa beans are prepared, and then move on to the production line, where you can watch our famous truffles being made.",
+"ja": "ハミルトン・チョコレート工場へようこそ。本日ガイドを務めるオリバーです。ツアーは約45分です。まずカカオ豆を処理する焙煎室から始め、次に有名なトリュフが作られる様子を見られる生産ラインへ進みます。"
+},
+{
+"sp": "N",
+"en": "Please note that taking photos is not allowed inside the production area, to protect our recipes. At the end of the tour, you'll have a chance to taste five different kinds of chocolate.",
+"ja": "レシピを守るため、生産エリア内での写真撮影は禁止されていますのでご注意ください。ツアーの最後には、5種類のチョコレートを試食していただけます。"
+},
+{
+"sp": "N",
+"en": "And don't forget to stop by our gift shop. Tour participants get fifteen percent off any purchase today. Just show your ticket at the register. Now, if you'll follow me, we'll get started.",
+"ja": "ギフトショップにもぜひお立ち寄りください。ツアー参加者は本日、全商品が15％引きになります。レジでチケットをお見せください。では、私についてきてください。始めましょう。"
+}
+],
+"qs": [
+{
+"q": "Who most likely are the listeners?",
+"qja": "聞き手は誰だと考えられますか。",
+"c": [
+"Factory employees",
+"Store managers",
+"Cooking students",
+"Tour participants"
+],
+"a": 3,
+"exp": "I'll be your guide today、Our tour lasts... とあり、ツアーの参加者に向けた話なので(D)が正解。"
+},
+{
+"q": "What are listeners not allowed to do in the production area?",
+"qja": "聞き手は生産エリアで何をしてはいけませんか。",
+"c": [
+"Eat food",
+"Take pictures",
+"Touch the machines",
+"Talk loudly"
+],
+"a": 1,
+"exp": "taking photos is not allowed inside the production area とあるので(B)が正解。"
+},
+{
+"q": "How can listeners receive a discount?",
+"qja": "聞き手はどうすれば割引を受けられますか。",
+"c": [
+"By showing a ticket",
+"By joining a membership program",
+"By completing a survey",
+"By buying five items"
+],
+"a": 0,
+"exp": "Just show your ticket at the register とあるので(A)が正解。five は試食の種類の数です。"
+}
+],
+"graphic": null,
+"duration": 46.8
+},
+{
+"id": "p4-06",
+"part": 4,
+"kind": "Radio",
+"title": "Morning Traffic Update",
+"titleJa": "朝の交通情報（ラジオ）",
+"speakers": {
+"N": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "This is Amanda Price with your morning traffic update on KRT Radio. If you're heading downtown, expect delays on Highway seven. One lane is closed near the Elm Street exit for road repairs, and traffic is backed up for about three kilometers. The work is expected to continue until noon, so drivers may want to take Lakeshore Avenue instead.",
+"ja": "KRTラジオ、アマンダ・プライスが朝の交通情報をお伝えします。中心街へ向かう方は、7号線で渋滞が予想されます。エルム通り出口付近で道路補修のため1車線が規制されており、約3キロの渋滞です。工事は正午まで続く見込みなので、レイクショア通りを利用するのもよいでしょう。"
+},
+{
+"sp": "N",
+"en": "Also, remember that this Saturday, the city marathon will be taking place, and several streets in the downtown area will be closed from six a.m. to two p.m. A full list of closed roads is available on the city's Web site.",
+"ja": "また、今週の土曜日は市民マラソンが開催され、中心街のいくつかの道路が午前6時から午後2時まで通行止めになります。通行止めの道路の一覧は市のウェブサイトでご覧いただけます。"
+},
+{
+"sp": "N",
+"en": "Public transportation will run as usual, and extra trains will be added on the Blue Line. Now let's go to Mark with the weather.",
+"ja": "公共交通機関は通常どおり運行し、ブルーラインでは臨時列車が増便されます。では、マークの天気予報です。"
+}
+],
+"qs": [
+{
+"q": "What is causing delays on Highway 7?",
+"qja": "7号線の渋滞の原因は何ですか。",
+"c": [
+"Repair work",
+"An accident",
+"A sports event",
+"Bad weather"
+],
+"a": 0,
+"exp": "One lane is closed... for road repairs とあるので(A)が正解。マラソンは土曜日の話なので(C)はひっかけです。"
+},
+{
+"q": "What does the speaker suggest drivers going downtown do?",
+"qja": "話し手は中心街へ向かうドライバーに何を勧めていますか。",
+"c": [
+"Leave home early",
+"Use the Blue Line",
+"Take a different road",
+"Check the city's Web site"
+],
+"a": 2,
+"exp": "drivers may want to take Lakeshore Avenue instead（代わりにレイクショア通りを）と勧めているので(C)が正解。市のサイトは土曜日の通行止め情報です。"
+},
+{
+"q": "What will happen on Saturday?",
+"qja": "土曜日に何が起こりますか。",
+"c": [
+"A marathon will be held.",
+"A highway will reopen.",
+"Train service will be suspended.",
+"A new station will open."
+],
+"a": 0,
+"exp": "this Saturday, the city marathon will be taking place とあるので(A)が正解。電車は通常運行で増便もあるので(C)は逆です。"
+}
+],
+"graphic": null,
+"duration": 47.7
+},
+{
+"id": "p4-07",
+"part": 4,
+"kind": "Announcement",
+"title": "Conference Program Change",
+"titleJa": "会議プログラムの変更（図表問題）",
+"speakers": {
+"N": {
+"voice": "en-US-AndrewNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good morning, and welcome to the Regional Small Business Conference. Before we begin, I have a quick announcement about today's program.",
+"ja": "おはようございます。地域中小企業会議へようこそ。始める前に、本日のプログラムについて簡単にお知らせがあります。"
+},
+{
+"sp": "N",
+"en": "Unfortunately, the speaker for our social media session, Ms. Grace Lee, has had her flight delayed, so she won't arrive until this evening. Instead of canceling her session, we'll move it to tomorrow morning at nine. In its place this afternoon, Mr. Tom Bradley from the city's business development office will talk about government grants for small companies. The room for that session will stay the same.",
+"ja": "あいにく、ソーシャルメディアのセッションの講演者グレース・リーさんの飛行機が遅れ、今晩まで到着されません。セッションは中止せず、明日の朝9時に移します。代わりに本日午後は、市の事業開発局のトム・ブラッドリーさんが中小企業向けの政府補助金についてお話しします。会場は変わりません。"
+},
+{
+"sp": "N",
+"en": "Also, lunch will be served in the lobby at noon. Please remember to wear your name badge at all times, as it's required to enter the session rooms.",
+"ja": "また、昼食は正午にロビーでご用意します。セッション会場への入室に必要ですので、名札は常に着用してください。"
+}
+],
+"qs": [
+{
+"q": "Look at the graphic. What time will Mr. Bradley's talk begin?",
+"qja": "図を見てください。ブラッドリーさんの講演は何時に始まりますか。",
+"c": [
+"9:30",
+"10:30",
+"1:00",
+"3:00"
+],
+"a": 2,
+"exp": "ブラッドリーさんはソーシャルメディアのセッションの代わりに話し、会場も同じです。表で Social Media Strategy は1:00なので(C)が正解。"
+},
+{
+"q": "Why has a session been changed?",
+"qja": "なぜセッションが変更されたのですか。",
+"c": [
+"A room is being repaired.",
+"Few people registered.",
+"A topic was not popular.",
+"A presenter's flight was late."
+],
+"a": 3,
+"exp": "Ms. Grace Lee, has had her flight delayed とあるので(D)が正解。"
+},
+{
+"q": "What are listeners reminded to do?",
+"qja": "聞き手は何をするよう念を押されていますか。",
+"c": [
+"Register for lunch",
+"Wear their name badges",
+"Turn off their phones",
+"Complete a survey"
+],
+"a": 1,
+"exp": "Please remember to wear your name badge at all times とあるので(B)が正解。"
+}
+],
+"graphic": {
+"caption": "Today's Program",
+"head": [
+"Time",
+"Session",
+"Room"
+],
+"rows": [
+[
+"9:30",
+"Opening Remarks",
+"Hall A"
+],
+[
+"10:30",
+"Digital Marketing Trends",
+"Room 201"
+],
+[
+"1:00",
+"Social Media Strategy",
+"Room 305"
+],
+[
+"3:00",
+"Panel Discussion",
+"Hall A"
+]
+]
+},
+"duration": 46.4
+},
+{
+"id": "p4-08",
+"part": 4,
+"kind": "Voicemail",
+"title": "Catering for a Training Day",
+"titleJa": "研修日のケータリング（留守電）",
+"speakers": {
+"N": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Hello, Ms. Rivera. This is Jason Cole from Northfield Catering, returning your call about the lunch for your company's training day on May twelfth. I've checked our schedule, and we can definitely provide lunch for sixty people.",
+"ja": "リベラ様、ノースフィールド・ケータリングのジェイソン・コールです。5月12日の貴社の研修日の昼食について、折り返しお電話しました。予定を確認しましたところ、60名様分の昼食を問題なくご用意できます。"
+},
+{
+"sp": "N",
+"en": "You asked about vegetarian options. We have three vegetarian main dishes, and I've attached our full menu to the e-mail I just sent you.",
+"ja": "ベジタリアン向けの料理についてお尋ねでしたね。ベジタリアン向けのメイン料理が3品あり、先ほどお送りしたメールにメニュー全体を添付しました。"
+},
+{
+"sp": "N",
+"en": "I should mention that for orders of over fifty people, we need a final count at least one week in advance. We also offer a five percent discount if you pay the full amount by the end of this month. Please give me a call when you've had a chance to look at the menu.",
+"ja": "なお、50名様を超えるご注文の場合、最終的な人数を少なくとも1週間前までにお知らせいただく必要があります。また、今月末までに全額お支払いいただくと5％割引になります。メニューをご覧になったらお電話ください。"
+}
+],
+"qs": [
+{
+"q": "What event is the speaker discussing?",
+"qja": "話し手は何のイベントについて話していますか。",
+"c": [
+"A product launch",
+"A staff training event",
+"A wedding reception",
+"An awards dinner"
+],
+"a": 1,
+"exp": "the lunch for your company's training day とあるので、社員研修の(B)が正解。"
+},
+{
+"q": "What did the speaker send?",
+"qja": "話し手は何を送りましたか。",
+"c": [
+"A contract",
+"An invoice",
+"A map",
+"A menu"
+],
+"a": 3,
+"exp": "I've attached our full menu to the e-mail とあるので(D)が正解。"
+},
+{
+"q": "According to the speaker, how can the listener get a discount?",
+"qja": "話し手によると、聞き手はどうすれば割引を受けられますか。",
+"c": [
+"By paying by the end of the month",
+"By ordering more than sixty meals",
+"By choosing vegetarian dishes",
+"By picking up the food"
+],
+"a": 0,
+"exp": "a five percent discount if you pay the full amount by the end of this month とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 41.7
+},
+{
+"id": "p4-09",
+"part": 4,
+"kind": "News",
+"title": "New Research Center in Westfield",
+"titleJa": "新研究所の建設（ニュース）",
+"speakers": {
+"N": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "In business news, Sunrise Electronics announced yesterday that it will open a new research center in Westfield next spring. The two-hundred-million-dollar facility will focus on developing batteries for electric vehicles and is expected to create about four hundred jobs.",
+"ja": "経済ニュースです。サンライズ・エレクトロニクス社は昨日、来春ウェストフィールドに新しい研究センターを開設すると発表しました。2億ドルをかけたこの施設は電気自動車用バッテリーの開発を中心とし、約400人の雇用を生み出す見込みです。"
+},
+{
+"sp": "N",
+"en": "Westfield's mayor, Linda Morgan, said the project is great news for the town, which lost many jobs when the local paper mill closed three years ago.",
+"ja": "ウェストフィールドのリンダ・モーガン市長は、3年前に地元の製紙工場が閉鎖されて多くの雇用を失った町にとって、この計画は素晴らしい知らせだと述べました。"
+},
+{
+"sp": "N",
+"en": "Sunrise chose Westfield partly because of its close ties with Westfield University, which has a well-known engineering program. The company plans to begin hiring this autumn, and job openings will be posted on its Web site in September.",
+"ja": "サンライズ社がウェストフィールドを選んだ理由の一つは、工学部で知られるウェストフィールド大学との緊密な関係です。同社は今秋から採用を始める予定で、求人は9月に同社のウェブサイトに掲載されます。"
+}
+],
+"qs": [
+{
+"q": "What will Sunrise Electronics do next spring?",
+"qja": "サンライズ・エレクトロニクス社は来春何をしますか。",
+"c": [
+"Open a research center",
+"Purchase a paper mill",
+"Move its headquarters",
+"Launch an electric car"
+],
+"a": 0,
+"exp": "it will open a new research center in Westfield next spring とあるので(A)が正解。電気自動車そのものではなくバッテリーの開発です。"
+},
+{
+"q": "Why was Westfield chosen?",
+"qja": "なぜウェストフィールドが選ばれたのですか。",
+"c": [
+"It has low taxes.",
+"It has a lot of available land.",
+"It has ties with a university.",
+"It is near a new highway."
+],
+"a": 2,
+"exp": "partly because of its close ties with Westfield University とあるので(C)が正解。"
+},
+{
+"q": "When will job openings be posted?",
+"qja": "求人はいつ掲載されますか。",
+"c": [
+"In September",
+"This summer",
+"Next spring",
+"Next month"
+],
+"a": 0,
+"exp": "job openings will be posted on its Web site in September とあるので(A)が正解。next spring は開設時期です。"
+}
+],
+"graphic": null,
+"duration": 45.2
+},
+{
+"id": "p4-10",
+"part": 4,
+"kind": "Announcement",
+"title": "Store Closing Announcement",
+"titleJa": "閉店前の店内放送",
+"speakers": {
+"N": {
+"voice": "en-US-SteffanNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Attention, shoppers. Thank you for shopping at Fresh Mart. We'd like to remind you that the store will be closing in thirty minutes, at ten p.m. Please bring your final purchases to the registers at the front of the store.",
+"ja": "ご来店のお客様にお知らせいたします。フレッシュ・マートをご利用いただきありがとうございます。当店はあと30分、午後10時で閉店いたします。最後のお買い物は店舗正面のレジへお持ちください。"
+},
+{
+"sp": "N",
+"en": "Our self-checkout machines are now closed for the night for maintenance, so please use the staffed lanes.",
+"ja": "セルフレジは保守点検のため本日の営業を終了しましたので、係員のいるレジをご利用ください。"
+},
+{
+"sp": "N",
+"en": "Also, starting next Monday, Fresh Mart will open an hour earlier, at seven a.m., to serve customers on their way to work. And don't forget to pick up a copy of our weekly flyer at the entrance. It includes coupons for fresh fruit and bakery items. Thank you, and have a good night.",
+"ja": "また、来週月曜日から、通勤途中のお客様のため、フレッシュ・マートは1時間早い午前7時に開店します。入口で週刊チラシもお取りください。新鮮な果物やパンのクーポンがついています。ありがとうございました。おやすみなさいませ。"
+}
+],
+"qs": [
+{
+"q": "What is the purpose of the announcement?",
+"qja": "この放送の目的は何ですか。",
+"c": [
+"To promote a new product",
+"To announce that the store will close soon",
+"To describe the store layout",
+"To report a lost item"
+],
+"a": 1,
+"exp": "the store will be closing in thirty minutes と閉店が近いことを知らせているので(B)が正解。"
+},
+{
+"q": "Why are some machines unavailable?",
+"qja": "なぜ一部の機械が使えないのですか。",
+"c": [
+"They are being moved.",
+"They are undergoing maintenance.",
+"They have not been installed yet.",
+"They are out of paper."
+],
+"a": 1,
+"exp": "Our self-checkout machines are now closed for the night for maintenance とあるので(B)が正解。"
+},
+{
+"q": "What change will happen next Monday?",
+"qja": "来週月曜日にどんな変更がありますか。",
+"c": [
+"New staff will be hired.",
+"Prices will be reduced.",
+"A bakery section will open.",
+"The store will open earlier."
+],
+"a": 3,
+"exp": "starting next Monday, Fresh Mart will open an hour earlier とあるので(D)が正解。bakery はクーポンの対象です。"
+}
+],
+"graphic": null,
+"duration": 44.6
+},
+{
+"id": "p4-11",
+"part": 4,
+"kind": "Announcement",
+"title": "New Exhibition Opening",
+"titleJa": "美術館の新展示の案内",
+"speakers": {
+"N": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good evening, and thank you all for coming to the opening of Light and Shadow, our new exhibition of black-and-white photography. The more than one hundred photographs on display were taken over a period of fifty years by the late Margaret Hale, who grew up right here in Brighton.",
+"ja": "こんばんは。新しい白黒写真展『光と影』の開幕にお越しいただきありがとうございます。展示されている100点を超える写真は、ここブライトンで育った故マーガレット・ヘイルさんが50年にわたって撮影したものです。"
+},
+{
+"sp": "N",
+"en": "Most of these images have never been shown to the public before. They were donated to the museum last year by Ms. Hale's family.",
+"ja": "これらの写真のほとんどは、これまで一般に公開されたことがありません。昨年ヘイルさんのご家族から当館に寄贈されました。"
+},
+{
+"sp": "N",
+"en": "In a few minutes, her granddaughter will say a few words about the collection. After that, please feel free to explore the galleries. Refreshments are being served in the courtyard, and the exhibition catalog is available at the museum shop for twenty pounds.",
+"ja": "まもなく、お孫さんがコレクションについてお話しくださいます。その後はどうぞご自由に展示室をご覧ください。中庭で軽食をご用意しており、展覧会の図録はミュージアムショップで20ポンドで販売しています。"
+}
+],
+"qs": [
+{
+"q": "What is the exhibition about?",
+"qja": "展示会は何についてですか。",
+"c": [
+"Photography",
+"Modern sculpture",
+"The history of Brighton",
+"Landscape painting"
+],
+"a": 0,
+"exp": "our new exhibition of black-and-white photography とあるので(A)が正解。ブライトンは写真家が育った場所です。"
+},
+{
+"q": "According to the speaker, how did the museum get the works?",
+"qja": "話し手によると、美術館はどのようにして作品を入手しましたか。",
+"c": [
+"They were purchased at an auction.",
+"They were donated by a family.",
+"They were lent by another museum.",
+"They were found in storage."
+],
+"a": 1,
+"exp": "They were donated to the museum last year by Ms. Hale's family とあるので(B)が正解。"
+},
+{
+"q": "What will happen in a few minutes?",
+"qja": "数分後に何が起こりますか。",
+"c": [
+"The galleries will close.",
+"Refreshments will be served.",
+"A relative of the artist will speak.",
+"A catalog will be handed out."
+],
+"a": 2,
+"exp": "In a few minutes, her granddaughter will say a few words とあります。写真家の孫＝親族が話すので(C)が正解。軽食はすでに出されています。"
+}
+],
+"graphic": null,
+"duration": 42.1
+},
+{
+"id": "p4-12",
+"part": 4,
+"kind": "Advertisement",
+"title": "Language School Advertisement",
+"titleJa": "語学学校の広告",
+"speakers": {
+"N": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Have you always wanted to learn a new language but never had the time? At Global Voice Language School, our evening and weekend classes are designed for busy professionals.",
+"ja": "新しい言語を学びたいと思いながら、時間がなかったことはありませんか？グローバル・ボイス語学学校の夜間・週末クラスは、忙しい社会人のために作られています。"
+},
+{
+"sp": "N",
+"en": "We offer courses in Spanish, Mandarin, French, and Japanese, all taught by native speakers in small groups of no more than eight students. And if you can't make it to class, you can join live online from anywhere.",
+"ja": "スペイン語、中国語、フランス語、日本語のコースがあり、すべてネイティブスピーカーが最大8名の少人数グループで教えます。教室に来られないときは、どこからでもオンラインでライブ参加できます。"
+},
+{
+"sp": "N",
+"en": "This month, new students can try their first lesson for free. Just visit our Web site and choose a time that suits you. Global Voice: the world is waiting to hear from you.",
+"ja": "今月は、新しい生徒さんは最初のレッスンを無料でお試しいただけます。ウェブサイトにアクセスして、ご都合の良い時間を選ぶだけ。グローバル・ボイス、世界があなたの声を待っています。"
+}
+],
+"qs": [
+{
+"q": "Who is the advertisement mainly intended for?",
+"qja": "この広告は主に誰に向けたものですか。",
+"c": [
+"University students",
+"Language teachers",
+"Travel agents",
+"Working people"
+],
+"a": 3,
+"exp": "our evening and weekend classes are designed for busy professionals とあるので、社会人を指す(D)が正解。"
+},
+{
+"q": "What is mentioned about the classes?",
+"qja": "クラスについて何が述べられていますか。",
+"c": [
+"They are held only on weekends.",
+"They include a trip abroad.",
+"They have a maximum of eight students.",
+"They are taught by university professors."
+],
+"a": 2,
+"exp": "in small groups of no more than eight students とあるので(C)が正解。夜間クラスもあるので(A)は誤り。"
+},
+{
+"q": "What is offered to new students this month?",
+"qja": "今月、新しい生徒には何が提供されますか。",
+"c": [
+"A free textbook",
+"A discount on a course",
+"A free trial lesson",
+"A private lesson"
+],
+"a": 2,
+"exp": "new students can try their first lesson for free とあるので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 41.8
+},
+{
+"id": "p4-13",
+"part": 4,
+"kind": "Voicemail",
+"title": "Water Shut-off Notice",
+"titleJa": "断水のお知らせ（留守電）",
+"speakers": {
+"N": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Hi, this is Greg Martin, the building manager at Parkview Apartments. I'm calling all residents to let you know that the water will be shut off this Thursday from nine a.m. to three p.m. A plumbing company will be replacing some old pipes in the basement.",
+"ja": "パークビュー・アパートの管理人、グレッグ・マーティンです。今週木曜日の午前9時から午後3時まで断水することを入居者の皆さんにお知らせするためにお電話しています。配管業者が地下の古い配管を交換します。"
+},
+{
+"sp": "N",
+"en": "During that time, you won't be able to use the sinks, showers, or washing machines. I recommend filling a few bottles with water on Wednesday night.",
+"ja": "その間、流し、シャワー、洗濯機は使えません。水曜日の夜にボトルに何本か水をためておくことをお勧めします。"
+},
+{
+"sp": "N",
+"en": "Also, the workers will need to enter some apartments on the first floor to check the pipes. If you live on the first floor, please call me back so we can arrange a time. Thanks for your understanding.",
+"ja": "また、作業員が配管を点検するため1階の一部の部屋に入る必要があります。1階にお住まいの方は、時間を調整したいので折り返しお電話ください。ご理解ありがとうございます。"
+}
+],
+"qs": [
+{
+"q": "Why will the water be shut off?",
+"qja": "なぜ断水するのですか。",
+"c": [
+"A new laundry room is being built.",
+"The building is being painted.",
+"A water tank is being cleaned.",
+"Some pipes are being replaced."
+],
+"a": 3,
+"exp": "A plumbing company will be replacing some old pipes in the basement とあるので(D)が正解。"
+},
+{
+"q": "What does the speaker recommend?",
+"qja": "話し手は何を勧めていますか。",
+"c": [
+"Staying out of the building",
+"Using a nearby laundry",
+"Storing some water in advance",
+"Turning off appliances"
+],
+"a": 2,
+"exp": "I recommend filling a few bottles with water on Wednesday night とあり、前もって水をためておく(C)が正解。"
+},
+{
+"q": "Who is asked to call the speaker back?",
+"qja": "誰が話し手に折り返し電話するよう求められていますか。",
+"c": [
+"Residents who need help with bottles",
+"All residents",
+"Residents who own washing machines",
+"Residents on the first floor"
+],
+"a": 3,
+"exp": "If you live on the first floor, please call me back とあるので(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 40.5
+},
+{
+"id": "p4-14",
+"part": 4,
+"kind": "Announcement",
+"title": "Train Service Disruption",
+"titleJa": "列車の運行障害（駅の案内）",
+"speakers": {
+"N": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Attention, please. This is an announcement for passengers travelling to Oxford. Due to a signal failure near Reading, the ten fifteen service to Oxford has been cancelled.",
+"ja": "お知らせいたします。オックスフォード方面へお越しのお客様へのご案内です。レディング付近の信号故障のため、10時15分発オックスフォード行きは運休となりました。"
+},
+{
+"sp": "N",
+"en": "Passengers may use the next service, departing at ten forty-five from platform six. Tickets for the cancelled train will be accepted on this service.",
+"ja": "お客様は6番線から10時45分に発車する次の列車をご利用いただけます。運休となった列車の切符でご乗車いただけます。"
+},
+{
+"sp": "N",
+"en": "Alternatively, a replacement bus will leave from the station's main entrance at ten thirty. Please note that the bus journey takes about thirty minutes longer than the train. Staff wearing orange jackets are available on the main concourse if you need any assistance. We apologise for any disruption to your journey.",
+"ja": "または、10時30分に駅の正面入口から代行バスが出発します。バスは列車より30分ほど余分に時間がかかりますのでご注意ください。お手伝いが必要な方は、メインコンコースにいるオレンジ色のジャケットを着た係員にお声がけください。ご旅行に支障をきたし申し訳ございません。"
+}
+],
+"qs": [
+{
+"q": "Why was a train canceled?",
+"qja": "なぜ列車は運休になったのですか。",
+"c": [
+"The weather was severe.",
+"There was a problem with a signal.",
+"A train broke down.",
+"There was not enough staff."
+],
+"a": 1,
+"exp": "Due to a signal failure near Reading とあるので(B)が正解。"
+},
+{
+"q": "What time will the replacement bus leave?",
+"qja": "代行バスは何時に出発しますか。",
+"c": [
+"At 10:15",
+"At 10:30",
+"At 10:45",
+"At 11:00"
+],
+"a": 1,
+"exp": "a replacement bus will leave from the station's main entrance at ten thirty とあるので(B)が正解。10:45は次の列車です。"
+},
+{
+"q": "How can passengers get help?",
+"qja": "乗客はどうすれば手助けを受けられますか。",
+"c": [
+"By speaking to staff in orange jackets",
+"By calling a phone number",
+"By visiting a ticket office",
+"By checking a Web site"
+],
+"a": 0,
+"exp": "Staff wearing orange jackets are available on the main concourse とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 47.5
+},
+{
+"id": "p4-15",
+"part": 4,
+"kind": "Talk",
+"title": "Quarterly Results Meeting",
+"titleJa": "四半期業績の報告（会議）",
+"speakers": {
+"N": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Thanks for joining today's meeting. I'm pleased to report that our sales for the third quarter were up twelve percent compared to last year. Much of that growth came from our new line of kitchen appliances, especially the compact blender, which has sold out in several stores.",
+"ja": "本日の会議にご参加いただきありがとうございます。第3四半期の売上が前年比で12％増加したことをご報告できてうれしく思います。成長の多くは新しいキッチン家電シリーズ、特にいくつかの店舗で売り切れになった小型ミキサーによるものです。"
+},
+{
+"sp": "N",
+"en": "However, customer reviews show that delivery times have been longer than people expect. Some customers waited over two weeks for their orders.",
+"ja": "しかし、顧客レビューからは、配送にお客様の予想以上の時間がかかっていることがわかります。注文品を2週間以上待ったお客様もいました。"
+},
+{
+"sp": "N",
+"en": "To address this, we're opening a second distribution center in Melbourne next month, which should cut delivery times in half. In a moment, our logistics manager, Kate Simmons, will explain how the new center will operate.",
+"ja": "これに対応するため、来月メルボルンに第2物流センターを開設します。これで配送時間は半分になるはずです。このあと、物流マネージャーのケイト・シモンズが新センターの運営方法を説明します。"
+}
+],
+"qs": [
+{
+"q": "What does the speaker say about the compact blender?",
+"qja": "話し手は小型ミキサーについて何と言っていますか。",
+"c": [
+"It received poor reviews.",
+"It has been very popular.",
+"It will be redesigned.",
+"It is more expensive than expected."
+],
+"a": 1,
+"exp": "the compact blender, which has sold out in several stores（いくつかの店で売り切れ）とあり、人気があることを示しているので(B)が正解。"
+},
+{
+"q": "What problem does the speaker mention?",
+"qja": "話し手はどんな問題を述べていますか。",
+"c": [
+"Sales have decreased.",
+"A product has been recalled.",
+"Deliveries are taking too long.",
+"A store has closed."
+],
+"a": 2,
+"exp": "delivery times have been longer than people expect とあるので(C)が正解。売上は増加しています。"
+},
+{
+"q": "What will Kate Simmons talk about?",
+"qja": "ケイト・シモンズは何について話しますか。",
+"c": [
+"Customer survey results",
+"How a new facility will work",
+"A marketing campaign",
+"Next year's sales targets"
+],
+"a": 1,
+"exp": "Kate Simmons, will explain how the new center will operate とあり、新しい物流センター＝施設の運営について話すので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 43.0
+},
+{
+"id": "p4-16",
+"part": 4,
+"kind": "Podcast",
+"title": "Podcast Guest Introduction",
+"titleJa": "ポッドキャストのゲスト紹介",
+"speakers": {
+"N": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Welcome back to Small Business Talk, the podcast for people who run their own companies. I'm your host, Jenna Ross.",
+"ja": "自分の会社を経営する人のためのポッドキャスト『スモール・ビジネス・トーク』へおかえりなさい。司会のジェナ・ロスです。"
+},
+{
+"sp": "N",
+"en": "My guest today is Marcus Bell, who started a bicycle repair shop in his garage just five years ago. Today, his company, Bell Cycles, has eleven locations across Ontario and employs more than ninety people.",
+"ja": "今日のゲストは、わずか5年前に自宅のガレージで自転車修理店を始めたマーカス・ベルさんです。現在、彼の会社ベル・サイクルズはオンタリオ州に11店舗を構え、90人以上を雇用しています。"
+},
+{
+"sp": "N",
+"en": "Marcus is going to share some tips about hiring your first employees, which is something many of our listeners have asked about. And at the end of the show, he'll answer questions sent in by you, our listeners. So if you have a question for Marcus, post it on our social media page in the next twenty minutes.",
+"ja": "マーカスさんには、多くのリスナーから質問が寄せられている「最初の従業員の採用」についてのコツを話していただきます。そして番組の最後には、リスナーの皆さんから届いた質問に答えてくれます。マーカスさんへの質問がある方は、20分以内に私たちのSNSページに投稿してください。"
+}
+],
+"qs": [
+{
+"q": "Who is Marcus Bell?",
+"qja": "マーカス・ベルとは誰ですか。",
+"c": [
+"A professional cyclist",
+"A podcast host",
+"A business owner",
+"A city official"
+],
+"a": 2,
+"exp": "自転車修理店を始め、現在11店舗を持つ会社 Bell Cycles を経営しているので(C)が正解。司会はジェナ・ロスです。"
+},
+{
+"q": "What will Marcus Bell talk about?",
+"qja": "マーカス・ベルは何について話しますか。",
+"c": [
+"Repairing bicycles",
+"Hiring staff",
+"Opening stores abroad",
+"Using social media"
+],
+"a": 1,
+"exp": "share some tips about hiring your first employees とあるので(B)が正解。SNSは質問の投稿先です。"
+},
+{
+"q": "What are listeners invited to do?",
+"qja": "リスナーは何をするよう勧められていますか。",
+"c": [
+"Visit a store",
+"Download an app",
+"Submit questions online",
+"Call the show"
+],
+"a": 2,
+"exp": "post it on our social media page in the next twenty minutes と、質問をオンラインで投稿するよう呼びかけているので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 42.8
+},
+{
+"id": "p4-17",
+"part": 4,
+"kind": "Voicemail",
+"title": "Message from a Supplier",
+"titleJa": "仕入れ先からの連絡（留守電）",
+"speakers": {
+"N": {
+"voice": "en-GB-SoniaNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Hello, Mr. Daniels. This is Helen Price from Kingsley Paper Supplies. I'm calling about your order for five hundred boxes of A4 printer paper.",
+"ja": "ダニエルズ様、キングスリー紙製品のヘレン・プライスです。A4プリンター用紙500箱のご注文の件でお電話しました。"
+},
+{
+"sp": "N",
+"en": "I'm afraid the brand you ordered is temporarily out of stock because of a problem at the manufacturer's factory. However, we have a similar paper from another brand. It's the same weight and quality, and it's actually slightly cheaper.",
+"ja": "申し訳ありませんが、製造元の工場で問題が発生したため、ご注文のブランドが一時的に在庫切れとなっております。ただ、別ブランドの同様の用紙がございます。重さも品質も同じで、実は少し安いです。"
+},
+{
+"sp": "N",
+"en": "If you're happy to accept it, we can still deliver on Tuesday as planned. If you'd prefer to wait for the original brand, it should be available in about three weeks. Could you let me know your decision by tomorrow afternoon? You can reach me directly on extension two-four-one.",
+"ja": "こちらでよろしければ、予定どおり火曜日にお届けできます。元のブランドをお待ちになる場合は、約3週間後に入荷する見込みです。明日の午後までにご判断をお知らせいただけますか。内線241で私に直接つながります。"
+}
+],
+"qs": [
+{
+"q": "Why is the speaker calling?",
+"qja": "話し手はなぜ電話をしていますか。",
+"c": [
+"To confirm a delivery address",
+"To advertise a new product",
+"To explain a problem with an order",
+"To request a payment"
+],
+"a": 2,
+"exp": "ご注文のブランドが在庫切れであることを伝え、代替品を提案しているので、注文に関する問題を説明する(C)が正解。"
+},
+{
+"q": "What does the speaker say about the other brand?",
+"qja": "話し手は別のブランドについて何と言っていますか。",
+"c": [
+"It is heavier.",
+"It costs a little less.",
+"It must be ordered in large amounts.",
+"It will arrive in three weeks."
+],
+"a": 1,
+"exp": "it's actually slightly cheaper とあるので(B)が正解。3週間後に入荷するのは元のブランドです。"
+},
+{
+"q": "What does the speaker ask the listener to do?",
+"qja": "話し手は聞き手に何をするよう頼んでいますか。",
+"c": [
+"Make a decision by tomorrow",
+"Visit the factory",
+"Cancel the order",
+"Send a sample"
+],
+"a": 0,
+"exp": "Could you let me know your decision by tomorrow afternoon? とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 46.6
+},
+{
+"id": "p4-18",
+"part": 4,
+"kind": "Tour",
+"title": "National Park Guided Walk",
+"titleJa": "国立公園のガイドウォーク",
+"speakers": {
+"N": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good morning, everyone, and welcome to Blue Ridge National Park. I'm Liam, and I'll be leading today's walk to Eagle Falls. The trail is about six kilometres long, and we'll be back here by around one o'clock.",
+"ja": "皆さん、おはようございます。ブルーリッジ国立公園へようこそ。私はリアムで、今日はイーグル滝までのウォーキングを案内します。コースは約6キロで、1時ごろにはここに戻ってきます。"
+},
+{
+"sp": "N",
+"en": "Along the way, we'll stop at a lookout where you can often see wild kangaroos in the early morning. Please keep your voices down when we get there, so we don't scare them away.",
+"ja": "途中、早朝に野生のカンガルーがよく見られる展望台に立ち寄ります。カンガルーを驚かせて逃がさないよう、そこでは声を小さくしてください。"
+},
+{
+"sp": "N",
+"en": "The weather's warm today, so make sure you've got plenty of water. If you didn't bring enough, there's a tap next to the visitor centre where you can fill your bottles. Oh, and please stay on the marked trail at all times. Some areas are closed for planting new trees.",
+"ja": "今日は暖かいので、水を十分に持っているか確認してください。足りない方は、ビジターセンターの横に水道があるので、ボトルに水を入れられます。それから、常に標識のあるコースから外れないようにしてください。一部のエリアは新しい木の植樹のため立ち入り禁止です。"
+}
+],
+"qs": [
+{
+"q": "What can listeners often see at the lookout?",
+"qja": "聞き手は展望台でよく何を見ることができますか。",
+"c": [
+"A waterfall",
+"Wild animals",
+"Rare flowers",
+"The ocean"
+],
+"a": 1,
+"exp": "a lookout where you can often see wild kangaroos とあるので、野生動物の(B)が正解。滝は目的地です。"
+},
+{
+"q": "Where can listeners get water?",
+"qja": "聞き手はどこで水を手に入れられますか。",
+"c": [
+"At the lookout",
+"At a shop",
+"Near the visitor center",
+"At Eagle Falls"
+],
+"a": 2,
+"exp": "there's a tap next to the visitor centre where you can fill your bottles とあるので(C)が正解。"
+},
+{
+"q": "Why are some areas closed?",
+"qja": "なぜ一部のエリアは閉鎖されているのですか。",
+"c": [
+"A bridge is being repaired.",
+"Trees are being planted.",
+"Animals are nesting there.",
+"The paths are flooded."
+],
+"a": 1,
+"exp": "Some areas are closed for planting new trees とあるので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 45.3
+},
+{
+"id": "p4-19",
+"part": 4,
+"kind": "Workshop",
+"title": "Time Management Workshop",
+"titleJa": "時間管理セミナーの導入",
+"speakers": {
+"N": {
+"voice": "en-US-EmmaNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Hello, and welcome to today's workshop on time management. I'm Rachel Kim, and for the past ten years, I've helped companies improve their employees' productivity.",
+"ja": "こんにちは。本日の時間管理ワークショップへようこそ。レイチェル・キムです。この10年間、企業の従業員の生産性向上をお手伝いしてきました。"
+},
+{
+"sp": "N",
+"en": "Let's start with a quick question. How many of you checked your e-mail before you even got out of bed this morning? Yes, I see a lot of hands. Research shows that checking messages first thing in the morning can make it harder to focus on important tasks for the rest of the day.",
+"ja": "まず簡単な質問から始めましょう。今朝、ベッドから出る前にメールを確認した方はどれくらいいますか？はい、たくさん手が挙がっていますね。研究によると、朝一番にメッセージを確認すると、その日の残りの時間に重要な作業に集中しにくくなることがあるそうです。"
+},
+{
+"sp": "N",
+"en": "Over the next two hours, I'll show you some simple methods to plan your day. You'll find a worksheet in the folder on your table. Please take it out now, because we'll be filling it in together during the first exercise.",
+"ja": "これからの2時間で、1日を計画するための簡単な方法をいくつかご紹介します。テーブルの上のフォルダーにワークシートが入っています。最初の演習で一緒に記入しますので、今取り出してください。"
+}
+],
+"qs": [
+{
+"q": "Who most likely is the speaker?",
+"qja": "話し手は誰だと考えられますか。",
+"c": [
+"A software developer",
+"A workplace consultant",
+"A company president",
+"A news reporter"
+],
+"a": 1,
+"exp": "for the past ten years, I've helped companies improve their employees' productivity と自己紹介しているので、職場の生産性を指導するコンサルタントの(B)が正解。"
+},
+{
+"q": "Why does the speaker mention checking e-mail in the morning?",
+"qja": "話し手はなぜ朝にメールを確認することに触れていますか。",
+"c": [
+"To introduce a new e-mail program",
+"To show a common habit that affects focus",
+"To explain why she was late",
+"To ask listeners to turn off their phones"
+],
+"a": 1,
+"exp": "多くの人がしている習慣を例に挙げ、それが集中を妨げるという研究を紹介しています。(B)が正解。"
+},
+{
+"q": "What are listeners asked to do now?",
+"qja": "聞き手は今何をするよう求められていますか。",
+"c": [
+"Take out a worksheet",
+"Introduce themselves",
+"Check their e-mail",
+"Form small groups"
+],
+"a": 0,
+"exp": "You'll find a worksheet in the folder... Please take it out now とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 43.7
+},
+{
+"id": "p4-20",
+"part": 4,
+"kind": "News",
+"title": "City Bike-Sharing Program",
+"titleJa": "市のシェアサイクル事業（ニュース）",
+"speakers": {
+"N": {
+"voice": "en-GB-ThomasNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "And now for local news. Starting on the first of next month, residents of Bristol will be able to rent bicycles from more than fifty stations across the city as part of a new bike-sharing programme.",
+"ja": "続いて地元のニュースです。来月1日から、新しいシェアサイクル事業の一環として、ブリストルの住民は市内50か所以上のステーションで自転車を借りられるようになります。"
+},
+{
+"sp": "N",
+"en": "Users can unlock a bike with a smartphone app and return it to any station. The first thirty minutes of each ride will be free, and after that the cost is one pound for every additional half hour.",
+"ja": "利用者はスマートフォンのアプリで自転車のロックを解除し、どのステーションにでも返却できます。各利用の最初の30分は無料で、その後は30分ごとに1ポンドかかります。"
+},
+{
+"sp": "N",
+"en": "City officials say the programme is meant to reduce traffic in the city centre and encourage healthier lifestyles. To celebrate the launch, the city will hold a free cycling event in Queen Square on the opening day, with safety lessons for children.",
+"ja": "市の担当者によると、この事業は市中心部の交通量を減らし、より健康的な生活を促すことが目的です。開始を記念して、初日にはクイーン広場で無料のサイクリングイベントが開かれ、子ども向けの安全教室も行われます。"
+}
+],
+"qs": [
+{
+"q": "What is the news report mainly about?",
+"qja": "このニュースは主に何についてですか。",
+"c": [
+"A bicycle race",
+"A road construction project",
+"A new bicycle store",
+"A new public transportation service"
+],
+"a": 3,
+"exp": "市内のステーションで自転車を借りられる新しいシェアサイクル事業の話なので、新しい公共の交通サービスと言い換えた(D)が正解。"
+},
+{
+"q": "How much does it cost to use a bike for thirty minutes?",
+"qja": "自転車を30分利用するといくらかかりますか。",
+"c": [
+"One pound",
+"Two pounds",
+"Fifty pence",
+"Nothing"
+],
+"a": 3,
+"exp": "The first thirty minutes of each ride will be free とあるので、無料を表す(D)が正解。"
+},
+{
+"q": "What will happen on the opening day?",
+"qja": "開始初日に何が行われますか。",
+"c": [
+"A new app will be released.",
+"Children can take safety lessons.",
+"Officials will give a speech.",
+"Some roads will be closed."
+],
+"a": 1,
+"exp": "with safety lessons for children とあるので(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 41.6
+},
+{
+"id": "p4-21",
+"part": 4,
+"kind": "Recorded message",
+"title": "Clinic Phone Menu",
+"titleJa": "クリニックの自動音声案内",
+"speakers": {
+"N": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Thank you for calling Riverside Family Clinic. Our office hours are Monday to Friday, eight a.m. to six p.m., and Saturday, nine a.m. to noon. Please note that the clinic will be closed next Monday for a national holiday.",
+"ja": "リバーサイド・ファミリー・クリニックにお電話いただきありがとうございます。診療時間は月曜から金曜の午前8時から午後6時、土曜日は午前9時から正午までです。なお、来週月曜日は祝日のため休診となります。"
+},
+{
+"sp": "N",
+"en": "To make or change an appointment, press one. For prescription refills, press two. For test results, press three.",
+"ja": "予約の受付・変更は1を、処方薬の再処方は2を、検査結果については3を押してください。"
+},
+{
+"sp": "N",
+"en": "You can also book appointments online through our new patient portal, which is available twenty-four hours a day. If this is a medical emergency, please hang up and dial nine one one.",
+"ja": "24時間ご利用いただける新しい患者用ポータルサイトからも、オンラインで予約できます。緊急の場合は、電話をお切りになり911におかけください。"
+}
+],
+"qs": [
+{
+"q": "What does the speaker say about next Monday?",
+"qja": "話し手は来週月曜日について何と言っていますか。",
+"c": [
+"The clinic will open late.",
+"A new doctor will start.",
+"The office hours will be extended.",
+"The clinic will be closed."
+],
+"a": 3,
+"exp": "the clinic will be closed next Monday for a national holiday とあるので(D)が正解。"
+},
+{
+"q": "Why would a caller press two?",
+"qja": "電話をかけた人はどんなときに2を押しますか。",
+"c": [
+"To get test results",
+"To refill a prescription",
+"To make an appointment",
+"To speak to a nurse"
+],
+"a": 1,
+"exp": "For prescription refills, press two とあるので(B)が正解。"
+},
+{
+"q": "What can patients do online?",
+"qja": "患者はオンラインで何ができますか。",
+"c": [
+"Book appointments",
+"Pay their bills",
+"Watch health videos",
+"Chat with a doctor"
+],
+"a": 0,
+"exp": "You can also book appointments online through our new patient portal とあるので(A)が正解。"
+}
+],
+"graphic": null,
+"duration": 37.9
+},
+{
+"id": "p4-22",
+"part": 4,
+"kind": "Speech",
+"title": "Employee of the Year Award",
+"titleJa": "年間最優秀社員賞のスピーチ",
+"speakers": {
+"N": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good evening, everyone. It's my great pleasure to present this year's Employee of the Year award to Daniel Wu from our customer service team.",
+"ja": "皆さん、こんばんは。今年の年間最優秀社員賞を、カスタマーサービスチームのダニエル・ウーさんに贈呈できることを大変うれしく思います。"
+},
+{
+"sp": "N",
+"en": "When Daniel joined us three years ago, our customer satisfaction scores were among the lowest in the industry. Daniel created a new training program for our call center staff, and since then, our scores have risen by forty percent. He even finds time to volunteer at the local food bank on weekends.",
+"ja": "ダニエルさんが3年前に入社したとき、当社の顧客満足度は業界で最低レベルでした。ダニエルさんはコールセンタースタッフ向けの新しい研修プログラムを作り、それ以来、満足度は40％上昇しました。週末には地元のフードバンクでボランティアをする時間まで作っています。"
+},
+{
+"sp": "N",
+"en": "In recognition of his work, Daniel will receive a bonus and an extra week of paid vacation. Daniel, please come up to the stage and say a few words.",
+"ja": "その功績をたたえ、ダニエルさんにはボーナスと1週間の追加有給休暇が贈られます。ダニエルさん、ステージに上がって一言お願いします。"
+}
+],
+"qs": [
+{
+"q": "What is the purpose of the speech?",
+"qja": "スピーチの目的は何ですか。",
+"c": [
+"To welcome a new employee",
+"To announce a retirement",
+"To introduce a new manager",
+"To present an award"
+],
+"a": 3,
+"exp": "present this year's Employee of the Year award と言っているので、賞を贈呈する(D)が正解。"
+},
+{
+"q": "What did Daniel Wu do?",
+"qja": "ダニエル・ウーは何をしましたか。",
+"c": [
+"He developed a training program.",
+"He opened a call center.",
+"He started a food bank.",
+"He designed a customer survey."
+],
+"a": 0,
+"exp": "Daniel created a new training program for our call center staff とあるので(A)が正解。フードバンクではボランティアをしているだけです。"
+},
+{
+"q": "What will Daniel Wu receive?",
+"qja": "ダニエル・ウーは何を受け取りますか。",
+"c": [
+"A promotion",
+"A trip abroad",
+"A company car",
+"Additional time off"
+],
+"a": 3,
+"exp": "a bonus and an extra week of paid vacation とあり、追加の休暇を言い換えた(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 44.1
+},
+{
+"id": "p4-23",
+"part": 4,
+"kind": "Radio",
+"title": "Weekend Weather and Festival",
+"titleJa": "週末の天気と祭り（ラジオ）",
+"speakers": {
+"N": {
+"voice": "en-GB-LibbyNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good morning. Here's your weekend weather forecast for the Manchester area. Friday will be cloudy with a chance of light showers in the afternoon, so you might want to take an umbrella to work.",
+"ja": "おはようございます。マンチェスター地域の週末の天気予報です。金曜日は曇りで、午後には小雨の可能性があるので、職場に傘を持っていくとよいでしょう。"
+},
+{
+"sp": "N",
+"en": "By Saturday, the clouds will clear, and we're expecting plenty of sunshine with temperatures reaching twenty-two degrees. That's great news for the Northern Food Festival, which takes place in Albert Square all day Saturday.",
+"ja": "土曜日には雲が晴れ、日差しがたっぷりで、気温は22度まで上がる見込みです。土曜日一日中アルバート広場で開かれるノーザン・フード・フェスティバルにとっては朗報です。"
+},
+{
+"sp": "N",
+"en": "Organisers say they're expecting record crowds this year, so they're advising visitors to use public transport, as parking nearby will be very limited. Sunday looks windy but dry. Stay tuned for the news at the top of the hour.",
+"ja": "主催者によると今年は過去最高の人出が見込まれるため、近くの駐車場が非常に限られることから、来場者には公共交通機関の利用を勧めています。日曜日は風が強いものの雨は降らない見込みです。正時のニュースもお聴き逃しなく。"
+}
+],
+"qs": [
+{
+"q": "What does the speaker suggest listeners do on Friday?",
+"qja": "話し手は金曜日に聞き手に何をするよう勧めていますか。",
+"c": [
+"Bring an umbrella",
+"Stay indoors",
+"Leave work early",
+"Wear warm clothes"
+],
+"a": 0,
+"exp": "you might want to take an umbrella to work とあるので(A)が正解。"
+},
+{
+"q": "What will take place on Saturday?",
+"qja": "土曜日に何が行われますか。",
+"c": [
+"A food festival",
+"A sports competition",
+"A music concert",
+"A farmers' market"
+],
+"a": 0,
+"exp": "the Northern Food Festival, which takes place in Albert Square all day Saturday とあるので(A)が正解。"
+},
+{
+"q": "Why are visitors advised to use public transportation?",
+"qja": "なぜ来場者は公共交通機関の利用を勧められているのですか。",
+"c": [
+"Some roads will be closed.",
+"Tickets include a free train ride.",
+"Parking will be hard to find.",
+"The weather will be bad."
+],
+"a": 2,
+"exp": "parking nearby will be very limited とあるので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 47.2
+},
+{
+"id": "p4-24",
+"part": 4,
+"kind": "Advertisement",
+"title": "Furniture Store Online Sale",
+"titleJa": "家具店のオンラインセール（広告）",
+"speakers": {
+"N": {
+"voice": "en-US-GuyNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Looking for new furniture but don't have time to visit a store? Home Haven Furniture now offers its entire collection online.",
+"ja": "新しい家具を探しているけれど、お店に行く時間がない？ホーム・ヘイブン家具では、全商品をオンラインで購入できるようになりました。"
+},
+{
+"sp": "N",
+"en": "Browse hundreds of sofas, tables, and beds from the comfort of your home. And with our new augmented reality feature, you can use your phone's camera to see how each item will look in your room before you buy.",
+"ja": "ご自宅でくつろぎながら、何百ものソファ、テーブル、ベッドをご覧ください。さらに新しい拡張現実機能を使えば、購入前にスマートフォンのカメラで各商品がお部屋でどう見えるかを確認できます。"
+},
+{
+"sp": "N",
+"en": "To celebrate the launch of our online store, we're offering free delivery on all orders over three hundred dollars until the end of March. Plus, if you're not satisfied, you can return any item within sixty days. Visit homehaven dot com today.",
+"ja": "オンラインストアの開設を記念して、3月末まで300ドルを超えるご注文はすべて配送無料です。さらに、ご満足いただけない場合は60日以内ならどの商品でも返品できます。今すぐ homehaven.com へ。"
+}
+],
+"qs": [
+{
+"q": "What is being announced?",
+"qja": "何が告知されていますか。",
+"c": [
+"A new store location",
+"A furniture design contest",
+"A new way to shop",
+"A closing sale"
+],
+"a": 2,
+"exp": "now offers its entire collection online と、オンラインで買えるようになったことを告知しているので、新しい買い物方法の(C)が正解。"
+},
+{
+"q": "According to the speaker, what can customers do with their phones?",
+"qja": "話し手によると、客はスマートフォンで何ができますか。",
+"c": [
+"Get a discount code",
+"Talk to a designer",
+"Track a delivery",
+"See how furniture will look in a room"
+],
+"a": 3,
+"exp": "use your phone's camera to see how each item will look in your room とあるので(D)が正解。"
+},
+{
+"q": "What is offered until the end of March?",
+"qja": "3月末まで何が提供されますか。",
+"c": [
+"A sixty-day warranty",
+"A discount on beds",
+"Free delivery on some orders",
+"Free assembly"
+],
+"a": 2,
+"exp": "free delivery on all orders over three hundred dollars until the end of March とあるので(C)が正解。60日は返品期限です。"
+}
+],
+"graphic": null,
+"duration": 37.8
+},
+{
+"id": "p4-25",
+"part": 4,
+"kind": "Talk",
+"title": "Warehouse Safety Briefing",
+"titleJa": "倉庫の安全説明（新人向け）",
+"speakers": {
+"N": {
+"voice": "en-CA-LiamNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Welcome to your first day at the Northgate distribution center. Before you start working, I'll go over a few important safety rules.",
+"ja": "ノースゲート物流センターでの初日へようこそ。作業を始める前に、いくつかの重要な安全規則を説明します。"
+},
+{
+"sp": "N",
+"en": "First, you must wear your safety helmet and reflective vest at all times on the warehouse floor. You'll find them in the lockers next to the break room. Second, only staff with a license are allowed to operate the forklifts. If you need to move heavy items and you don't have a license, ask a supervisor for help.",
+"ja": "まず、倉庫の作業フロアでは常に安全ヘルメットと反射ベストを着用しなければなりません。休憩室の隣のロッカーにあります。次に、フォークリフトを操作できるのは免許を持つスタッフだけです。重い物を動かす必要があって免許がない場合は、監督者に手伝いを頼んでください。"
+},
+{
+"sp": "N",
+"en": "Finally, if you see a spill or any damaged boxes, report it right away using the red phones on the walls. Now, let's take a walk around the floor so you can see where everything is.",
+"ja": "最後に、こぼれた物や破損した箱を見つけたら、壁にある赤い電話ですぐに報告してください。では、どこに何があるかわかるようにフロアを一回りしましょう。"
+}
+],
+"qs": [
+{
+"q": "Who most likely are the listeners?",
+"qja": "聞き手は誰だと考えられますか。",
+"c": [
+"Delivery customers",
+"New employees",
+"Safety inspectors",
+"Forklift salespeople"
+],
+"a": 1,
+"exp": "Welcome to your first day at the Northgate distribution center とあるので、新しい従業員の(B)が正解。"
+},
+{
+"q": "Where can listeners find safety equipment?",
+"qja": "聞き手はどこで安全装備を見つけられますか。",
+"c": [
+"In the supervisor's office",
+"At the entrance",
+"Next to the forklifts",
+"Near the break room"
+],
+"a": 3,
+"exp": "You'll find them in the lockers next to the break room とあるので(D)が正解。"
+},
+{
+"q": "What should listeners do if they see damaged boxes?",
+"qja": "破損した箱を見つけたら聞き手はどうすべきですか。",
+"c": [
+"Move them to another area",
+"Ask a forklift driver",
+"Use a phone to report it",
+"Write a report"
+],
+"a": 2,
+"exp": "report it right away using the red phones on the walls とあるので(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 42.8
+},
+{
+"id": "p4-26",
+"part": 4,
+"kind": "Voicemail",
+"title": "Hotel Conference Booking",
+"titleJa": "ホテルの会議予約（留守電）",
+"speakers": {
+"N": {
+"voice": "en-AU-WilliamMultilingualNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Good morning, Ms. Tanaka. This is Ben from the events team at the Harbourview Hotel in Sydney. I'm calling to confirm your booking of our Coral Room for your company's sales conference on October ninth and tenth.",
+"ja": "タナカ様、おはようございます。シドニーのハーバービュー・ホテル、イベントチームのベンです。10月9日と10日の貴社の営業会議のためのコーラル・ルームのご予約を確認するためにお電話しました。"
+},
+{
+"sp": "N",
+"en": "You mentioned that you're expecting about eighty people. The Coral Room holds up to one hundred, so there'll be plenty of space. Our standard package includes a projector, microphones, and morning and afternoon tea.",
+"ja": "約80名を見込んでいるとのことでしたね。コーラル・ルームは最大100名まで入れますので、十分な広さがあります。標準パッケージには、プロジェクター、マイク、午前と午後のお茶が含まれています。"
+},
+{
+"sp": "N",
+"en": "You also asked about rooms for guests staying overnight. We've reserved twenty rooms at our corporate rate, but we can only hold them until September first. After that, any unbooked rooms will be released. If you have any questions, just give me a call.",
+"ja": "また、宿泊されるお客様の客室についてもお尋ねでした。法人料金で20室を確保していますが、お取り置きは9月1日までです。それ以降、予約されていない客室は解放されます。ご質問があればお電話ください。"
+}
+],
+"qs": [
+{
+"q": "What is the purpose of the call?",
+"qja": "この電話の目的は何ですか。",
+"c": [
+"To cancel an event",
+"To request a payment",
+"To recommend a restaurant",
+"To confirm a reservation"
+],
+"a": 3,
+"exp": "I'm calling to confirm your booking of our Coral Room とあるので(D)が正解。"
+},
+{
+"q": "What is included in the standard package?",
+"qja": "標準パッケージには何が含まれていますか。",
+"c": [
+"Audio-visual equipment",
+"Lunch",
+"Free parking",
+"Airport transfers"
+],
+"a": 0,
+"exp": "a projector, microphones, and morning and afternoon tea とあり、プロジェクターとマイクを視聴覚機器と言い換えた(A)が正解。"
+},
+{
+"q": "What will happen after September 1?",
+"qja": "9月1日以降に何が起こりますか。",
+"c": [
+"Room prices will go down.",
+"The Coral Room will be renovated.",
+"A deposit will be charged.",
+"Unreserved rooms will be released."
+],
+"a": 3,
+"exp": "we can only hold them until September first. After that, any unbooked rooms will be released とあるので(D)が正解。"
+}
+],
+"graphic": null,
+"duration": 48.2
+},
+{
+"id": "p4-27",
+"part": 4,
+"kind": "Demonstration",
+"title": "New Coffee Machine Demo",
+"titleJa": "新しいコーヒーマシンの説明",
+"speakers": {
+"N": {
+"voice": "en-GB-RyanNeural",
+"accent": "GB",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Thanks for gathering round, everyone. As you can see, we've replaced the old coffee maker in the staff kitchen with this new machine. It can make eight different drinks, including espresso, cappuccino, and hot chocolate.",
+"ja": "皆さん、集まってくれてありがとう。ご覧のとおり、社員用キッチンの古いコーヒーメーカーをこの新しいマシンに交換しました。エスプレッソ、カプチーノ、ホットチョコレートなど8種類の飲み物を作れます。"
+},
+{
+"sp": "N",
+"en": "To use it, just tap your employee ID card on the reader here, and then choose your drink on the touch screen. The machine records each drink, so please don't share your card with visitors. Guests can get a code from reception instead.",
+"ja": "使い方は、ここの読み取り機に社員証をかざして、タッチ画面で飲み物を選ぶだけです。マシンが1杯ずつ記録するので、社員証を来客に貸さないでください。来客の方は代わりに受付でコードをもらえます。"
+},
+{
+"sp": "N",
+"en": "The machine also tells us when the beans or milk are running low, so you won't need to refill it yourselves. If anything goes wrong, there's a help number printed on the side. Right, who'd like to try the first cup?",
+"ja": "また、豆や牛乳が少なくなるとマシンが知らせてくれるので、自分で補充する必要はありません。何か問題があれば、側面に問い合わせ番号が印刷されています。さて、最初の1杯を試したい人は？"
+}
+],
+"qs": [
+{
+"q": "Where is the talk taking place?",
+"qja": "この話はどこで行われていますか。",
+"c": [
+"In a café",
+"In an office kitchen",
+"In an appliance store",
+"At a trade show"
+],
+"a": 1,
+"exp": "we've replaced the old coffee maker in the staff kitchen とあるので、職場のキッチンの(B)が正解。"
+},
+{
+"q": "Why should listeners not share their ID cards?",
+"qja": "なぜ聞き手は社員証を他人に貸してはいけないのですか。",
+"c": [
+"The cards open the main door.",
+"The cards are expensive to replace.",
+"The machine keeps a record of drinks.",
+"Visitors must pay for drinks."
+],
+"a": 2,
+"exp": "The machine records each drink, so please don't share your card with visitors とあるので(C)が正解。"
+},
+{
+"q": "According to the speaker, what will employees not need to do?",
+"qja": "話し手によると、社員がする必要のないことは何ですか。",
+"c": [
+"Clean the machine",
+"Call a help number",
+"Refill the beans and milk",
+"Get a code from reception"
+],
+"a": 2,
+"exp": "you won't need to refill it yourselves とあるので(C)が正解。受付でコードをもらうのは来客です。"
+}
+],
+"graphic": null,
+"duration": 44.9
+},
+{
+"id": "p4-28",
+"part": 4,
+"kind": "Announcement",
+"title": "Library Renovation",
+"titleJa": "図書館の改修のお知らせ",
+"speakers": {
+"N": {
+"voice": "en-CA-ClaraNeural",
+"accent": "CA",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Attention, library visitors. We'd like to remind you that the Central Library will close on June thirtieth for a six-month renovation. When we reopen in January, we'll have a larger children's area, a new computer lab, and quiet study rooms that can be reserved online.",
+"ja": "図書館をご利用の皆様にお知らせします。中央図書館は6か月間の改修工事のため、6月30日に閉館します。1月に再開する際には、広くなった児童コーナー、新しいコンピュータールーム、オンラインで予約できる静かな学習室ができます。"
+},
+{
+"sp": "N",
+"en": "During the renovation, a temporary library will operate in the community center on Pine Street. It will have a smaller collection, but you can request any book from our catalog, and we'll have it delivered there within two days.",
+"ja": "改修期間中は、パイン通りのコミュニティーセンターで臨時図書館が運営されます。蔵書は少なくなりますが、所蔵目録のどの本でもリクエストでき、2日以内にそちらへ届けます。"
+},
+{
+"sp": "N",
+"en": "Please note that the due dates for all borrowed items have been extended until the end of July, so there's no need to rush.",
+"ja": "なお、貸出中のすべての資料の返却期限は7月末まで延長されていますので、急ぐ必要はありません。"
+}
+],
+"qs": [
+{
+"q": "What will happen on June 30?",
+"qja": "6月30日に何が起こりますか。",
+"c": [
+"The library will close temporarily.",
+"A new computer lab will open.",
+"A children's event will be held.",
+"The library will start online booking."
+],
+"a": 0,
+"exp": "the Central Library will close on June thirtieth for a six-month renovation とあり、一時的に閉館するので(A)が正解。新設備は1月の再開時です。"
+},
+{
+"q": "What is mentioned about the temporary library?",
+"qja": "臨時図書館について何が述べられていますか。",
+"c": [
+"Books can be requested and delivered there.",
+"It is open only on weekends.",
+"It has a larger collection.",
+"It is located in a school."
+],
+"a": 0,
+"exp": "you can request any book from our catalog, and we'll have it delivered there within two days とあるので(A)が正解。蔵書は少ないので(C)は逆です。"
+},
+{
+"q": "Why does the speaker say, \"there's no need to rush\"?",
+"qja": "話し手はなぜ「急ぐ必要はない」と言っていますか。",
+"c": [
+"The renovation will finish early.",
+"Online reservations are not required.",
+"Return deadlines have been extended.",
+"The temporary library is nearby."
+],
+"a": 2,
+"exp": "直前の the due dates for all borrowed items have been extended until the end of July を受けての発言です。返却期限が延びたので急がなくてよいという意味で(C)が正解。"
+}
+],
+"graphic": null,
+"duration": 40.3
+},
+{
+"id": "p4-29",
+"part": 4,
+"kind": "Radio",
+"title": "Author Interview Introduction",
+"titleJa": "作家インタビューの導入（ラジオ）",
+"speakers": {
+"N": {
+"voice": "en-AU-NatashaNeural",
+"accent": "AU",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "You're listening to Book Talk on Radio Eastside. Joining me in the studio today is Sarah Collins, whose first novel, The Last Ferry, has been on the bestseller list for twelve weeks.",
+"ja": "ラジオ・イーストサイドの『ブック・トーク』をお聴きの皆さん。今日スタジオにお迎えしたのは、デビュー作『最後のフェリー』が12週間ベストセラーリストに入り続けているサラ・コリンズさんです。"
+},
+{
+"sp": "N",
+"en": "Sarah worked as a nurse for fifteen years before becoming a writer, and many of the characters in her book are based on people she met at the hospital. The novel is set in a small fishing town in Tasmania, where Sarah grew up.",
+"ja": "サラさんは作家になる前に15年間看護師として働いており、本の登場人物の多くは病院で出会った人々がモデルになっています。小説の舞台は、サラさんが育ったタスマニアの小さな漁村です。"
+},
+{
+"sp": "N",
+"en": "Later in the hour, Sarah will read a short passage from the book. And if you'd like to meet her in person, she'll be signing copies at Harbour Books this Saturday afternoon. But first, let's take a short break.",
+"ja": "この時間の後半には、サラさんに本の一節を朗読していただきます。また直接会いたい方は、今週土曜日の午後にハーバー・ブックスでサイン会があります。ですがまずは、少し休憩をはさみます。"
+}
+],
+"qs": [
+{
+"q": "What did Sarah Collins do before becoming a writer?",
+"qja": "サラ・コリンズは作家になる前に何をしていましたか。",
+"c": [
+"She worked as a nurse.",
+"She was a radio host.",
+"She ran a bookstore.",
+"She was a fisher."
+],
+"a": 0,
+"exp": "Sarah worked as a nurse for fifteen years before becoming a writer とあるので(A)が正解。漁村は小説の舞台です。"
+},
+{
+"q": "What will Sarah Collins do later in the program?",
+"qja": "サラ・コリンズは番組の後半で何をしますか。",
+"c": [
+"Answer listener calls",
+"Announce a new book",
+"Talk about her hometown",
+"Read from her novel"
+],
+"a": 3,
+"exp": "Later in the hour, Sarah will read a short passage from the book とあるので(D)が正解。"
+},
+{
+"q": "What will happen on Saturday?",
+"qja": "土曜日に何が行われますか。",
+"c": [
+"A movie premiere",
+"A book-signing event",
+"A writing workshop",
+"A radio broadcast from a store"
+],
+"a": 1,
+"exp": "she'll be signing copies at Harbour Books this Saturday afternoon とあるので、サイン会の(B)が正解。"
+}
+],
+"graphic": null,
+"duration": 42.3
+},
+{
+"id": "p4-30",
+"part": 4,
+"kind": "Meeting",
+"title": "New Travel Expense Policy",
+"titleJa": "出張経費の新規定（図表問題）",
+"speakers": {
+"N": {
+"voice": "en-US-MichelleNeural",
+"accent": "US",
+"label": "話し手"
+}
+},
+"turns": [
+{
+"sp": "N",
+"en": "Okay, everyone. The last item on today's agenda is the company's new travel policy, which takes effect on the first of next month.",
+"ja": "では皆さん。本日の議題の最後は、来月1日から施行される会社の新しい出張規定です。"
+},
+{
+"sp": "N",
+"en": "From now on, all business travel must be booked through our online travel portal rather than directly with airlines or hotels. This will help us get group discounts. The portal also shows the maximum hotel rate for each city, which you can see on the handout.",
+"ja": "今後、すべての出張は航空会社やホテルに直接ではなく、当社のオンライン出張予約サイトを通じて予約しなければなりません。これにより団体割引が受けられます。サイトには都市ごとのホテル料金の上限も表示されており、配布資料でも確認できます。"
+},
+{
+"sp": "N",
+"en": "I know that several of you are going to the trade fair in New York next month. Hotels near the venue are expensive, so the finance department has agreed to raise the limit there by fifty dollars for that week only. If you have any questions about the new policy, please contact Mark in finance.",
+"ja": "来月、何人かがニューヨークの見本市に行くことは知っています。会場近くのホテルは高いので、経理部がその週に限り同地の上限を50ドル引き上げることに同意しました。新しい規定について質問があれば、経理部のマークに連絡してください。"
+}
+],
+"qs": [
+{
+"q": "What change does the speaker announce?",
+"qja": "話し手はどんな変更を発表していますか。",
+"c": [
+"Business trips will be limited to two days.",
+"Employees must use an online system to book travel.",
+"Employees will be paid for travel time.",
+"Flights must be booked one month in advance."
+],
+"a": 1,
+"exp": "all business travel must be booked through our online travel portal とあるので(B)が正解。"
+},
+{
+"q": "Look at the graphic. What will the hotel limit be for the trade fair week?",
+"qja": "図を見てください。見本市の週のホテル上限額はいくらになりますか。",
+"c": [
+"$200",
+"$230",
+"$250",
+"$300"
+],
+"a": 3,
+"exp": "見本市はニューヨークで、表の上限は$250。その週だけ50ドル引き上げられるので $250＋$50＝$300 となり(D)が正解。表の数字をそのまま選ばないよう注意。"
+},
+{
+"q": "Who should listeners contact with questions?",
+"qja": "質問がある場合、聞き手は誰に連絡すべきですか。",
+"c": [
+"A travel agent",
+"A person in the finance department",
+"Their manager",
+"A hotel"
+],
+"a": 1,
+"exp": "please contact Mark in finance とあるので、経理部の人を指す(B)が正解。"
+}
+],
+"graphic": {
+"caption": "Hotel Limit per Night",
+"head": [
+"City",
+"Limit"
+],
+"rows": [
+[
+"Chicago",
+"$180"
+],
+[
+"Boston",
+"$200"
+],
+[
+"New York",
+"$250"
+],
+[
+"San Francisco",
+"$230"
+]
+]
+},
+"duration": 46.6
+}
+]
+}

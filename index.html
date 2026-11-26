@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f5e57">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="リスニング">
+<meta name="format-detection" content="telephone=no">
+<title>リスニング練習</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="bar"><button id="homeBtn" class="barbtn" hidden>‹ ホーム</button><h1>リスニング練習 <small>Part 3・4 形式</small></h1></header>
+<main>
+  <!-- ホーム -->
+  <section id="home" class="screen">
+    <div class="card">
+      <h2>モードを選ぶ</h2>
+      <div class="modes">
+        <button class="mode" data-mode="p3"><b>Part 3</b><span>会話</span></button>
+        <button class="mode" data-mode="p4"><b>Part 4</b><span>説明文</span></button>
+        <button class="mode" data-mode="mix"><b>ミックス</b><span>ランダム</span></button>
+        <button class="mode rv" data-mode="review"><b>復習</b><span id="rvCount">0問</span></button>
+      </div>
+      <p class="hint">未学習のセットから順に出題します。1セット＝音声1本・設問3問。</p>
+    </div>
+    <div class="card">
+      <h2>設定</h2>
+      <label>再生速度</label>
+      <div class="speeds" id="speedsHome"></div>
+      <label class="switch"><input type="checkbox" id="hideChoices"> <span>選択肢は音声が終わるまで隠す<br><small>オフ：設問と選択肢を先読みできます</small></span></label>
+    </div>
+    <div class="card">
+      <h2>成績</h2>
+      <table class="stats">
+        <thead><tr><th></th><th>正答率</th><th>解答数</th><th>セット</th></tr></thead>
+        <tbody id="statsBody"></tbody>
+      </table>
+      <p class="hint" id="offlineInfo"></p>
+    </div>
+    <div class="card">
+      <h2>セット一覧</h2>
+      <div class="tabs"><button class="tab on" data-p="3">Part 3</button><button class="tab" data-p="4">Part 4</button></div>
+      <ul id="setList" class="setlist"></ul>
+    </div>
+    <div class="card">
+      <h2>最近の記録</h2>
+      <ul id="logList" class="loglist"></ul>
+      <button class="ghost small" id="resetBtn">学習記録をリセット</button>
+    </div>
+  </section>
+
+  <!-- 問題 -->
+  <section id="quiz" class="screen" hidden>
+    <div class="progress"><span id="qMode"></span><span id="qPos"></span></div>
+    <div class="card player">
+      <div class="settitle"><span id="qPart" class="badge"></span> <b id="qTitle"></b></div>
+      <div id="qSpeakers" class="speakers"></div>
+      <div class="ctrl">
+        <button id="playBtn" class="primary play">▶ 再生</button>
+        <button id="restartBtn" class="secondary" aria-label="最初から">⟲</button>
+        <button id="backBtn" class="secondary" aria-label="5秒戻る">−5秒</button>
+      </div>
+      <input type="range" id="seek" min="0" max="1000" value="0" aria-label="再生位置">
+      <div class="time"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+      <div class="speeds" id="speedsQuiz"></div>
+    </div>
+    <div id="graphic" class="card graphic" hidden></div>
+    <div id="phaseNote" class="note"></div>
+    <div id="questions"></div>
+    <button id="submitBtn" class="primary big" disabled>解答する</button>
+    <div id="resultArea" hidden>
+      <div class="card scorecard"><div id="scoreText" class="score"></div><div id="scoreSub" class="hint center"></div></div>
+      <div class="card">
+        <h2>スクリプト <small class="hint">（タップで和訳の表示切替）</small></h2>
+        <div class="btns"><button class="secondary" id="jaAllBtn">和訳をすべて表示</button></div>
+        <div id="script"></div>
+      </div>
+      <div class="btns sticky"><button class="secondary" id="toHomeBtn">ホームへ</button><button class="primary" id="nextBtn">次のセット ›</button></div>
+    </div>
+  </section>
+</main>
+<div id="toast" hidden></div>
+<script src="./core.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
