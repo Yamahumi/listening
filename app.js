@@ -85,7 +85,7 @@
       paintOffline();
     } catch (e) { /* ignore */ }
   }
-  const SW_VERSION = 'tl-v3';
+  const OLD_SW = ['tl-v1', 'tl-v2', '?']; // 旧音声を返す古いサービスワーカー（'?' は応答なし＝旧版）
   function swVersion() {
     const ctl = navigator.serviceWorker && navigator.serviceWorker.controller;
     if (!ctl) return Promise.resolve(null);
@@ -95,7 +95,7 @@
     if (sync.running || !('caches' in window)) return;
     if (!SETS.length) { setTimeout(syncAudio, 2000); return; }
     // 古いサービスワーカーが制御している間は旧音声が返るので、新しいものに切り替わるまで待つ
-    const v = await swVersion(); if (v !== null && v !== SW_VERSION) return;
+    const v = await swVersion(); if (v !== null && OLD_SW.includes(v)) return;
     sync.running = true; sync.failed = 0;
     try {
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});

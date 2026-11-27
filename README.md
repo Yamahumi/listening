@@ -1,4 +1,11 @@
-# リスニング練習（TOEIC Part 3・4 形式）
+# 英語学習（リスニング・単語）
+
+リスニング練習（TOEIC Part 3・4 形式, `index.html`）と単語クイズ（`word.html`）を1つのホーム画面アプリに統合。
+ヘッダーの「リスニング｜単語」で切替、前回のモードを `localStorage['app.mode']` に記憶（起動時 `./` → 単語なら `word.html` へ）。
+保存キーはリスニング `tl.*`、単語 `wq.*`（衝突なし）。単語モードは「単語学習」（従来どおり）と「聞き取り4択」（Web Speech API で英語を読み上げ、意味を4択）。
+単語モードのファイル: `word.html`, `word/`（app.js, core.js, style.css）, `vendor/`（SheetJS, JSZip）。テスト: `bash test/run_all.sh [URL]`。
+
+## リスニング
 
 iPhone のホーム画面に追加して使う PWA。問題・音声はすべてオリジナル（公式問題は使用していません）。
 

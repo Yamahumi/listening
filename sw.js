@@ -1,8 +1,9 @@
 /* オフライン用サービスワーカー。アプリのファイルを更新したら VERSION を、音声を作り直したら AUDIO を上げる */
-const VERSION = 'tl-v3';
+const VERSION = 'tl-v4';
 const AUDIO = 'tl-audio-v2';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './core.js', './sets.json', './manifest.json',
+  './word.html', './word/style.css', './word/app.js', './word/core.js', './vendor/xlsx.full.min.js', './vendor/jszip.min.js',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 // 音声（約200本）はページ側が少しずつ保存する（app.js の syncAudio）。ここではアプリ本体だけを先に保存
