@@ -14,6 +14,7 @@ const puppeteer = require('puppeteer-core');
   await page.goto(B + '?mode=listening', { waitUntil: 'networkidle0' });
   console.log('first open: sw', await ver(), '| caches', JSON.stringify(await caches_()), '| state', await page.evaluate(() => localStorage.getItem('tl.state.v1')));
   if (process.env.PROFILE) { await wait(3000); await page.reload({ waitUntil: 'networkidle0' }); }   // 2回目の起動（新しい SW の画面）
+  if (await page.$eval('#home', (e) => e.hidden)) await page.click('#homeBtn');   // 前回の出題途中から再開した場合
   await page.waitForSelector('#setList li'); await wait(2500);
   const sw = await ver(); const s0 = await page.evaluate(() => window.__TL.sync);
   console.log('listening: sw', sw, '| sync', JSON.stringify(s0), '| caches', JSON.stringify(await caches_()));
@@ -33,8 +34,9 @@ const puppeteer = require('puppeteer-core');
   await page.setOfflineMode(true);
   await page.goto(B + 'word.html', { waitUntil: 'domcontentloaded' }); await page.waitForSelector('#home');
   console.log('offline word:', await page.evaluate(() => typeof WQ !== 'undefined' && typeof XLSX !== 'undefined' && typeof JSZip !== 'undefined'), '| book', await page.evaluate(() => !!localStorage.getItem('wq.book.v1')));
-  await page.goto(B + '?mode=listening', { waitUntil: 'domcontentloaded' }); await page.waitForSelector('#setList li');
+  await page.goto(B + '?mode=listening', { waitUntil: 'domcontentloaded' }); await page.waitForSelector('#home'); await wait(1500);
   if (await page.$eval('#home', (e) => e.hidden)) await page.click('#homeBtn');
+  await page.waitForSelector('#setList li');
   await page.click('.tab[data-p="3"]'); await page.click('[data-range="2"]'); await page.click('[data-set="p3-60"]'); await page.waitForSelector('#quiz:not([hidden])');
   await wait(800); await page.click('#playBtn'); await wait(2500);
   const off = await page.evaluate(() => ({ t: window.__TL.audio.currentTime, paused: window.__TL.audio.paused })); console.log('offline listening playback:', off);
