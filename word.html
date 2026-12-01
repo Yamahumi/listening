@@ -10,21 +10,23 @@
 <meta name="apple-mobile-web-app-title" content="英語学習">
 <meta name="format-detection" content="telephone=no">
 <title>英語学習 - 単語</title>
-<script>try{localStorage.setItem('app.mode','word')}catch(e){}</script>
+<script>/* 言語（英語/韓国語）: ?lang= で切り替えたら記憶、無ければ前回の言語。英語のときは「単語」モードを記憶 */
+var WQ_LANG='en';try{var q=/[?&]lang=(en|ko)/.exec(location.search);WQ_LANG=q?q[1]:(localStorage.getItem('app.lang')==='ko'?'ko':'en');localStorage.setItem('app.lang',WQ_LANG);if(WQ_LANG==='en')localStorage.setItem('app.mode','word');}catch(e){}
+document.documentElement.className='lang-'+WQ_LANG;</script>
 <link rel="manifest" href="./manifest.json">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="stylesheet" href="./word/style.css">
 </head>
 <body>
-<header class="bar"><h1>単語クイズ <small>英語 ⇒ 日本語</small></h1><nav class="modesw" aria-label="モード切替"><a href="./?mode=listening" data-mode="listening">リスニング</a><a href="./word.html" data-mode="word" class="on" aria-current="page">単語</a></nav></header>
+<header class="bar"><h1 id="appTitle">単語クイズ <small>英語 ⇒ 日本語</small></h1><nav class="langsw" aria-label="言語切替"><a href="./?lang=en" data-lang="en" class="on" data-en>英語</a><a href="./word.html?lang=ko" data-lang="ko" data-ko>韓国語</a></nav><nav class="modesw en-only" aria-label="モード切替"><a href="./?mode=listening" data-mode="listening">リスニング</a><a href="./word.html?lang=en" data-mode="word" class="on" aria-current="page">単語</a></nav></header>
 
 <main>
   <!-- ホーム -->
   <section id="home" class="screen">
     <div class="card" id="bookCard">
       <div id="noBook">
-        <p>まず単語帳（E_to_J.xlsx）を読み込んでください。<br>「ファイル」アプリから Google Drive の単語帳を選べます。</p>
+        <p id="noBookText">まず単語帳（E_to_J.xlsx）を読み込んでください。<br>「ファイル」アプリから Google Drive の単語帳を選べます。</p>
       </div>
       <div id="bookInfo" hidden>
         <div class="row"><span>単語帳</span><b id="bkName"></b></div>
@@ -39,8 +41,8 @@
 
     <div class="card" id="startCard" hidden>
       <div class="submodes" id="submodes" role="tablist">
-        <button type="button" data-kind="type" role="tab">単語学習<small>英語を見て日本語を入力</small></button>
-        <button type="button" data-kind="listen" role="tab">聞き取り4択<small>英語を聞いて意味を選ぶ</small></button>
+        <button type="button" data-kind="type" role="tab">単語学習<small id="kindTypeSub">英語を見て日本語を入力</small></button>
+        <button type="button" data-kind="listen" role="tab">聞き取り4択<small id="kindListenSub">英語を聞いて意味を選ぶ</small></button>
       </div>
       <label for="nInput">何回学習しますか？</label>
       <div class="presets">
@@ -54,11 +56,11 @@
     </div>
 
     <div class="card">
-      <label class="filebtn secondary">単語帳を読み込む（.xlsx）
+      <label class="filebtn secondary"><span id="importLabel">単語帳を読み込む（.xlsx）</span>
         <input id="fileInput" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
       </label>
       <button id="exportBtn" class="primary" hidden>Excelを書き出す（Driveに保存）</button>
-      <p class="hint">書き出したファイルは「ファイルに保存」→ Google Drive の English フォルダに E_to_J.xlsx として保存（置き換え）してください。</p>
+      <p class="hint" id="saveHint">書き出したファイルは「ファイルに保存」→ Google Drive の English フォルダに E_to_J.xlsx として保存（置き換え）してください。</p>
     </div>
 
     <div class="card" id="historyCard" hidden>

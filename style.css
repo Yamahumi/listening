@@ -74,3 +74,9 @@ input[type=range]{width:100%;margin:12px 0 2px;accent-color:var(--c)}
 .modesw a{color:#fff;text-decoration:none;font-size:13px;font-weight:600;padding:6px 10px;border-radius:7px;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .modesw a.on{background:#fff;color:var(--c)}
 .bar h1{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:440px){.bar small{display:none}}
+/* ヘッダー: 1段目 タイトル＋言語切替、2段目 モード切替（英語のみ） */
+.bar{flex-wrap:wrap;row-gap:8px}
+.langsw{margin-left:auto;display:flex;background:rgba(255,255,255,.16);border-radius:9px;padding:2px;flex:none}
+.langsw a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:6px 11px;border-radius:7px;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.langsw a.on{background:#fff;color:var(--c)}
+.bar .modesw{order:3;flex:1 0 100%;margin-left:0}.bar .modesw a{flex:1;text-align:center}

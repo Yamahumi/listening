@@ -11,14 +11,16 @@
 <meta name="format-detection" content="telephone=no">
 <title>英語学習 - リスニング</title>
 <script>/* 前回のモードを復元（?mode=listening で明示的に切り替えたときはリスニングを記憶） */
-try{var m=/[?&]mode=listening/.test(location.search);if(m)localStorage.setItem('app.mode','listening');else if(localStorage.getItem('app.mode')==='word')location.replace('./word.html');}catch(e){}</script>
+/* 言語: 韓国語は単語のみ（TOEIC リスニングは英語だけ）。?lang=en で英語に戻すと英語側の前回モード（リスニング/単語）へ */
+try{var s=location.search,m=/[?&]mode=listening/.test(s);if(m||/[?&]lang=en/.test(s))localStorage.setItem('app.lang','en');if(m)localStorage.setItem('app.mode','listening');
+else if(localStorage.getItem('app.lang')==='ko')location.replace('./word.html?lang=ko');else if(localStorage.getItem('app.mode')==='word')location.replace('./word.html?lang=en');}catch(e){}</script>
 <link rel="manifest" href="./manifest.json">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header class="bar"><button id="homeBtn" class="barbtn" hidden>‹ ホーム</button><h1>リスニング練習 <small>Part 3・4 形式</small></h1><nav class="modesw" aria-label="モード切替"><a href="./?mode=listening" data-mode="listening" class="on" aria-current="page">リスニング</a><a href="./word.html" data-mode="word">単語</a></nav></header>
+<header class="bar"><button id="homeBtn" class="barbtn" hidden>‹ ホーム</button><h1>リスニング練習 <small>Part 3・4 形式</small></h1><nav class="langsw" aria-label="言語切替"><a href="./?lang=en" data-lang="en" class="on" aria-current="page">英語</a><a href="./word.html?lang=ko" data-lang="ko">韓国語</a></nav><nav class="modesw" aria-label="モード切替"><a href="./?mode=listening" data-mode="listening" class="on" aria-current="page">リスニング</a><a href="./word.html?lang=en" data-mode="word">単語</a></nav></header>
 <main>
   <!-- ホーム -->
   <section id="home" class="screen">

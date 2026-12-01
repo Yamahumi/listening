@@ -9,4 +9,5 @@ node test/e2e.js
 node test/merge.js
 node test/word/e2e.js && python3 test/word/verify_export.py /workspace/wordquiz/E_to_J.xlsx /tmp/wqdl/E_to_J.xlsx /tmp/e2e_words.json
 node test/word/e2e_listen.js && python3 test/word/verify_export.py /workspace/wordquiz/E_to_J.xlsx /tmp/wqdl2/E_to_J.xlsx /tmp/e2e_words2.json
+node test/lang.pw.js
 echo ALL OK

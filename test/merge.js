@@ -24,10 +24,10 @@ const puppeteer = require('puppeteer-core');
   console.log('after switch:', page.url(), '| mode', await page.evaluate(() => localStorage.getItem('app.mode')), '| WQ loaded', await page.evaluate(() => typeof WQ !== 'undefined' && typeof XLSX !== 'undefined'));
   await page.screenshot({ path: '/tmp/m2_word.png' });
   await page.goto(B, { waitUntil: 'networkidle0' }); console.log('reopen start_url ->', page.url());
-  if (!page.url().endsWith('word.html')) throw new Error('last mode not remembered');
+  if (!/word\.html(\?lang=en)?$/.test(page.url())) throw new Error('last mode not remembered');
   await Promise.all([page.waitForNavigation({ waitUntil: 'networkidle0' }), page.click('.modesw a[data-mode="listening"]')]);
   await page.goto(B, { waitUntil: 'networkidle0' }); console.log('reopen after back to listening ->', page.url(), await page.evaluate(() => localStorage.getItem('app.mode')));
-  if (page.url().endsWith('word.html')) throw new Error('listening mode not remembered');
+  if (/word\.html/.test(page.url())) throw new Error('listening mode not remembered');
   // オフライン
   for (let i = 0; i < 120; i++) { const s = await page.evaluate(() => window.__TL.sync); if (!s.running && s.total && s.done >= s.total) break; await wait(2000); }
   await page.setOfflineMode(true);

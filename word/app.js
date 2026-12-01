@@ -1,8 +1,30 @@
 /* 単語クイズ UI */
 (function () {
   'use strict';
-  const K_BOOK = 'wq.book.v1', K_SESSION = 'wq.session.v1', K_HIST = 'wq.history.v1', K_KIND = 'wq.kind.v1';
   const $ = (id) => document.getElementById(id);
+  // ---------- 言語（英語 / 韓国語）: 単語帳・進捗・履歴・サブモードは言語ごとに別の保存キー ----------
+  const LANG = window.WQ_LANG === 'ko' ? 'ko' : 'en';
+  const LC = {
+    en: { prefix: 'wq', name: '英語', speech: 'en-US', voiceRe: /^en[-_]US/i, preferred: /Samantha|Alex|Ava|Allison|Susan|Zoe|Nicky/i, wordLang: 'en',
+      file: 'E_to_J.xlsx', folder: 'English', title: '単語クイズ', sub: '英語 ⇒ 日本語', color: '#1f4e79' },
+    ko: { prefix: 'wqko', name: '韓国語', speech: 'ko-KR', voiceRe: /^ko[-_]KR/i, preferred: /Yuna|Sora|Minsu|유나/i, wordLang: 'ko',
+      file: 'K_to_J.xlsx', folder: 'Korean', title: '韓国語単語', sub: '韓国語 ⇒ 日本語', color: '#7a2e5c' },
+  }[LANG];
+  // 英語は従来のキー（wq.*）のまま。韓国語は wqko.*
+  const K_BOOK = LC.prefix + '.book.v1', K_SESSION = LC.prefix + '.session.v1', K_HIST = LC.prefix + '.history.v1', K_KIND = LC.prefix + '.kind.v1';
+  function applyLangUI() {
+    $('appTitle').innerHTML = LC.title + ' <small>' + LC.sub + '</small>';
+    document.title = '英語学習 - ' + (LANG === 'ko' ? '韓国語単語' : '単語');
+    const tc = document.querySelector('meta[name="theme-color"]'); if (tc) tc.content = LC.color;
+    document.querySelectorAll('.langsw a').forEach((x) => { const on = x.dataset.lang === LANG; x.classList.toggle('on', on); if (on) x.setAttribute('aria-current', 'page'); else x.removeAttribute('aria-current'); });
+    $('qWord').lang = LC.wordLang;
+    $('noBookText').innerHTML = 'まず' + LC.name + 'の単語帳（' + LC.file + '）を読み込んでください。<br>「ファイル」アプリから Google Drive の単語帳を選べます。';
+    $('importLabel').textContent = LANG === 'ko' ? '韓国語の単語帳を読み込む（K_to_J.xlsx）' : '単語帳を読み込む（.xlsx）';
+    $('saveHint').textContent = '書き出したファイルは「ファイルに保存」→ Google Drive の ' + LC.folder + ' フォルダに ' + LC.file + ' として保存（置き換え）してください。';
+    $('kindTypeSub').textContent = LC.name + 'を見て日本語を入力';
+    $('kindListenSub').textContent = LC.name + 'を聞いて意味を選ぶ';
+  }
+  applyLangUI();
   let book = load(K_BOOK);       // {fileName, xlsxB64, sheetName, words, importedAt, dirty}
   let session = load(K_SESSION); // {total, done, cur, phase, last, log, learnBefore, startedAt}
   let history = load(K_HIST) || [];
@@ -75,20 +97,24 @@
 
   // ---------- 読み上げ（Web Speech API・端末内の英語音声） ----------
   const TTS = typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined';
-  let enVoice = null;
+  let enVoice = null, voicesLoaded = false;   // enVoice = 選択中の言語の声
+  // 声の一覧が取れていて該当言語の声が無い端末では、綴りを表示して4択だけ行う
+  const canSpeak = () => TTS && !(LANG === 'ko' && voicesLoaded && !enVoice);
   function pickVoice() {
     if (!TTS) return;
-    const vs = speechSynthesis.getVoices().filter((v) => /^en[-_]US/i.test(v.lang));
-    enVoice = vs.find((v) => v.localService && /Samantha|Alex|Ava|Allison|Susan|Zoe|Nicky/i.test(v.name)) || vs.find((v) => v.localService) || vs[0] || null;
+    const all = speechSynthesis.getVoices(); voicesLoaded = all.length > 0;
+    const vs = all.filter((v) => LC.voiceRe.test(v.lang));
+    enVoice = vs.find((v) => v.localService && LC.preferred.test(v.name)) || vs.find((v) => v.localService) || vs[0] || null;
+    if (session && session.kind === 'listen' && !$('quiz').hidden && session.phase === 'ask') renderQuiz();
   }
   if (TTS) { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pickVoice); else speechSynthesis.onvoiceschanged = pickVoice; }
   // iOS ではタップ（ユーザー操作）の処理中に呼ぶ必要がある
   function speak(text) {
-    if (!TTS) return false;
+    if (!canSpeak()) return false;
     try {
       if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'en-US'; if (enVoice) u.voice = enVoice; u.rate = 0.9; u.pitch = 1;
+      u.lang = LC.speech; if (enVoice) u.voice = enVoice; u.rate = 0.9; u.pitch = 1;
       speechSynthesis.speak(u); return true;
     } catch (e) { return false; }
   }
@@ -167,11 +193,12 @@
     const asking = session.phase === 'ask';
     $('qNum').textContent = '第 ' + (session.done + (asking ? 1 : 0)) + '/' + session.total + ' 問';
     $('answerForm').hidden = !asking || ls; $('feedback').hidden = asking; $('lsBox').hidden = !ls;
-    $('lsDunnoBtn').parentNode.hidden = !asking; $('speakBtn').hidden = !TTS;
+    $('lsDunnoBtn').parentNode.hidden = !asking; $('speakBtn').hidden = !canSpeak();
     if (ls) renderChoices(asking);
     if (ls && asking) {
-      $('qWord').textContent = TTS ? '🔊' : w.word;   // 読み上げ非対応なら綴りを表示して4択だけ行う
-      $('ttsNote').hidden = TTS; $('ttsNote').textContent = 'この端末では読み上げが使えないため、綴りを表示しています。';
+      $('qWord').textContent = canSpeak() ? '🔊' : w.word;   // 読み上げ非対応なら綴りを表示して4択だけ行う
+      $('ttsNote').hidden = canSpeak();
+      $('ttsNote').textContent = TTS ? 'この端末に' + LC.name + 'の読み上げ音声が無いため、綴りを表示しています（設定 > アクセシビリティ > 読み上げコンテンツ > 声 で追加できます）。' : 'この端末では読み上げが使えないため、綴りを表示しています。';
     } else if (asking) {
       $('answerInput').value = '';
       setTimeout(() => $('answerInput').focus(), 50);

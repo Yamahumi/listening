@@ -5,6 +5,13 @@
 保存キーはリスニング `tl.*`、単語 `wq.*`（衝突なし）。単語モードは「単語学習」（従来どおり）と「聞き取り4択」（Web Speech API で英語を読み上げ、意味を4択）。
 単語モードのファイル: `word.html`, `word/`（app.js, core.js, style.css）, `vendor/`（SheetJS, JSZip）。テスト: `bash test/run_all.sh [URL]`。
 
+## 言語（英語 / 韓国語）
+- ヘッダー上段の「英語｜韓国語」で切替（`localStorage['app.lang']`）。韓国語は単語のみ（TOEIC リスニングは英語だけ）。英語に戻すと英語側の前回モード（リスニング/単語）を開く。
+- 韓国語の単語帳は `K_to_J.xlsx`（E_to_J.xlsx と同じ形式。Drive の Korean フォルダに保存する想定）: シート「単語帳」（無ければアクティブシート）、1行目は見出し、2行目から B=単語（韓国語）, C=意味（日本語）, D=状態（数値、0 は出題しない）, E=Count（数値、空なら0）。G/H の数式・他の列・他のシートはそのまま保持し、書き出しでは D/E のみ書き換え。
+- 保存キー: 英語 `wq.book.v1` / `wq.session.v1` / `wq.history.v1` / `wq.kind.v1`（従来どおり）、韓国語 `wqko.*`（同じ構成）。
+- 聞き取り4択の読み上げ: 英語 en-US、韓国語 ko-KR（端末内の声。韓国語の声が無い端末では綴りを表示して4択のみ）。
+- テスト用の韓国語単語帳: `python3 test/fixtures/make_korean_test.py` → `test/fixtures/K_to_J_test.xlsx`。言語テスト: `node test/lang.pw.js`（Playwright WebKit + Chromium, iPhone 13）。
+
 ## リスニング
 
 iPhone のホーム画面に追加して使う PWA。問題・音声はすべてオリジナル（公式問題は使用していません）。

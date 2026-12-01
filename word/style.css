@@ -53,3 +53,14 @@ button:disabled{opacity:.5}
 .choices button{background:#fff;border:1px solid #cfd6de;font-size:17px;padding:13px 14px;text-align:left}
 .choices button.right{border-color:var(--ok);background:#e6f4ea;color:var(--ok);font-weight:700}.choices button.wrong{border-color:var(--ng);background:#fdecea;color:var(--ng)}
 .choices button:disabled{opacity:1}
+/* ヘッダー: 1段目 タイトル＋言語切替、2段目 モード切替（英語のみ） */
+.bar{flex-wrap:wrap;row-gap:8px}
+.langsw{margin-left:auto;display:flex;background:rgba(255,255,255,.16);border-radius:9px;padding:2px;flex:none}
+.langsw a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:6px 11px;border-radius:7px;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.langsw a.on{background:#fff;color:var(--c)}
+.bar .modesw{order:3;flex:1 0 100%;margin-left:0}.bar .modesw a{flex:1;text-align:center}
+html.lang-ko{--c:#7a2e5c;--c2:#f6e9f1}
+html.lang-ko .en-only{display:none !important}
+.langsw a[data-lang]{}
+html.lang-ko .langsw a[data-lang="ko"],html.lang-en .langsw a[data-lang="en"]{background:#fff;color:var(--c)}
+html.lang-ko .langsw a[data-lang="en"],html.lang-en .langsw a[data-lang="ko"]{background:transparent;color:#fff}
